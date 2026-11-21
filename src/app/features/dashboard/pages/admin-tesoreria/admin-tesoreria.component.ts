@@ -1,8 +1,10 @@
-import { Component, OnInit, ChangeDetectorRef } from '@angular/core';
+import { Component, OnInit, ChangeDetectorRef, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
+import { ActivatedRoute } from '@angular/router';
 import { LucideAngularModule } from 'lucide-angular';
 import { TesoreriaService, SolicitudRetiroTesoreria } from '../../../../core/services/tesoreria.service';
+import { NotificationService } from '../../../../core/services/notification.service';
 import { environment } from '../../../../../environments/environment';
 import { validateFileClientSide } from '../../../../core/utils/file-validator.util';
 
@@ -14,6 +16,7 @@ import { validateFileClientSide } from '../../../../core/utils/file-validator.ut
   styleUrl: './admin-tesoreria.component.css',
 })
 export class AdminTesoreriaComponent implements OnInit {
+  private notificationService = inject(NotificationService);
   retiros: SolicitudRetiroTesoreria[] = [];
   desembolsos: any[] = [];
   historialRetiros: SolicitudRetiroTesoreria[] = [];
@@ -36,10 +39,17 @@ export class AdminTesoreriaComponent implements OnInit {
 
   constructor(
     private tesoreriaService: TesoreriaService,
-    private cdr: ChangeDetectorRef
+    private cdr: ChangeDetectorRef,
+    private route: ActivatedRoute
   ) {}
 
   ngOnInit(): void {
+    this.route.queryParams.subscribe(params => {
+      const tab = params['tab'];
+      if (tab === 'desembolsos' || tab === 'retiros' || tab === 'historial') {
+        this.tabActiva = tab;
+      }
+    });
     this.cargarDatos();
   }
 
@@ -168,6 +178,7 @@ export class AdminTesoreriaComponent implements OnInit {
         this.cerrarModal();
         this.cargarRetiros();
         this.cargarHistorial();
+        this.notificationService.recargar();
       },
       error: (err) => {
         this.procesando = false;
@@ -191,6 +202,7 @@ export class AdminTesoreriaComponent implements OnInit {
         this.procesando = false;
         this.cerrarModal();
         this.cargarDesembolsos();
+        this.notificationService.recargar();
         // Opcional: mostrar notificación de éxito
       },
       error: (err) => {

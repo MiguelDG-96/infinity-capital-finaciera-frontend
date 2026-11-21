@@ -46,6 +46,13 @@ export class NotificationDrawerComponent implements OnInit, OnDestroy {
     this.router.navigate(['/dashboard/admin/tesoreria']);
   }
 
+  irATesoreriaDesembolsos() {
+    this.notificationService.close();
+    this.router.navigate(['/dashboard/admin/tesoreria'], {
+      queryParams: { tab: 'desembolsos' }
+    });
+  }
+
   irACobranza() {
     this.notificationService.close();
     this.router.navigate(['/dashboard/admin/cobranza']);

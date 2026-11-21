@@ -1,9 +1,10 @@
 // src/app/features/dashboard/pages/admin-cartera/admin-cartera.component.ts
 
-import { Component, OnInit, ChangeDetectorRef, signal, HostListener } from '@angular/core';
+import { Component, OnInit, ChangeDetectorRef, signal, HostListener, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
 import { CreditoService } from '../../../../core/services/credito.service';
+import { NotificationService } from '../../../../core/services/notification.service';
 import { Credito } from '../../../../core/models/credito.model';
 import { LucideAngularModule } from 'lucide-angular';
 import { RouterLink } from '@angular/router';
@@ -22,6 +23,7 @@ import { EstadoCuentaModalComponent } from '../../components/estado-cuenta-modal
   styleUrl: './admin-cartera.component.css'
 })
 export class AdminCarteraComponent implements OnInit {
+  private notificationService = inject(NotificationService);
   creditos: Credito[] = [];
   cargando = true;
   error = '';
@@ -307,6 +309,7 @@ export class AdminCarteraComponent implements OnInit {
         this.showDesembolsoModal = false;
         this.creditoADesembolsar = null;
         this.cargarCartera();
+        this.notificationService.recargar();
         this.desembolsoExitoso = true;
       },
       error: (err) => {

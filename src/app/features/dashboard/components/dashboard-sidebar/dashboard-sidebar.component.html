@@ -62,6 +62,10 @@
               <!-- Badge de En Desarrollo -->
               @if (!item.isReady) {
                 <span class="badge badge-ghost badge-xs text-[8px] font-bold uppercase opacity-70">Pronto</span>
+              } @else if (getBadgeCount(item.route) > 0) {
+                <span class="badge badge-sm font-bold border-none text-white bg-error group-[.bg-primary]:bg-white group-[.bg-primary]:text-primary">
+                  {{ getBadgeCount(item.route) }}
+                </span>
               }
             </a>
           </li>

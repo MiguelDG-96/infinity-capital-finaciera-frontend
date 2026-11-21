@@ -5,6 +5,7 @@ import { Router } from '@angular/router';
 import { interval, Subscription, forkJoin, of } from 'rxjs';
 import { switchMap, catchError } from 'rxjs/operators';
 import { environment } from '../../../environments/environment';
+import { DesembolsoPendiente } from './tesoreria.service';
 
 export interface AppNotification {
   id: string;
@@ -76,6 +77,7 @@ export class NotificationService {
   private _retirosPendientes = signal<RetiroPendienteItem[]>([]);
   private _pendientesCobranza = signal<PendienteCobranzaItem[]>([]);
   private _solicitudesPendientes = signal<SolicitudPendienteItem[]>([]);
+  private _desembolsosPendientes = signal<DesembolsoPendiente[]>([]);
   private pollingSubscription: Subscription | null = null;
 
   // ── Notificaciones en tiempo real via polling (reemplaza WebSocket) ──
@@ -88,12 +90,14 @@ export class NotificationService {
   readonly retirosPendientes = this._retirosPendientes.asReadonly();
   readonly pendientesCobranza = this._pendientesCobranza.asReadonly();
   readonly solicitudesPendientes = this._solicitudesPendientes.asReadonly();
+  readonly desembolsosPendientes = this._desembolsosPendientes.asReadonly();
   readonly realtimeNotifications = this._realtimeNotifications.asReadonly();
   readonly totalNotificaciones = computed(() =>
     this._pagosEnRevision().length +
     this._retirosPendientes().length +
     this._pendientesCobranza().length +
     this._solicitudesPendientes().length +
+    this._desembolsosPendientes().length +
     this._realtimeNotifications().filter(n => !n.leida).length
   );
 
@@ -111,20 +115,22 @@ export class NotificationService {
     // Primera carga inmediata
     this.fetchAndUpdate();
 
-    // Luego cada 180 segundos (3 minutos) para no saturar el servidor
-    this.pollingSubscription = interval(180_000).pipe(
+    // Luego cada 30 segundos para reflejar cambios casi en tiempo real
+    this.pollingSubscription = interval(30_000).pipe(
       switchMap(() => forkJoin({
         pagos: this.fetchPagos(),
         retiros: this.fetchRetiros(),
         cobranzas: this.fetchCobranzas(),
-        solicitudes: this.fetchSolicitudes()
+        solicitudes: this.fetchSolicitudes(),
+        desembolsos: this.fetchDesembolsos()
       }))
-    ).subscribe(({ pagos, retiros, cobranzas, solicitudes }) => {
-      this.verificarYNotificar(pagos, retiros, cobranzas, solicitudes);
+    ).subscribe(({ pagos, retiros, cobranzas, solicitudes, desembolsos }) => {
+      this.verificarYNotificar(pagos, retiros, cobranzas, solicitudes, desembolsos);
       this._pagosEnRevision.set(pagos);
       this._retirosPendientes.set(retiros);
       this._pendientesCobranza.set(cobranzas);
       this._solicitudesPendientes.set(solicitudes);
+      this._desembolsosPendientes.set(desembolsos);
     });
   }
 
@@ -139,6 +145,7 @@ export class NotificationService {
     this._retirosPendientes.set([]);
     this._pendientesCobranza.set([]);
     this._solicitudesPendientes.set([]);
+    this._desembolsosPendientes.set([]);
   }
 
   /**
@@ -253,19 +260,37 @@ export class NotificationService {
       pagos: this.fetchPagos(),
       retiros: this.fetchRetiros(),
       cobranzas: this.fetchCobranzas(),
-      solicitudes: this.fetchSolicitudes()
-    }).subscribe(({ pagos, retiros, cobranzas, solicitudes }) => {
-      this.verificarYNotificar(pagos, retiros, cobranzas, solicitudes);
+      solicitudes: this.fetchSolicitudes(),
+      desembolsos: this.fetchDesembolsos()
+    }).subscribe(({ pagos, retiros, cobranzas, solicitudes, desembolsos }) => {
+      this.verificarYNotificar(pagos, retiros, cobranzas, solicitudes, desembolsos);
       this._pagosEnRevision.set(pagos);
       this._retirosPendientes.set(retiros);
       this._pendientesCobranza.set(cobranzas);
       this._solicitudesPendientes.set(solicitudes);
+      this._desembolsosPendientes.set(desembolsos);
     });
   }
 
-  private verificarYNotificar(newPagos: PagoRevisionItem[], newRetiros: RetiroPendienteItem[], newCobranzas: PendienteCobranzaItem[], newSolicitudes: SolicitudPendienteItem[]) {
-    const currentTotalLength = this._pagosEnRevision().length + this._retirosPendientes().length + this._pendientesCobranza().length + this._solicitudesPendientes().length;
-    const newTotalLength = newPagos.length + newRetiros.length + newCobranzas.length + newSolicitudes.length;
+  private verificarYNotificar(
+    newPagos: PagoRevisionItem[],
+    newRetiros: RetiroPendienteItem[],
+    newCobranzas: PendienteCobranzaItem[],
+    newSolicitudes: SolicitudPendienteItem[],
+    newDesembolsos: DesembolsoPendiente[]
+  ) {
+    const currentTotalLength =
+      this._pagosEnRevision().length +
+      this._retirosPendientes().length +
+      this._pendientesCobranza().length +
+      this._solicitudesPendientes().length +
+      this._desembolsosPendientes().length;
+    const newTotalLength =
+      newPagos.length +
+      newRetiros.length +
+      newCobranzas.length +
+      newSolicitudes.length +
+      newDesembolsos.length;
     
     // Reproducir sonido solo si hay nuevas notificaciones (más de las que ya teníamos)
     if (newTotalLength > currentTotalLength && currentTotalLength >= 0) {
@@ -364,6 +389,17 @@ export class NotificationService {
       catchError((err: HttpErrorResponse) => {
         if (err.status === 401 || err.status === 403) this.detenerPolling();
         return of([] as SolicitudPendienteItem[]);
+      })
+    );
+  }
+
+  private fetchDesembolsos() {
+    return this.http.get<DesembolsoPendiente[]>(
+      `${this.apiUrl}/tesoreria/desembolsos-pendientes`
+    ).pipe(
+      catchError((err: HttpErrorResponse) => {
+        if (err.status === 401 || err.status === 403) this.detenerPolling();
+        return of([] as DesembolsoPendiente[]);
       })
     );
   }

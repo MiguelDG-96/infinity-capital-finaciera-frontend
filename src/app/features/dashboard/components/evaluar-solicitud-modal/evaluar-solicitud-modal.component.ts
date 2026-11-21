@@ -1,11 +1,12 @@
 // src/app/features/dashboard/components/evaluar-solicitud-modal/evaluar-solicitud-modal.component.ts
 
-import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
+import { Component, EventEmitter, Input, OnInit, Output, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { SolicitudPendiente, EvaluacionCredito, Credito } from '../../../../core/models/credito.model';
 import { CreditoService } from '../../../../core/services/credito.service';
 import { ContratoPdfService } from '../../../../core/services/contrato-pdf.service';
+import { NotificationService } from '../../../../core/services/notification.service';
 import { CreditRatingGaugeComponent, CreditRating } from '../../../../shared/components/credit-rating-gauge/credit-rating-gauge.component';
 
 @Component({
@@ -17,6 +18,7 @@ import { CreditRatingGaugeComponent, CreditRating } from '../../../../shared/com
   styleUrl: './evaluar-solicitud-modal.component.css'
 })
 export class EvaluarSolicitudModalComponent implements OnInit {
+  private notificationService = inject(NotificationService);
   @Input() solicitud!: SolicitudPendiente;
   @Output() cerrar = new EventEmitter<void>();
   @Output() evaluacionCompletada = new EventEmitter<void>();
@@ -108,6 +110,7 @@ export class EvaluarSolicitudModalComponent implements OnInit {
       next: () => {
         this.exito = true;
         this.enviando = false;
+        this.notificationService.recargar();
         setTimeout(() => {
           this.evaluacionCompletada.emit();
         }, 1500);

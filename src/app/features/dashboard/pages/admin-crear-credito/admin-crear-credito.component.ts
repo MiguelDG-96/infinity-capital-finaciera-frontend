@@ -1,5 +1,5 @@
 // src/app/features/dashboard/pages/admin-crear-credito/admin-crear-credito.component.ts
-import { Component, OnInit, ChangeDetectorRef } from '@angular/core';
+import { Component, OnInit, ChangeDetectorRef, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Router, RouterModule } from '@angular/router';
@@ -7,6 +7,7 @@ import { LucideAngularModule } from 'lucide-angular';
 import { CreditoService } from '../../../../core/services/credito.service';
 import { ClienteService } from '../../../../core/services/cliente.service';
 import { AuthService } from '../../../../core/services/auth.service';
+import { NotificationService } from '../../../../core/services/notification.service';
 import { FinancieroHelper, CuotaSimulada } from '../../../../core/utils/financiero.helper';
 import * as htmlToImage from 'html-to-image';
 
@@ -20,6 +21,7 @@ import * as htmlToImage from 'html-to-image';
   `]
 })
 export class AdminCrearCreditoComponent implements OnInit {
+  private notificationService = inject(NotificationService);
   formulario!: FormGroup;
   cargando = false;
   tiposCredito: any[] = [];
@@ -472,6 +474,7 @@ export class AdminCrearCreditoComponent implements OnInit {
         this.cargando = false;
         this.exito = true;
         this.mensajeExito = res.mensaje || 'Crédito creado correctamente';
+        this.notificationService.recargar();
         localStorage.removeItem(this.DRAFT_KEY);
         setTimeout(() => this.router.navigate(['/dashboard/admin/cartera']), 2000);
       },

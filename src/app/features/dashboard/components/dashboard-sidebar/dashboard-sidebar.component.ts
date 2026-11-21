@@ -4,6 +4,7 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
 import { LucideAngularModule } from 'lucide-angular';
 import { ThemeService } from '../../../../core/services/theme.service';
 import { AuthService } from '../../../../core/services/auth.service';
+import { NotificationService } from '../../../../core/services/notification.service';
 
 interface MenuItem {
   label: string;
@@ -22,6 +23,7 @@ interface MenuItem {
 export class DashboardSidebarComponent implements OnInit {
   private authService = inject(AuthService);
   public themeService = inject(ThemeService);
+  private notificationService = inject(NotificationService);
   
   userData = this.authService.currentUserData;
   collapsed = signal(false);
@@ -181,6 +183,16 @@ export class DashboardSidebarComponent implements OnInit {
       'chart-mixed':         'trending-up'
     };
     return iconMap[icon] || icon;
+  }
+
+  getBadgeCount(route: string): number {
+    if (route === '/dashboard/admin/tesoreria') {
+      return this.notificationService.desembolsosPendientes().length;
+    }
+    if (route === '/dashboard/admin/solicitudes') {
+      return this.notificationService.solicitudesPendientes().length;
+    }
+    return 0;
   }
 
   getInitials(): string {
