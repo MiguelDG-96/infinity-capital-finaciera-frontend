@@ -10,7 +10,7 @@ import { CreditoService } from '../../../../core/services/credito.service';
 import { ClienteService } from '../../../../core/services/cliente.service';
 import { SolicitudCredito } from '../../../../core/models/credito.model';
 import { FinancieroHelper } from '../../../../core/utils/financiero.helper';
-import * as htmlToImage from 'html-to-image';
+import { CronogramaSimulacionPdfService } from '../../../../core/services/cronograma-simulacion-pdf.service';
 
 @Component({
   selector: 'app-solicitar-credito',
@@ -61,7 +61,8 @@ export class SolicitarCreditoComponent implements OnInit {
     private clienteService: ClienteService,
     private authService: AuthService,
     private router: Router,
-    private cdr: ChangeDetectorRef
+    private cdr: ChangeDetectorRef,
+    private simulacionPdfService: CronogramaSimulacionPdfService
   ) {}
 
   ngOnInit(): void {
@@ -398,21 +399,43 @@ export class SolicitarCreditoComponent implements OnInit {
     if (modal) modal.close();
   }
 
-  private async capturarCronograma(): Promise<Blob | null> {
-    const elemento = document.getElementById('cronograma-content');
-    if (!elemento) return null;
+  private async generarPdfSimulacion(): Promise<Blob | null> {
+    if (!this.cronogramaSimulado || this.cronogramaSimulado.length === 0) return null;
 
     this.generandoImagen = true;
     this.cdr.detectChanges();
 
     try {
-      const blob = await htmlToImage.toBlob(elemento, {
-        backgroundColor: '#ffffff',
-        pixelRatio: 2
+      const vals = this.solicitudForm.value;
+      const tipo = this.tiposCredito.find(t => t.id == vals.tipoCreditoId);
+
+      let clienteNombre = '';
+      if (vals.tipoPersona === 'JURIDICA') {
+        clienteNombre = vals.razonSocial || '';
+      } else {
+        clienteNombre = `${vals.nombres || ''} ${vals.apellidoPaterno || ''} ${vals.apellidoMaterno || ''}`.replace(/\s+/g, ' ').trim();
+      }
+      if (!clienteNombre) {
+        clienteNombre = this.authService.currentUserData()?.nombreCompleto || 'Cliente / Simulación';
+      }
+
+      return await this.simulacionPdfService.generarPdfBlob({
+        clienteNombre,
+        tipoDocumento: vals.tipoDocumento,
+        numeroDocumento: vals.numeroDocumento,
+        tipoCreditoNombre: tipo?.nombre || 'Crédito',
+        monedaSimbolo: this.getSimboloMoneda(),
+        montoSolicitado: Number(vals.montoSolicitado) || 0,
+        plazoMeses: Number(vals.plazoMeses) || 0,
+        periodoGracia: Number(vals.periodoGracia) || 0,
+        tasaMensual: this.temSeleccionada,
+        fechaDesembolso: vals.fechaDesembolso || new Date(),
+        montoTotalPagar: this.totalPagar,
+        interesTotal: this.totalInteres,
+        cuotas: this.cronogramaSimulado
       });
-      return blob;
     } catch (error) {
-      console.error('Error al capturar el cronograma', error);
+      console.error('Error al generar el PDF del cronograma', error);
       return null;
     } finally {
       this.generandoImagen = false;
@@ -421,12 +444,12 @@ export class SolicitarCreditoComponent implements OnInit {
   }
 
   async descargarImagen() {
-    const blob = await this.capturarCronograma();
+    const blob = await this.generarPdfSimulacion();
     if (blob) {
       const url = URL.createObjectURL(blob);
       const link = document.createElement('a');
       link.href = url;
-      link.download = `Simulacion_Cronograma_${new Date().getTime()}.png`;
+      link.download = `Simulacion_Cronograma_${new Date().getTime()}.pdf`;
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
@@ -435,9 +458,9 @@ export class SolicitarCreditoComponent implements OnInit {
   }
 
   async compartirImagen() {
-    const blob = await this.capturarCronograma();
+    const blob = await this.generarPdfSimulacion();
     if (blob) {
-      const file = new File([blob], 'Simulacion_Cronograma.png', { type: 'image/png' });
+      const file = new File([blob], 'Simulacion_Cronograma.pdf', { type: 'application/pdf' });
       if (navigator.share && navigator.canShare && navigator.canShare({ files: [file] })) {
         try {
           await navigator.share({
@@ -449,7 +472,7 @@ export class SolicitarCreditoComponent implements OnInit {
           console.error('Error al compartir', error);
         }
       } else {
-        alert('La opción de compartir no está soportada en este navegador o dispositivo. Puedes descargar la imagen.');
+        alert('La opción de compartir no está soportada en este navegador o dispositivo. Puedes descargar el PDF.');
       }
     }
   }

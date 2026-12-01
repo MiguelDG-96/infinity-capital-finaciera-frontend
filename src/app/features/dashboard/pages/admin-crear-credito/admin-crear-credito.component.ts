@@ -9,7 +9,7 @@ import { ClienteService } from '../../../../core/services/cliente.service';
 import { AuthService } from '../../../../core/services/auth.service';
 import { NotificationService } from '../../../../core/services/notification.service';
 import { FinancieroHelper, CuotaSimulada } from '../../../../core/utils/financiero.helper';
-import * as htmlToImage from 'html-to-image';
+import { CronogramaSimulacionPdfService } from '../../../../core/services/cronograma-simulacion-pdf.service';
 
 @Component({
   selector: 'app-admin-crear-credito',
@@ -22,6 +22,7 @@ import * as htmlToImage from 'html-to-image';
 })
 export class AdminCrearCreditoComponent implements OnInit {
   private notificationService = inject(NotificationService);
+  private simulacionPdfService = inject(CronogramaSimulacionPdfService);
   formulario!: FormGroup;
   cargando = false;
   tiposCredito: any[] = [];
@@ -385,21 +386,43 @@ export class AdminCrearCreditoComponent implements OnInit {
     }
   }
 
-  private async capturarCronograma(): Promise<Blob | null> {
-    const elemento = document.getElementById('cronograma-content');
-    if (!elemento) return null;
+  private async generarPdfSimulacion(): Promise<Blob | null> {
+    if (!this.cuotasSimuladas || this.cuotasSimuladas.length === 0) return null;
 
     this.generandoImagen = true;
     this.cdr.detectChanges();
 
     try {
-      const blob = await htmlToImage.toBlob(elemento, {
-        backgroundColor: '#ffffff',
-        pixelRatio: 2
+      const vals = this.formulario.value;
+      const tipoId = parseInt(vals.tipoCreditoId, 10);
+      const tipo = this.tiposCredito.find(t => t.id === tipoId);
+      const monedaId = parseInt(vals.monedaId, 10);
+      const moneda = this.monedas.find(m => m.id === monedaId);
+
+      let clienteNombre = '';
+      if (vals.tipoPersona === 'JURIDICA') {
+        clienteNombre = vals.razonSocial || '';
+      } else {
+        clienteNombre = `${vals.nombres || ''} ${vals.apellidoPaterno || ''} ${vals.apellidoMaterno || ''}`.replace(/\s+/g, ' ').trim();
+      }
+
+      return await this.simulacionPdfService.generarPdfBlob({
+        clienteNombre: clienteNombre || 'Cliente / Simulación',
+        tipoDocumento: vals.tipoDocumento,
+        numeroDocumento: vals.numeroDocumento,
+        tipoCreditoNombre: tipo?.nombre || 'Crédito',
+        monedaSimbolo: moneda?.simbolo || 'S/',
+        montoSolicitado: Number(vals.montoSolicitado) || 0,
+        plazoMeses: Number(vals.plazoMeses) || 0,
+        periodoGracia: Number(vals.periodoGracia) || 0,
+        tasaMensual: this.tasaSimulada,
+        fechaDesembolso: vals.fechaDesembolso || new Date(),
+        montoTotalPagar: this.montoTotalSimulado,
+        interesTotal: this.interesTotalSimulado,
+        cuotas: this.cuotasSimuladas
       });
-      return blob;
     } catch (error) {
-      console.error('Error al capturar el cronograma', error);
+      console.error('Error al generar el PDF del cronograma', error);
       return null;
     } finally {
       this.generandoImagen = false;
@@ -408,12 +431,12 @@ export class AdminCrearCreditoComponent implements OnInit {
   }
 
   async descargarImagen() {
-    const blob = await this.capturarCronograma();
+    const blob = await this.generarPdfSimulacion();
     if (blob) {
       const url = URL.createObjectURL(blob);
       const link = document.createElement('a');
       link.href = url;
-      link.download = `Simulacion_Cronograma_${new Date().getTime()}.png`;
+      link.download = `Simulacion_Cronograma_${new Date().getTime()}.pdf`;
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
@@ -422,9 +445,9 @@ export class AdminCrearCreditoComponent implements OnInit {
   }
 
   async compartirImagen() {
-    const blob = await this.capturarCronograma();
+    const blob = await this.generarPdfSimulacion();
     if (blob) {
-      const file = new File([blob], 'Simulacion_Cronograma.png', { type: 'image/png' });
+      const file = new File([blob], 'Simulacion_Cronograma.pdf', { type: 'application/pdf' });
       if (navigator.share && navigator.canShare && navigator.canShare({ files: [file] })) {
         try {
           await navigator.share({
@@ -436,7 +459,7 @@ export class AdminCrearCreditoComponent implements OnInit {
           console.error('Error al compartir', error);
         }
       } else {
-        alert('La opción de compartir no está soportada en este navegador o dispositivo. Puedes descargar la imagen.');
+        alert('La opción de compartir no está soportada en este navegador o dispositivo. Puedes descargar el PDF.');
       }
     }
   }

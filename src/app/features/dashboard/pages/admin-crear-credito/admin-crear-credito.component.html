@@ -612,7 +612,7 @@
       <div class="flex gap-2">
         <button class="btn btn-outline btn-sm" (click)="descargarImagen()" [disabled]="generandoImagen">
           <lucide-icon name="download" class="w-4 h-4"></lucide-icon>
-          <span *ngIf="!generandoImagen">Descargar</span>
+          <span *ngIf="!generandoImagen">Descargar PDF</span>
           <span *ngIf="generandoImagen" class="loading loading-spinner loading-xs"></span>
         </button>
         <button class="btn btn-outline btn-sm" (click)="compartirImagen()" [disabled]="generandoImagen">

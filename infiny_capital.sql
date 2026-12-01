@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: localhost:3306
--- Tiempo de generación: 21-11-2026 a las 08:35:35
+-- Tiempo de generación: 26-11-2026 a las 12:27:23
 -- Versión del servidor: 10.11.20-MariaDB
 -- Versión de PHP: 8.4.21
 
@@ -145,7 +145,7 @@ INSERT INTO `clientes` (`id`, `actualizado_por`, `creado_por`, `fecha_actualizac
 (48, 'aquijesluis93@gmail.com', 'aquijesluis93@gmail.com', '2026-06-08 17:30:51.000000', '2026-06-05 17:26:35.000000', 'EMAIL', '', '923532833', '{\"departamento\":\"SAN MARTIN\",\"provincia\":\"MOYOBAMBA\",\"distrito\":\"MOYOBAMBA\",\"urbanizacion\":\"COCOCHO\",\"manzana\":\"\",\"lote\":\"\",\"codigoPostal\":\"\",\"referencia\":\"\",\"nacionalidad\":\"PERUANA\",\"gradoInstruccion\":\"SECUNDARIA\",\"nombres\":\"NANCY\",\"apellidoPaterno\":\"MARINA\",\"apellidoMaterno\":\"VILLACORA\",\"rucPropio\":\"\",\"fechaIngresoLaboral\":\"\",\"razonSocialJuridica\":\"\",\"rucJuridico\":\"\",\"representanteLegal\":\"\",\"numeroDependientes\":0}', 'JR INDEPENDENCIA', '', 'JR INDEPENDENCIA', '', 'ACTIVO', 'SOLTERO', '1976-02-13', NULL, NULL, '00831340', '', '', 'DEPENDIENTE', '', NULL, 'DNI', 'NATURAL', 158, NULL, NULL, NULL, NULL, 'FEMENINO'),
 (49, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-06-06 12:59:59.000000', '2026-06-05 17:31:51.000000', 'EMAIL', 'ASISTENTE ADMINISTRATIVA', '956557664', '{\"departamento\":\"SAN MARTIN\",\"provincia\":\"MOYOBAMBA\",\"distrito\":\"MOYOBAMBA\",\"urbanizacion\":\"LOS ALGARROBOS\",\"manzana\":\"26\",\"lote\":\"1\",\"codigoPostal\":\"22001\",\"referencia\":\"\",\"nacionalidad\":\"PERUANA\",\"gradoInstruccion\":\"SECUNDARIA\"}', 'JR LOS ALGARROBOS', '', 'JR LOS ALGARROBOS', 'CORTE JUDICIAL', 'ACTIVO', 'SOLTERO', '2005-03-13', 900.00, NULL, '71213900', '', '', 'DEPENDIENTE', '', NULL, 'DNI', 'NATURAL', 159, NULL, NULL, NULL, NULL, 'FEMENINO'),
 (50, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-06-06 12:58:28.000000', '2026-06-05 17:35:06.000000', 'EMAIL', 'DOCENTE  DE PRIMARIA ', '989613182', '{\"departamento\":\"SAN   MARTIN \",\"provincia\":\"MOYOBAMBA \",\"distrito\":\"MOYOBAMBA \",\"urbanizacion\":\"\",\"manzana\":\"\",\"lote\":\"\",\"codigoPostal\":\"22001\",\"referencia\":\"\",\"nacionalidad\":\"PERUANA\",\"gradoInstruccion\":\"SECUNDARIA\"}', 'JR LOS GERANIOS SECTOR PUNTA DE DOÑE ', 'JR ALONSO DE ALVARADO ', 'JR LOS GERANIOS SECTOR PUNTA DE DOÑE ', 'UGEL MOYOBAMBA ', 'ACTIVO', 'CASADO', '1976-02-04', 3500.00, NULL, '00968958', '', 'BARRANQUITA ', 'DEPENDIENTE', '', NULL, 'DNI', 'NATURAL', 160, NULL, NULL, NULL, NULL, 'FEMENINO'),
-(51, 'SISTEMA', 'aquijesluis93@gmail.com', '2026-09-08 00:05:00.000000', '2026-06-05 17:37:23.000000', 'EMAIL', 'GERENTE', '985366149', '{\"departamento\":\"SAN MARTIN \",\"provincia\":\"MOYOBAMBA\",\"distrito\":\"MOYOBAMBA\",\"urbanizacion\":\"\",\"manzana\":\"MZ A\",\"lote\":\" LT 1\",\"codigoPostal\":\"22001\",\"referencia\":\"\",\"nacionalidad\":\"PERUANA\",\"gradoInstruccion\":\"SECUNDARIA\",\"nombres\":\"   \\t ELDER EDINSON\",\"apellidoPaterno\":\"ZEALDA \",\"apellidoMaterno\":\"ABANTO \",\"rucPropio\":\"\",\"fechaIngresoLaboral\":\"\",\"razonSocialJuridica\":\"\",\"rucJuridico\":\"\",\"representanteLegal\":\"\",\"numeroDependientes\":0,\"sexo\":\"MASCULINO\",\"ingresoBrutoMensual\":800}', 'A.A.H.H LA PRIMAVERA', '', 'A.A.H.H LA PRIMAVERA', '', 'MOROSO', 'SOLTERO', '1997-02-27', 1200.00, NULL, '76868795', 'FRENTE AL COLEGIO SAN JUAN DE MAYNAS ', '', 'INDEPENDIENTE', '', NULL, 'DNI', 'NATURAL', 161, '/uploads/user-76868795/Fotos/1786134259091_foto_perfil.jpeg', NULL, NULL, NULL, 'MASCULINO'),
+(51, 'jhony.elamante@gmail.com', 'aquijesluis93@gmail.com', '2026-11-25 18:10:30.000000', '2026-06-05 17:37:23.000000', 'EMAIL', 'GERENTE', '985366149', '{\"departamento\":\"SAN MARTIN\",\"provincia\":\"MOYOBAMBA\",\"distrito\":\"MOYOBAMBA\",\"urbanizacion\":\"\",\"manzana\":\"MZ A\",\"lote\":\"LT 1\",\"codigoPostal\":\"22001\",\"referencia\":\"\",\"nacionalidad\":\"PERUANA\",\"gradoInstruccion\":\"SECUNDARIA\",\"nombres\":\"   \\t ELDER EDINSON\",\"apellidoPaterno\":\"ZEALDA \",\"apellidoMaterno\":\"ABANTO \",\"rucPropio\":\"\",\"fechaIngresoLaboral\":\"\",\"razonSocialJuridica\":\"\",\"rucJuridico\":\"\",\"representanteLegal\":\"\",\"numeroDependientes\":0,\"sexo\":\"MASCULINO\",\"ingresoBrutoMensual\":800}', '', '', 'A.A.H.H LA PRIMAVERA', '', 'MOROSO', 'SOLTERO', '1997-02-27', 1200.00, NULL, '76868795', 'FRENTE AL COLEGIO SAN JUAN DE MAYNAS ', '', 'INDEPENDIENTE', '', NULL, 'DNI', 'NATURAL', 161, '/uploads/user-76868795/Fotos/1786134259091_foto_perfil.jpeg', NULL, NULL, NULL, 'MASCULINO'),
 (52, 'aquijesluis93@gmail.com', 'aquijesluis93@gmail.com', '2026-06-05 17:42:53.000000', '2026-06-05 17:42:53.000000', 'EMAIL', '', '', '{\"manzana\":\"\",\"apellidoPaterno\":\"QUISPE\",\"gradoInstruccion\":\"SECUNDARIA\",\"distrito\":\"MOYOBAMBA\",\"rucPropio\":\"\",\"codigoPostal\":\"\",\"numeroDependientes\":0,\"lote\":\"\",\"razonSocialJuridica\":\"\",\"representanteLegal\":\"\",\"provincia\":\"MOYOBAMBA\",\"nombres\":\"JUANA CARMEN\",\"apellidoMaterno\":\"LOPEZ\",\"nacionalidad\":\"PERUANA\",\"fechaIngresoLaboral\":\"\",\"urbanizacion\":\"\",\"departamento\":\"SAN MARTIN\",\"rucJuridico\":\"\"}', 'AL COSTADO DE LA PLAZA', '', 'AL COSTADO DE LA PLAZA', '', 'ACTIVO', 'SOLTERO', '1992-11-15', NULL, NULL, '734483224', '', '', 'DEPENDIENTE', '', NULL, 'DNI', 'NATURAL', 162, NULL, NULL, NULL, NULL, NULL),
 (53, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-06-06 12:59:11.000000', '2026-06-05 17:55:51.000000', 'EMAIL', '', '979816415', '{\"departamento\":\"SAN MARTIN\",\"provincia\":\"MOYOBAMBA\",\"distrito\":\"MOYOBAMBA\",\"urbanizacion\":\"\",\"manzana\":\"\",\"lote\":\"\",\"codigoPostal\":\"\",\"referencia\":\"\",\"nacionalidad\":\"PERUANA\",\"gradoInstruccion\":\"SECUNDARIA\"}', 'PROLONGACION MANUEL DEL AGUILA CDRA 6', '', 'PROLONGACION MANUEL DEL AGUILA CDRA 6', 'COMERCIAL CHACHA', 'ACTIVO', 'SOLTERO', NULL, NULL, NULL, '73011811', '', '', 'DEPENDIENTE', '', NULL, 'DNI', 'NATURAL', 163, NULL, NULL, NULL, NULL, 'FEMENINO'),
 (54, 'SISTEMA', 'aquijesluis93@gmail.com', '2026-10-01 00:04:59.000000', '2026-06-05 18:10:29.000000', 'EMAIL', 'AMA DE CASA', '997902059', '{\"departamento\":\"SAN MARTIN\",\"provincia\":\"MOYOBAMBA\",\"distrito\":\"MOYOBAMBA\",\"urbanizacion\":\"SANTA ROSA DE COCOCHO\",\"manzana\":\"MZ.D\",\"lote\":\"L.05\",\"codigoPostal\":\"22001\",\"referencia\":\"FRENTE A UNA CANCHA DE FUTBOL\",\"nacionalidad\":\"PERUANA\",\"gradoInstruccion\":\"SECUNDARIA\",\"nombres\":\"RUBI LINDZAY\",\"apellidoPaterno\":\"TAAN\",\"apellidoMaterno\":\"YAMPIS\"}', 'SANTA ROSA DE COCOCHO S/N', '', 'SANTA ROSA DE COCOCHO S/N', '', 'MOROSO', 'SOLTERO', '2004-12-30', 1600.00, NULL, '75742096', 'FRENTE A UNA CANCHA DE FUTBOL', '', 'INDEPENDIENTE', '', NULL, 'DNI', 'NATURAL', 164, NULL, '929838712', 'CONYUGUE', NULL, 'FEMENINO'),
@@ -233,10 +233,12 @@ INSERT INTO `clientes` (`id`, `actualizado_por`, `creado_por`, `fecha_actualizac
 (141, 'sandragonzaga32@gmail.com', 'SISTEMA', '2026-10-16 11:43:00.000000', '2026-10-15 15:55:25.000000', 'EMAIL', 'ADMINISTRACIÓN ', '944638972', '{\"apellidoPaterno\":\"Gonzaga \",\"nombres\":\"Sandra Margoth \",\"apellidoMaterno\":\"Macedo \",\"nacionalidad\":\"PERUANA\",\"gradoInstruccion\":\"UNIVERSITARIO\",\"departamento\":\"SAN MARTÍN \",\"provincia\":\"MOYOBAMBA \",\"distrito\":\"MOYOBAMBA \",\"urbanizacion\":\"\",\"manzana\":\"\",\"lote\":\"\",\"codigoPostal\":\"15063\",\"ingresoBrutoMensual\":5500,\"rucPropio\":\"\",\"fechaIngresoLaboral\":\"1989-12-09\",\"razonSocialJuridica\":\"\",\"rucJuridico\":\"\",\"representanteLegal\":\"\",\"numeroDependientes\":2}', 'JIRÓN TUMBES 459', '', 'JIRÓN TUMBES 459', 'PROGRAMA EDUCACIÓN BÁSICA PARA TODOS ', 'ACTIVO', 'SOLTERO', '1989-12-09', NULL, NULL, '46163225', 'POR EL ESTADIO ', '20380795907', 'DEPENDIENTE', '944638972', NULL, 'DNI', 'NATURAL', 255, NULL, NULL, NULL, NULL, NULL),
 (142, 'seheg95757@iconcubic.com', 'SISTEMA', '2026-10-16 10:58:31.000000', '2026-10-16 10:53:23.000000', 'EMAIL', 'COSTURERO', '934562122', '{\"apellidoPaterno\":\"Doxi\",\"nombres\":\"Miguel Prueba\",\"apellidoMaterno\":\"Gragt\",\"nacionalidad\":\"PERUANA\",\"gradoInstruccion\":\"SECUNDARIA\",\"departamento\":\"SAN MARTIN\",\"provincia\":\"MOYOBAMBA\",\"distrito\":\"MOYOBAMBA\",\"urbanizacion\":\"\",\"manzana\":\"\",\"lote\":\"\",\"codigoPostal\":\"22200\",\"ingresoBrutoMensual\":1600,\"rucPropio\":\"\",\"fechaIngresoLaboral\":\"2026-03-01\",\"razonSocialJuridica\":\"\",\"rucJuridico\":\"\",\"representanteLegal\":\"\",\"numeroDependientes\":0}', 'JR. MAYNAS N° 177', 'JR LOS CLAVELES', 'JR. MAYNAS N° 177', 'EL COSTURERO', 'ACTIVO', 'SOLTERO', '1996-09-29', NULL, NULL, '52123212', 'CERCA A LA ESCUELITA', '20234561234', 'DEPENDIENTE', '923123456', NULL, 'DNI', 'NATURAL', 256, NULL, NULL, NULL, NULL, NULL),
 (143, 'SISTEMA', 'SISTEMA', '2026-10-27 08:46:24.000000', '2026-10-27 08:46:24.000000', NULL, NULL, NULL, '{\"apellidoPaterno\":\"Ruiz\",\"nombres\":\"Shandhei Sllyn \",\"apellidoMaterno\":\"Trigozo\"}', NULL, NULL, NULL, NULL, 'ACTIVO', NULL, NULL, NULL, NULL, '74175142', NULL, NULL, NULL, '900423652', NULL, 'DNI', NULL, 257, NULL, NULL, NULL, NULL, NULL),
-(144, 'mdolicg@gmail.com', 'SISTEMA', '2026-11-21 08:32:30.000000', '2026-11-16 09:21:49.000000', 'EMAIL', 'GERENTE ', '901988230', '{\"apellidoPaterno\":\"QUISPE\",\"nombres\":\"DAILY\",\"apellidoMaterno\":\"PEÑAHERRERA\",\"nacionalidad\":\"PERUANA\",\"gradoInstruccion\":\"SECUNDARIA\",\"departamento\":\"\",\"provincia\":\"\",\"distrito\":\"\",\"urbanizacion\":\"\",\"manzana\":\"\",\"lote\":\"\",\"codigoPostal\":\"\",\"ingresoBrutoMensual\":400,\"rucPropio\":\"\",\"fechaIngresoLaboral\":\"\",\"razonSocialJuridica\":\"\",\"rucJuridico\":\"\",\"representanteLegal\":\"\",\"numeroDependientes\":0,\"sexo\":\"FEMENINO\"}', '', '', 'JR.PATRON SANTIAGO # 170', '', 'ACTIVO', 'SOLTERO', '2002-12-15', 800.00, NULL, '76617918', '', '', 'INDEPENDIENTE', '901988230', NULL, 'DNI', 'NATURAL', 258, NULL, NULL, NULL, NULL, 'FEMENINO'),
+(144, 'jhony.elamante@gmail.com', 'SISTEMA', '2026-11-21 09:33:13.000000', '2026-11-16 09:21:49.000000', 'EMAIL', 'GERENTE ', '901988230', '{\"apellidoPaterno\":\"QUISPE\",\"nombres\":\"DAILY\",\"apellidoMaterno\":\"PEÑAHERRERA\",\"nacionalidad\":\"PERUANA\",\"gradoInstruccion\":\"SECUNDARIA\",\"departamento\":\"\",\"provincia\":\"\",\"distrito\":\"\",\"urbanizacion\":\"\",\"manzana\":\"\",\"lote\":\"\",\"codigoPostal\":\"\",\"ingresoBrutoMensual\":400,\"rucPropio\":\"\",\"fechaIngresoLaboral\":\"\",\"razonSocialJuridica\":\"\",\"rucJuridico\":\"\",\"representanteLegal\":\"\",\"numeroDependientes\":0,\"sexo\":\"FEMENINO\"}', '', '', 'JR.PATRON SANTIAGO # 170', '', 'ACTIVO', 'SOLTERO', '2002-12-15', 800.00, NULL, '76617918', '', '', 'INDEPENDIENTE', '901988230', NULL, 'DNI', 'NATURAL', 258, '/uploads/user-76617918/Fotos/1795271593717_foto_perfil.png', NULL, NULL, NULL, 'FEMENINO'),
 (145, 'kenyair386@gmail.com', 'SISTEMA', '2026-11-16 09:46:20.000000', '2026-11-16 09:41:12.000000', 'FISICO', 'ASISTENTE ADMINISTRATIVO ', '961392929', '{\"apellidoPaterno\":\"Irigoin\",\"nombres\":\"Kenya marlith \",\"apellidoMaterno\":\"Sanchez\",\"nacionalidad\":\"PERUANA\",\"gradoInstruccion\":\"TECNICA\",\"departamento\":\"SAN MARTIN\",\"provincia\":\"MOYOBAMBA\",\"distrito\":\"SORITOR\",\"urbanizacion\":\"COCOCHO\",\"manzana\":\"01\",\"lote\":\"104\",\"codigoPostal\":\"\",\"ingresoBrutoMensual\":1500,\"rucPropio\":\"\",\"fechaIngresoLaboral\":\"2026-11-01\",\"razonSocialJuridica\":\"\",\"rucJuridico\":\"\",\"representanteLegal\":\"\",\"numeroDependientes\":0}', 'JIRÓN MOYOBAMBA 01', 'JIRÓN LLUYLLUCUCHA', 'JIRÓN MOYOBAMBA 01', 'GOBIERNO REGIONAL DE SAN MARTIN ', 'ACTIVO', 'SOLTERO', NULL, NULL, NULL, '75331471', 'FRENTE ALA ESCUELA ALFONSO MERINO SILVA ', '', 'DEPENDIENTE', '961392929', NULL, 'DNI', 'NATURAL', 259, NULL, NULL, NULL, NULL, NULL),
 (146, 'bkatiuska1990@gmail.com', 'SISTEMA', '2026-11-16 10:50:05.000000', '2026-11-16 10:25:48.000000', 'EMAIL', 'VENTA DE ROPA ', '921152866', '{\"apellidoPaterno\":\"Saurino\",\"nombres\":\"Betsey katiuska \",\"apellidoMaterno\":\"Arias \",\"nacionalidad\":\"PERUANA\",\"gradoInstruccion\":\"TECNICA\",\"departamento\":\"\",\"provincia\":\"\",\"distrito\":\"\",\"urbanizacion\":\"\",\"manzana\":\"\",\"lote\":\"12\",\"codigoPostal\":\"\",\"ingresoBrutoMensual\":1800,\"rucPropio\":\"\",\"fechaIngresoLaboral\":\"2026-11-27\",\"razonSocialJuridica\":\"\",\"rucJuridico\":\"\",\"representanteLegal\":\"\",\"numeroDependientes\":0}', '', '', '', '', 'ACTIVO', 'SOLTERO', '1990-05-18', NULL, NULL, '70267627', 'JR DOS DE MAYO ', '', 'INDEPENDIENTE', '921152866', NULL, 'DNI', 'NATURAL', 260, NULL, NULL, NULL, NULL, NULL),
-(147, 'SISTEMA', 'SISTEMA', '2026-11-17 10:03:58.000000', '2026-11-17 10:03:58.000000', NULL, NULL, NULL, '{\"apellidoPaterno\":\"Tarrillo\",\"nombres\":\"Paola Elizeth\",\"apellidoMaterno\":\"Vásquez\"}', NULL, NULL, NULL, NULL, 'ACTIVO', NULL, NULL, NULL, NULL, '75995818', NULL, NULL, NULL, '900017236', NULL, 'DNI', NULL, 261, NULL, NULL, NULL, NULL, NULL);
+(147, 'SISTEMA', 'SISTEMA', '2026-11-17 10:03:58.000000', '2026-11-17 10:03:58.000000', NULL, NULL, NULL, '{\"apellidoPaterno\":\"Tarrillo\",\"nombres\":\"Paola Elizeth\",\"apellidoMaterno\":\"Vásquez\"}', NULL, NULL, NULL, NULL, 'ACTIVO', NULL, NULL, NULL, NULL, '75995818', NULL, NULL, NULL, '900017236', NULL, 'DNI', NULL, 261, NULL, NULL, NULL, NULL, NULL),
+(148, 'riquimaxrt@gmail.com', 'SISTEMA', '2026-11-23 14:08:35.000000', '2026-11-23 11:01:39.000000', 'EMAIL', '', '922003504', '{\"apellidoPaterno\":\"Rodríguez \",\"nombres\":\"Riqui Max \",\"apellidoMaterno\":\"Torres\",\"nacionalidad\":\"PERUANA\",\"gradoInstruccion\":\"UNIVERSITARIO\",\"departamento\":\"SAN MARTIN \",\"provincia\":\"MOYOBAMBA \",\"distrito\":\"CALZADA\",\"urbanizacion\":\"\",\"manzana\":\"\",\"lote\":\"\",\"codigoPostal\":\"\",\"ingresoBrutoMensual\":0,\"rucPropio\":\"\",\"fechaIngresoLaboral\":\"\",\"razonSocialJuridica\":\"\",\"rucJuridico\":\"\",\"representanteLegal\":\"\",\"numeroDependientes\":0}', 'JR IQUITOS CUADRA 10 ', 'KM 0.8 CARRETERA SORITOR', 'JR IQUITOS CUADRA 10 ', 'PAICTEC SAC ', 'ACTIVO', 'SOLTERO', '1993-10-01', NULL, NULL, '48055346', 'EX DISCOTECA TUMBAO', '20609871866', 'DEPENDIENTE', '922003504', NULL, 'DNI', 'JURIDICA', 262, '/uploads/user-48055346/Fotos/1795460915044_foto_perfil.jpg', NULL, NULL, NULL, NULL),
+(149, 'SISTEMA', 'SISTEMA', '2026-11-25 08:57:30.000000', '2026-11-25 08:57:30.000000', NULL, NULL, NULL, '{\"apellidoPaterno\":\"Marina\",\"nombres\":\"Mark Anthony\",\"apellidoMaterno\":\"Fernandez\"}', NULL, NULL, NULL, NULL, 'ACTIVO', NULL, NULL, NULL, NULL, '76735442', NULL, NULL, NULL, '903252139', NULL, 'DNI', NULL, 263, NULL, NULL, NULL, NULL, NULL);
 
 -- --------------------------------------------------------
 
@@ -406,7 +408,8 @@ CREATE TABLE `credenciales_webauthn` (
 --
 
 INSERT INTO `credenciales_webauthn` (`id`, `credential_id`, `fecha_creacion`, `nombre_dispositivo`, `public_key_cose`, `sign_count`, `usuario_id`) VALUES
-(1, 0x6451c6d6a6c79831c9bef9ce540cb5bd, '2026-06-25 15:46:09.000000', 'Passkey / Dispositivo Biométrico', 0xa50102032620012158204f1bc41be4602ecea2610a6ac03576dcafa1f94238644a177c03b010213e33c0225820235cb1dc5ec4a93362200c35a4ef938c26024a70da1bc6282973caa551612e8f, 0, 118);
+(1, 0x6451c6d6a6c79831c9bef9ce540cb5bd, '2026-06-25 15:46:09.000000', 'Passkey / Dispositivo Biométrico', 0xa50102032620012158204f1bc41be4602ecea2610a6ac03576dcafa1f94238644a177c03b010213e33c0225820235cb1dc5ec4a93362200c35a4ef938c26024a70da1bc6282973caa551612e8f, 0, 118),
+(2, 0x01efa36645cd0a9e4aa7eeb27b0c8dc2609161c2141f8187e02e8a932ce98b8a00361c87d7a7c373132cf586f67f9a9302a77eee549582ff730575135d66af8aff, '2026-11-23 14:09:32.000000', 'Passkey / Dispositivo Biométrico', 0xa5010203262001215820443e9bceb221084625966ab09309a36ed41a1f91f9d983ce0fc5e28edb57b8fe225820a7da9b3a816f6a772f3b6dd700281ea3f4ac46def66115690640fd7bbf3c227f, 0, 262);
 
 -- --------------------------------------------------------
 
@@ -482,7 +485,7 @@ INSERT INTO `creditos` (`id`, `actualizado_por`, `creado_por`, `fecha_actualizac
 (43, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-06-27 17:02:23.000000', '2026-06-05 16:56:15.000000', 'YAPE', 'EMAIL', '', 70.05, NULL, 0.00, NULL, 'PAGADO', 'Luis  Eduardo Aquijes Canales', '2025-07-31', '2025-07-31 00:00:00.000000', '2025-11-30 00:00:00.000000', 80.21, NULL, 200.00, 200.00, 280.21, NULL, NULL, 0, 4, 0, 15.00, 15.00, 45, 4, 14, 0.00, b'1', NULL, 138, NULL),
 (44, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-06-22 12:44:12.000000', '2026-06-05 17:06:28.000000', 'YAPE', 'EMAIL', '940977302', 672.00, NULL, 0.00, NULL, 'PAGADO', 'Angelica Rocio', '2026-05-05', '2026-05-05 00:00:00.000000', '2026-06-05 00:00:00.000000', 72.00, NULL, 600.00, 600.00, 672.00, NULL, NULL, 0, 1, 0, 12.00, 12.00, 43, 4, 4, 0.00, b'1', NULL, 95, NULL),
 (45, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-08-05 12:17:46.000000', '2026-06-05 17:07:19.000000', 'YAPE', 'EMAIL', '', 187.44, NULL, 0.00, NULL, 'PAGADO', 'Luis  Eduardo Aquijes Canales', '2025-07-31', '2025-07-31 00:00:00.000000', '2026-03-31 00:00:00.000000', 499.59, NULL, 1000.00, 1000.00, 1499.59, NULL, NULL, 0, 8, 0, 10.00, 10.00, 30, 4, 14, 0.00, b'1', NULL, 138, NULL),
-(46, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-09-12 11:40:58.000000', '2026-06-05 17:14:09.000000', 'YAPE', 'EMAIL', '', 229.61, NULL, 181.00, NULL, 'ACTIVO', 'Luis  Eduardo Aquijes Canales', '2025-08-05', '2025-08-05 00:00:00.000000', '2026-10-05 00:00:00.000000', 698.00, NULL, 1000.00, 1000.00, 1700.00, NULL, NULL, 0, 6, 0, 10.00, 10.00, 46, 4, 14, 0.00, b'1', NULL, 138, NULL),
+(46, 'jhony.elamante@gmail.com', 'aquijesluis93@gmail.com', '2026-11-24 09:52:12.000000', '2026-06-05 17:14:09.000000', 'YAPE', 'EMAIL', '', 229.61, NULL, 181.00, NULL, 'ACTIVO', 'Luis  Eduardo Aquijes Canales', '2025-08-05', '2025-08-05 00:00:00.000000', '2026-11-05 00:00:00.000000', 716.10, NULL, 1000.00, 1000.00, 1718.10, NULL, NULL, 0, 6, 0, 10.00, 10.00, 46, 4, 14, 0.00, b'1', NULL, 138, NULL),
 (47, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-06-22 12:33:46.000000', '2026-06-05 17:17:06.000000', 'YAPE', 'EMAIL', '', 132.12, NULL, 0.00, NULL, 'PAGADO', 'Luis  Eduardo Aquijes Canales', '2025-08-07', '2025-08-07 00:00:00.000000', '2026-02-07 00:00:00.000000', 292.71, NULL, 500.00, 500.00, 792.71, NULL, NULL, 0, 6, 0, 15.00, 15.00, 40, 4, 14, 0.00, b'1', NULL, 138, NULL),
 (48, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-06-20 18:03:05.000000', '2026-06-05 17:20:10.000000', 'YAPE', 'EMAIL', '', 131.39, NULL, 0.00, NULL, 'PAGADO', 'Luis  Eduardo Aquijes Canales', '2025-08-07', '2025-08-07 00:00:00.000000', '2025-11-07 00:00:00.000000', 94.18, NULL, 300.00, 300.00, 394.18, NULL, NULL, 0, 3, 0, 15.00, 15.00, 39, 4, 14, 0.00, b'1', NULL, 138, NULL),
 (49, 'roidertapia2000@gmail.com', 'aquijesluis93@gmail.com', '2026-06-10 10:30:24.000000', '2026-06-05 17:23:36.000000', 'YAPE', 'EMAIL', '', 131.39, NULL, 0.00, NULL, 'PAGADO', 'Luis  Eduardo Aquijes Canales', '2025-08-09', '2025-08-09 00:00:00.000000', '2025-11-09 00:00:00.000000', 94.18, NULL, 300.00, 300.00, 394.18, NULL, NULL, 0, 3, 0, 15.00, 15.00, 47, 4, 14, 0.00, b'1', NULL, 138, NULL),
@@ -499,7 +502,7 @@ INSERT INTO `creditos` (`id`, `actualizado_por`, `creado_por`, `fecha_actualizac
 (60, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-06-22 11:21:03.000000', '2026-06-06 10:00:17.000000', 'YAPE', 'EMAIL', '923532833', 344.41, NULL, 0.00, NULL, 'PAGADO', 'Angelica Rocio', '2025-05-08', '2025-05-08 00:00:00.000000', '2025-11-08 00:00:00.000000', 566.46, NULL, 1500.00, 1500.00, 2066.46, NULL, NULL, 0, 6, 0, 10.00, 9.00, 57, 4, 4, 0.00, b'1', 'TASA ANTIGUA', 95, NULL),
 (61, 'roidertapia2000@gmail.com', 'aquijesluis93@gmail.com', '2026-06-10 10:31:47.000000', '2026-06-06 10:04:01.000000', '', 'EMAIL', '', 197.54, NULL, 0.00, NULL, 'PAGADO', 'Luis  Eduardo Aquijes Canales', '2025-10-18', '2025-10-18 00:00:00.000000', '2026-02-18 00:00:00.000000', 190.17, NULL, 600.00, 600.00, 790.17, NULL, NULL, 0, 4, 0, 12.00, 12.00, 47, 4, 4, 0.00, b'1', NULL, 138, NULL),
 (63, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-06-26 12:16:26.000000', '2026-06-06 10:09:52.000000', 'YAPE', 'EMAIL', '900262478', 89.49, NULL, 0.00, NULL, 'PAGADO', 'Angelica Rocio', '2025-05-08', '2025-05-08 00:00:00.000000', '2025-10-08 00:00:00.000000', 147.49, NULL, 300.00, 300.00, 447.49, NULL, NULL, 0, 5, 0, 15.00, 15.00, 44, 4, 14, 0.00, b'1', NULL, 95, NULL),
-(64, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-11-13 11:41:27.000000', '2026-06-06 10:12:48.000000', 'YAPE', 'EMAIL', '', 345.00, NULL, 300.00, NULL, 'ACTIVO', 'Luis  Eduardo Aquijes Canales', '2025-08-21', '2025-08-21 00:00:00.000000', '2026-11-21 00:00:00.000000', 675.00, NULL, 300.00, 300.00, 975.00, NULL, NULL, 0, 1, 0, 15.00, 15.00, 58, 4, 14, 0.00, b'1', NULL, 138, NULL),
+(64, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-11-25 10:12:21.000000', '2026-06-06 10:12:48.000000', 'YAPE', 'EMAIL', '', 345.00, NULL, 300.00, NULL, 'ACTIVO', 'Luis  Eduardo Aquijes Canales', '2025-08-21', '2025-08-21 00:00:00.000000', '2026-12-21 00:00:00.000000', 720.00, NULL, 300.00, 300.00, 1020.00, NULL, NULL, 0, 1, 0, 15.00, 15.00, 58, 4, 14, 0.00, b'1', NULL, 138, NULL),
 (65, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-06-27 16:53:10.000000', '2026-06-06 10:26:51.000000', 'YAPE', 'EMAIL', '950064063', 158.54, NULL, 0.00, NULL, 'PAGADO', 'Angelica Rocio', '2025-05-10', '2025-05-10 00:00:00.000000', '2025-11-10 00:00:00.000000', 351.26, NULL, 600.00, 600.00, 951.26, NULL, NULL, 0, 6, 0, 15.00, 15.00, 59, 4, 14, 0.00, b'1', NULL, 95, NULL),
 (66, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-08-14 09:49:11.000000', '2026-06-06 10:34:14.000000', 'YAPE', 'EMAIL', '', 609.65, NULL, 3940.70, NULL, 'ACTIVO', 'Luis  Eduardo Aquijes Canales', '2025-03-17', '2025-03-17 00:00:00.000000', '2026-09-17 00:00:00.000000', 5975.33, NULL, 5000.00, 5000.00, 10978.95, NULL, NULL, 0, 18, 0, 10.00, 10.00, 60, 4, 14, 0.00, b'1', NULL, 138, NULL),
 (67, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-06-22 10:40:33.000000', '2026-06-06 10:40:53.000000', 'YAPE', 'EMAIL', '', 229.61, NULL, 0.00, NULL, 'PAGADO', 'Luis  Eduardo Aquijes Canales', '2025-03-17', '2025-03-17 00:00:00.000000', '2025-09-17 00:00:00.000000', 377.64, NULL, 1000.00, 1000.00, 1377.64, NULL, NULL, 0, 6, 0, 10.00, 10.00, 48, 4, 14, 0.00, b'1', NULL, 138, NULL),
@@ -549,7 +552,7 @@ INSERT INTO `creditos` (`id`, `actualizado_por`, `creado_por`, `fecha_actualizac
 (111, 'jhony.elamante@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-08-06 10:05:10.000000', '2026-06-06 18:42:59.000000', 'YAPE', 'EMAIL', '901412352', 139.65, NULL, 703.66, NULL, 'ACTIVO', 'Angelica Rocio', '2025-12-31', '2025-12-31 00:00:00.000000', '2026-12-31 00:00:00.000000', 678.53, NULL, 1000.00, 1000.00, 1678.95, NULL, NULL, 0, 12, 0, 9.00, 10.00, 86, 4, 14, 0.00, b'1', 'TASA ANTIGUA', 95, NULL),
 (112, 'jhony.elamante@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-10-03 09:40:25.000000', '2026-06-08 10:18:29.000000', 'YAPE', 'EMAIL', '918437489', 139.65, NULL, 0.00, NULL, 'PAGADO', 'Angelica Rocio', '2025-12-24', '2025-12-24 00:00:00.000000', '2026-12-24 00:00:00.000000', 675.81, NULL, 1000.00, 1000.00, 1675.81, NULL, NULL, 0, 12, 0, 9.00, 9.00, 87, 4, 4, 0.00, b'1', NULL, 95, NULL),
 (113, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-07-25 17:43:16.000000', '2026-06-08 10:40:43.000000', 'YAPE', 'EMAIL', '', 345.00, NULL, 0.00, NULL, 'PAGADO', 'Luis  Eduardo Aquijes Canales', '2024-11-02', '2024-11-02 00:00:00.000000', '2024-12-02 00:00:00.000000', 45.00, NULL, 300.00, 300.00, 345.00, NULL, NULL, 0, 1, 0, 15.00, 15.00, 88, 4, 14, 0.00, b'1', NULL, 138, NULL),
-(114, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-11-13 11:17:14.000000', '2026-06-08 10:44:33.000000', 'YAPE', 'EMAIL', '', 178.28, NULL, 800.00, NULL, 'ACTIVO', 'Luis  Eduardo Aquijes Canales', '2025-02-21', '2025-02-21 00:00:00.000000', '2026-11-21 00:00:00.000000', 2066.26, NULL, 800.00, 800.00, 2866.26, NULL, NULL, 0, 8, 0, 15.00, 15.00, 89, 4, 14, 0.00, b'1', NULL, 138, NULL),
+(114, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-11-25 10:13:31.000000', '2026-06-08 10:44:33.000000', 'YAPE', 'EMAIL', '', 178.28, NULL, 800.00, NULL, 'ACTIVO', 'Luis  Eduardo Aquijes Canales', '2025-02-21', '2025-02-21 00:00:00.000000', '2026-12-21 00:00:00.000000', 2306.26, NULL, 800.00, 800.00, 3106.26, NULL, NULL, 0, 8, 0, 15.00, 15.00, 89, 4, 14, 0.00, b'1', NULL, 138, NULL),
 (115, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-06-20 12:26:12.000000', '2026-06-08 11:48:40.000000', 'YAPE', 'EMAIL', '', 184.53, NULL, 0.00, NULL, 'PAGADO', 'Luis  Eduardo Aquijes Canales', '2024-09-10', '2024-09-10 00:00:00.000000', '2024-11-10 00:00:00.000000', 69.07, NULL, 300.00, 300.00, 369.07, NULL, NULL, 0, 2, 0, 15.00, 15.00, 95, 4, 14, 0.00, b'1', NULL, 138, NULL),
 (116, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-10-03 10:29:50.000000', '2026-06-08 11:50:35.000000', 'YAPE', 'EMAIL', '', 218.99, NULL, 0.00, NULL, 'PAGADO', 'Luis  Eduardo Aquijes Canales', '2025-02-20', '2025-02-20 00:00:00.000000', '2025-05-20 00:00:00.000000', 156.96, NULL, 500.00, 500.00, 656.96, NULL, NULL, 0, 3, 0, 15.00, 15.00, 65, 4, 14, 0.00, b'1', NULL, 138, NULL),
 (117, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-08-05 12:32:38.000000', '2026-06-08 11:53:39.000000', 'YAPE', 'EMAIL', '', 184.53, NULL, 0.00, NULL, 'PAGADO', 'Luis  Eduardo Aquijes Canales', '2025-02-15', '2025-02-15 00:00:00.000000', '2025-04-15 00:00:00.000000', 69.07, NULL, 300.00, 300.00, 369.07, NULL, NULL, 0, 2, 0, 15.00, 15.00, 38, 4, 14, 0.00, b'1', NULL, 138, NULL),
@@ -570,7 +573,7 @@ INSERT INTO `creditos` (`id`, `actualizado_por`, `creado_por`, `fecha_actualizac
 (132, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-10-27 08:57:42.000000', '2026-06-10 10:34:41.000000', 'YAPE', 'EMAIL', '921559506', 345.00, NULL, 300.00, NULL, 'ACTIVO', 'Angélica Rocio Urquia Yshuiza ', '2024-02-05', '2024-02-05 00:00:00.000000', '2026-11-05 00:00:00.000000', 1485.00, NULL, 300.00, 300.00, 1785.00, NULL, NULL, 0, 1, 0, 15.00, 15.00, 99, 4, 14, 0.00, b'1', NULL, 95, NULL),
 (133, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-11-13 12:28:59.000000', '2026-06-10 10:48:12.000000', 'YAPE', 'EMAIL', '935413891', 575.00, NULL, 500.00, NULL, 'ACTIVO', 'Angélica Rocio Urquia Yshuiza ', '2024-03-29', '2024-03-29 00:00:00.000000', '2026-11-29 00:00:00.000000', 2400.00, NULL, 500.00, 500.00, 2900.00, NULL, NULL, 0, 1, 0, 15.00, 15.00, 100, 4, 14, 0.00, b'1', NULL, 95, NULL),
 (134, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-10-27 08:59:51.000000', '2026-06-10 10:59:23.000000', 'YAPE', 'EMAIL', '928950356', 3300.00, NULL, 3000.00, NULL, 'ACTIVO', 'Angélica Rocio Urquia Yshuiza ', '2024-03-19', '2024-03-19 00:00:00.000000', '2026-11-19 00:00:00.000000', 9600.00, NULL, 3000.00, 3000.00, 12600.00, NULL, NULL, 0, 1, 0, 10.00, 10.00, 101, 4, 14, 0.00, b'1', NULL, 95, NULL),
-(135, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-10-27 09:12:03.000000', '2026-06-10 11:06:13.000000', 'YAPE', 'EMAIL', '925910580', 345.00, NULL, 300.00, NULL, 'ACTIVO', 'Angélica Rocio Urquia Yshuiza ', '2024-05-21', '2024-05-21 00:00:00.000000', '2026-11-21 00:00:00.000000', 1350.00, NULL, 300.00, 300.00, 1650.00, NULL, NULL, 0, 1, 0, 15.00, 15.00, 102, 4, 14, 0.00, b'1', NULL, 95, NULL),
+(135, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-11-25 10:09:34.000000', '2026-06-10 11:06:13.000000', 'YAPE', 'EMAIL', '925910580', 345.00, NULL, 300.00, NULL, 'ACTIVO', 'Angélica Rocio Urquia Yshuiza ', '2024-05-21', '2024-05-21 00:00:00.000000', '2026-12-21 00:00:00.000000', 1395.00, NULL, 300.00, 300.00, 1695.00, NULL, NULL, 0, 1, 0, 15.00, 15.00, 102, 4, 14, 0.00, b'1', NULL, 95, NULL),
 (136, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-10-27 09:11:05.000000', '2026-06-10 11:12:32.000000', 'YAPE', 'EMAIL', '985386612', 920.00, NULL, 800.00, NULL, 'ACTIVO', 'Angélica Rocio Urquia Yshuiza ', '2024-05-01', '2024-05-01 00:00:00.000000', '2026-11-01 00:00:00.000000', 3600.00, NULL, 800.00, 800.00, 4400.00, NULL, NULL, 0, 1, 0, 15.00, 15.00, 103, 4, 14, 0.00, b'1', NULL, 95, NULL),
 (137, 'aquijesluis93@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-06-19 09:48:22.000000', '2026-06-10 12:02:02.000000', 'YAPE', 'EMAIL', '970295594', 1150.00, NULL, 0.00, NULL, 'PAGADO', 'Angélica Rocio Urquia Yshuiza ', '2024-06-09', '2024-06-09 00:00:00.000000', '2026-06-09 00:00:00.000000', 2400.00, NULL, 1000.00, 1000.00, 3400.00, NULL, NULL, 0, 1, 0, 15.00, 10.00, 104, 4, 14, 0.00, b'1', 'TASA ANTIGUA', 95, NULL),
 (138, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-11-20 17:02:01.000000', '2026-06-10 12:17:15.000000', 'YAPE', 'EMAIL', '927255457', 1100.00, NULL, 1000.00, NULL, 'ACTIVO', 'Angélica Rocio Urquia Yshuiza ', '2024-12-21', '2024-12-21 00:00:00.000000', '2026-12-21 00:00:00.000000', 2400.00, NULL, 1000.00, 1000.00, 3400.00, NULL, NULL, 0, 1, 0, 10.00, 10.00, 105, 4, 14, 0.00, b'1', NULL, 95, NULL),
@@ -581,13 +584,13 @@ INSERT INTO `creditos` (`id`, `actualizado_por`, `creado_por`, `fecha_actualizac
 (143, 'jhony.elamante@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-06-29 15:25:27.000000', '2026-06-11 10:17:29.000000', 'YAPE', 'EMAIL', '968213801', 220.14, NULL, 0.00, NULL, 'PAGADO', 'Angélica Rocio Urquia Yshuiza ', '2024-11-01', '2024-11-01 00:00:00.000000', '2025-11-01 00:00:00.000000', 1141.79, NULL, 1500.00, 1500.00, 2557.06, NULL, NULL, 0, 12, 0, 10.00, 10.00, 81, 4, 14, 0.00, b'1', NULL, 95, NULL),
 (144, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-11-13 11:16:02.000000', '2026-06-11 10:25:11.000000', 'YAPE', 'EMAIL', '919715070', 587.05, NULL, 2526.93, NULL, 'ACTIVO', 'Angélica Rocio Urquia Yshuiza ', '2024-11-15', '2024-11-15 00:00:00.000000', '2026-12-15 00:00:00.000000', 6330.03, NULL, 4000.00, 4000.00, 10330.46, NULL, NULL, 0, 12, 0, 10.00, 10.00, 61, 4, 14, 0.00, b'1', NULL, 95, NULL);
 INSERT INTO `creditos` (`id`, `actualizado_por`, `creado_por`, `fecha_actualizacion`, `fecha_creacion`, `banco_desembolso`, `canal_estado_cuenta`, `cuenta_desembolso`, `cuota_mensual`, `cuotas_anuales`, `debe_actualidad`, `dia_pago_haberes`, `estado`, `evaluado_por`, `fecha_desembolso`, `fecha_inicio`, `fecha_vencimiento`, `ganancia_interes`, `meses_gratificacion`, `monto_aprobado`, `monto_credito`, `monto_total`, `numero_cuotas_aprobado`, `observacion_evaluador`, `periodo_gracia`, `plazo_meses`, `renovaciones`, `tasa_aprobada`, `tem`, `cliente_id`, `moneda_id`, `tipo_credito_id`, `descuento_retencion`, `exento_mora_automatica`, `motivo_descuento_tasa`, `analista_registro_id`, `credito_origen_id`) VALUES
-(145, 'roidertapia2000@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-10-27 08:42:12.000000', '2026-06-11 11:49:57.000000', 'YAPE', 'EMAIL', '952129089', 230.00, NULL, 200.00, NULL, 'ACTIVO', 'Angélica Rocio Urquia Yshuiza ', '2024-12-24', '2024-12-24 00:00:00.000000', '2026-11-24 00:00:00.000000', 690.00, NULL, 200.00, 200.00, 890.00, NULL, NULL, 0, 1, 0, 15.00, 15.00, 109, 4, 14, 0.00, b'1', NULL, 95, NULL),
+(145, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-11-23 10:08:56.000000', '2026-06-11 11:49:57.000000', 'YAPE', 'EMAIL', '952129089', 230.00, NULL, 200.00, NULL, 'ACTIVO', 'Angélica Rocio Urquia Yshuiza ', '2024-12-24', '2024-12-24 00:00:00.000000', '2026-12-24 00:00:00.000000', 720.00, NULL, 200.00, 200.00, 920.00, NULL, NULL, 0, 1, 0, 15.00, 15.00, 109, 4, 14, 0.00, b'1', NULL, 95, NULL),
 (146, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-09-07 15:57:28.000000', '2026-06-11 12:01:07.000000', 'YAPE', 'EMAIL', '976015869', 374.89, NULL, 2000.00, NULL, 'ACTIVO', 'Angélica Rocio Urquia Yshuiza ', '2025-01-04', '2025-01-04 00:00:00.000000', '2026-10-04 00:00:00.000000', 3599.09, NULL, 2000.00, 2000.00, 5599.09, NULL, NULL, 0, 8, 0, 10.00, 10.00, 78, 4, 14, 0.00, b'1', NULL, 95, NULL),
 (147, 'roidertapia2000@gmail.com', 'aquijesluis93@gmail.com', '2026-07-16 17:12:27.000000', '2026-06-11 17:39:09.000000', 'YAPE', 'EMAIL', '', 141.59, NULL, 0.00, NULL, 'PAGADO', 'Luis  Eduardo Aquijes Canales', '2026-06-11', '2026-06-11 00:00:00.000000', '2027-04-11 00:00:00.000000', 615.83, NULL, 800.00, 800.00, 1415.83, NULL, NULL, 0, 10, 0, 12.00, 12.00, 25, 4, 4, 0.00, b'1', NULL, 138, NULL),
 (148, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-08-06 11:31:01.000000', '2026-06-12 10:02:57.000000', 'YAPE', 'EMAIL', '931280424', 162.75, NULL, 0.00, NULL, 'PAGADO', 'Angélica Rocio Urquia Yshuiza ', '2025-03-30', '2025-03-30 00:00:00.000000', '2026-01-30 00:00:00.000000', 627.44, NULL, 1000.00, 1000.00, 1599.05, NULL, NULL, 0, 10, 0, 10.00, 10.00, 34, 4, 14, 0.00, b'0', NULL, 95, NULL),
-(150, 'roidertapia2000@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-11-02 16:34:45.000000', '2026-06-13 09:54:08.000000', 'YAPE', 'EMAIL', '950064063', 1417.00, NULL, 1300.00, NULL, 'ACTIVO', 'Angélica Rocio Urquia Yshuiza ', '2026-02-23', '2026-02-23 00:00:00.000000', '2026-10-23 00:00:00.000000', 1400.00, NULL, 1300.00, 1300.00, 2700.00, NULL, NULL, 0, 1, 0, 9.00, 10.00, 59, 4, 14, 0.00, b'0', 'TASA ANTIGUA', 95, NULL),
+(150, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-11-26 10:20:56.000000', '2026-06-13 09:54:08.000000', 'YAPE', 'EMAIL', '950064063', 1417.00, NULL, 1300.00, NULL, 'ACTIVO', 'Angélica Rocio Urquia Yshuiza ', '2026-02-23', '2026-02-23 00:00:00.000000', '2026-11-23 00:00:00.000000', 1600.00, NULL, 1300.00, 1300.00, 2900.00, NULL, NULL, 0, 1, 0, 9.00, 10.00, 59, 4, 14, 0.00, b'0', 'TASA ANTIGUA', 95, NULL),
 (151, 'jhony.elamante@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-08-14 12:07:02.000000', '2026-06-13 12:11:10.000000', 'YAPE', 'EMAIL', '962132992', 1430.00, NULL, 0.00, NULL, 'PAGADO', 'Angélica Rocio Urquia Yshuiza ', '2025-02-22', '2025-02-22 00:00:00.000000', '2026-05-22 00:00:00.000000', 1950.00, NULL, 1300.00, 1300.00, 3250.00, NULL, NULL, 0, 1, 0, 10.00, 10.00, 110, 4, 14, 0.00, b'1', NULL, 95, NULL),
-(152, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-11-12 18:06:05.000000', '2026-06-16 09:36:09.000000', 'YAPE', 'EMAIL', '', 208.17, NULL, 108.19, NULL, 'ACTIVO', 'Luis  Eduardo Aquijes Canales', '2026-06-16', '2026-06-16 00:00:00.000000', '2026-10-16 00:00:00.000000', 146.84, NULL, 500.00, 500.00, 646.84, NULL, NULL, 0, 3, 0, 12.00, 12.00, 43, 4, 4, 0.00, b'1', NULL, 138, NULL),
+(152, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-11-23 10:32:23.000000', '2026-06-16 09:36:09.000000', 'YAPE', 'EMAIL', '', 208.17, NULL, 108.19, NULL, 'ACTIVO', 'Luis  Eduardo Aquijes Canales', '2026-06-16', '2026-06-16 00:00:00.000000', '2026-11-16 00:00:00.000000', 169.15, NULL, 500.00, 500.00, 669.15, NULL, NULL, 0, 3, 0, 12.00, 12.00, 43, 4, 4, 0.00, b'1', NULL, 138, NULL),
 (153, 'roidertapia2000@gmail.com', 'aquijesluis93@gmail.com', '2026-07-01 21:35:30.000000', '2026-06-16 15:41:50.000000', 'YAPE', 'EMAIL', '', 112.00, NULL, 0.00, NULL, 'PAGADO', 'Luis  Eduardo Aquijes Canales', '2026-06-16', '2026-06-16 00:00:00.000000', '2026-07-16 00:00:00.000000', 12.00, NULL, 100.00, 100.00, 112.00, NULL, NULL, 0, 1, 0, 12.00, 12.00, 111, 4, 4, 0.00, b'1', NULL, 138, NULL),
 (154, 'angelicaurquiayshuiza@gmail.com', 'aquijesluis93@gmail.com', '2026-11-02 08:18:24.000000', '2026-06-18 17:28:10.000000', 'YAPE', 'EMAIL', '', 164.62, NULL, 0.00, NULL, 'PAGADO', 'Luis  Eduardo Aquijes Canales', '2026-06-18', '2026-06-18 00:00:00.000000', '2026-10-18 00:00:00.000000', 158.48, NULL, 500.00, 500.00, 658.48, NULL, NULL, 0, 4, 0, 12.00, 12.00, 112, 4, 4, 0.00, b'1', NULL, 138, NULL),
 (155, 'mdolicg@gmail.com', 'mdolicg@gmail.com', '2026-06-26 15:31:09.000000', '2026-06-26 14:41:55.000000', '', 'EMAIL', '', 187.44, NULL, 0.00, NULL, 'REFINANCIADO', 'Miguel A. Dolic Grandez', '2025-05-02', '2025-05-02 00:00:00.000000', '2026-01-02 00:00:00.000000', 499.59, NULL, 1000.00, 1000.00, 1499.59, NULL, NULL, 0, 8, 0, 10.00, 10.00, 70, 4, 14, 0.00, b'0', NULL, 117, NULL),
@@ -620,9 +623,9 @@ INSERT INTO `creditos` (`id`, `actualizado_por`, `creado_por`, `fecha_actualizac
 (185, 'angelicaurquiayshuiza@gmail.com', 'jhony.elamante@gmail.com', '2026-10-15 15:16:32.000000', '2026-07-27 18:20:51.000000', 'YAPE', 'EMAIL', '950783746', 208.29, NULL, 1233.25, NULL, 'ACTIVO', 'JHONY MOLOCHO TRUJILLO ', '2026-05-15', '2026-05-15 00:00:00.000000', '2027-05-15 00:00:00.000000', 1134.75, NULL, 1362.00, 1362.00, 2496.00, NULL, NULL, 0, 12, 0, 10.85, 9.00, 28, 4, 4, 0.00, b'1', 'AMPLIACION ', 224, NULL),
 (186, 'angelicaurquiayshuiza@gmail.com', 'jhony.elamante@gmail.com', '2026-11-05 16:54:59.000000', '2026-07-27 18:42:03.000000', 'YAPE', 'EMAIL', '923755973', 191.03, NULL, 1528.34, NULL, 'ACTIVO', 'JHONY MOLOCHO TRUJILLO ', '2026-06-11', '2026-06-11 00:00:00.000000', '2027-12-11 00:00:00.000000', 1620.63, NULL, 1818.00, 1818.00, 3438.63, NULL, NULL, 0, 18, 0, 7.78, 9.00, 97, 4, 4, 0.00, b'1', 'AMPLIACION ', 224, NULL),
 (187, 'angelicaurquiayshuiza@gmail.com', 'jhony.elamante@gmail.com', '2026-11-05 12:31:26.000000', '2026-08-05 17:39:41.000000', 'YAPE', 'EMAIL', '', 139.65, NULL, 837.24, NULL, 'ACTIVO', 'JHONY MOLOCHO TRUJILLO ', '2026-08-05', '2026-08-05 00:00:00.000000', '2027-08-05 00:00:00.000000', 675.81, NULL, 1000.00, 1000.00, 1675.81, NULL, NULL, 0, 12, 0, 9.00, 9.00, 129, 4, 4, 0.00, b'0', NULL, 224, NULL),
-(188, 'angelicaurquiayshuiza@gmail.com', 'jhony.elamante@gmail.com', '2026-10-07 08:18:51.000000', '2026-08-07 12:04:07.000000', '', 'EMAIL', '', 267.50, NULL, 866.65, NULL, 'ACTIVO', 'JHONY MOLOCHO TRUJILLO ', '2026-08-07', '2026-08-07 00:00:00.000000', '2027-02-07 00:00:00.000000', 405.03, NULL, 1200.00, 1200.00, 1605.03, NULL, NULL, 0, 6, 0, 9.00, 9.00, 51, 4, 4, 0.00, b'0', NULL, 224, NULL),
-(189, 'angelicaurquiayshuiza@gmail.com', 'jhony.elamante@gmail.com', '2026-11-13 11:45:09.000000', '2026-08-19 12:09:44.000000', NULL, NULL, NULL, 57.51, NULL, 87.14, NULL, 'ACTIVO', NULL, '2025-10-14', '2025-10-14 00:00:00.000000', '2026-11-14 00:00:00.000000', 246.71, NULL, 300.00, 300.00, 367.04, NULL, NULL, 0, 10, 0, NULL, 14.00, 75, 4, 14, NULL, NULL, NULL, 224, 90),
-(190, 'angelicaurquiayshuiza@gmail.com', 'jhony.elamante@gmail.com', '2026-11-12 18:11:59.000000', '2026-08-22 11:28:14.000000', NULL, NULL, NULL, 82.78, NULL, 897.16, NULL, 'ACTIVO', NULL, '2026-08-22', '2026-08-22 11:28:14.000000', '2031-02-22 11:28:14.000000', 3558.95, NULL, 911.00, 911.00, 4469.95, NULL, NULL, 0, 54, 0, NULL, 9.00, 32, 4, 4, NULL, NULL, NULL, 224, 26),
+(188, 'angelicaurquiayshuiza@gmail.com', 'jhony.elamante@gmail.com', '2026-11-25 16:52:16.000000', '2026-08-07 12:04:07.000000', '', 'EMAIL', '', 267.50, NULL, 677.15, NULL, 'ACTIVO', 'JHONY MOLOCHO TRUJILLO ', '2026-08-07', '2026-08-07 00:00:00.000000', '2027-02-07 00:00:00.000000', 405.03, NULL, 1200.00, 1200.00, 1605.03, NULL, NULL, 0, 6, 0, 9.00, 9.00, 51, 4, 4, 0.00, b'0', NULL, 224, NULL),
+(189, 'angelicaurquiayshuiza@gmail.com', 'jhony.elamante@gmail.com', '2026-11-23 11:38:05.000000', '2026-08-19 12:09:44.000000', NULL, NULL, NULL, 57.51, NULL, 87.14, NULL, 'ACTIVO', NULL, '2025-10-14', '2025-10-14 00:00:00.000000', '2026-11-14 00:00:00.000000', 264.41, NULL, 300.00, 300.00, 384.74, NULL, NULL, 0, 10, 0, NULL, 14.00, 75, 4, 14, NULL, NULL, NULL, 224, 90),
+(190, 'jhony.elamante@gmail.com', 'jhony.elamante@gmail.com', '2026-11-23 08:54:18.000000', '2026-08-22 11:28:14.000000', NULL, NULL, NULL, 82.78, NULL, 895.12, NULL, 'ACTIVO', NULL, '2026-08-22', '2026-08-22 11:28:14.000000', '2031-02-22 11:28:14.000000', 3558.95, NULL, 911.00, 911.00, 4469.95, NULL, NULL, 0, 54, 0, NULL, 9.00, 32, 4, 4, NULL, NULL, NULL, 224, 26),
 (191, 'kgolacgo@gmail.com', 'kgolacgo@gmail.com', '2026-08-24 17:05:57.000000', '2026-08-24 17:05:57.000000', 'BBVA', 'EMAIL', '01181400028320839213', NULL, NULL, NULL, NULL, 'SOLICITADO', NULL, NULL, '2026-08-24 17:05:57.000000', NULL, NULL, NULL, NULL, 1000.00, NULL, NULL, NULL, 0, 12, 0, NULL, 9.00, 130, 4, 4, NULL, NULL, NULL, NULL, NULL),
 (192, 'Jhonycr7.serynoparecer@gmail.com', 'Jhonycr7.serynoparecer@gmail.com', '2026-09-04 18:04:01.000000', '2026-09-04 18:04:01.000000', 'YAPE', 'EMAIL', '900402749', NULL, NULL, NULL, NULL, 'SOLICITADO', NULL, NULL, '2026-09-04 18:04:01.000000', NULL, NULL, NULL, NULL, 1000.00, NULL, NULL, NULL, 0, 12, 0, NULL, 9.00, 132, 4, 4, NULL, NULL, NULL, NULL, NULL),
 (193, 'angelicaurquiayshuiza@gmail.com', 'jhony.elamante@gmail.com', '2026-10-27 10:54:54.000000', '2025-05-23 18:32:36.000000', NULL, NULL, NULL, 55.34, NULL, 289.66, NULL, 'ACTIVO', NULL, '2025-05-23', '2025-05-23 18:32:36.000000', '2026-10-23 00:00:00.000000', 589.27, NULL, 300.00, 300.00, 889.27, NULL, NULL, 0, 12, 0, NULL, 15.00, 64, 4, 14, NULL, NULL, NULL, 224, 72),
@@ -634,13 +637,11 @@ INSERT INTO `creditos` (`id`, `actualizado_por`, `creado_por`, `fecha_actualizac
 (199, 'sandragonzaga32@gmail.com', 'sandragonzaga32@gmail.com', '2026-10-16 11:42:48.000000', '2026-10-16 11:42:48.000000', 'BCP', 'EMAIL', '00243519038470209667', NULL, NULL, NULL, NULL, 'SOLICITADO', NULL, NULL, '2026-10-16 11:42:48.000000', NULL, NULL, NULL, NULL, 1000.00, NULL, NULL, NULL, 0, 12, 0, NULL, 9.00, 141, 4, 4, NULL, NULL, NULL, NULL, NULL),
 (200, 'roidertapia2000@gmail.com', 'rociosantimar@gmail.com', '2026-11-17 12:47:53.000000', '2026-10-27 16:19:48.000000', 'BCP', 'EMAIL', '43575752908006', NULL, NULL, NULL, NULL, 'RECHAZADO', 'roidertapia2000@gmail.com', NULL, '2026-10-27 16:19:48.000000', NULL, NULL, NULL, 3500.00, 3500.00, NULL, NULL, 'rechazo ', 0, 12, 0, 5.00, 5.00, 57, 4, 4, 0.00, NULL, NULL, NULL, NULL),
 (201, 'jhony.elamante@gmail.com', 'jhony.elamante@gmail.com', '2026-10-29 12:16:07.000000', '2026-10-29 12:16:07.000000', 'BCP', 'EMAIL', '', 342.64, NULL, 3000.00, NULL, 'ACTIVO', 'JHONY MOLOCHO TRUJILLO ', '2026-10-29', '2026-10-29 00:00:00.000000', '2028-04-29 00:00:00.000000', 3167.39, NULL, 3000.00, 3000.00, 6167.39, NULL, NULL, 0, 18, 0, 9.00, 9.00, 57, 4, 4, 0.00, b'0', NULL, 224, NULL),
-(202, 'roidertapia2000@gmail.com', 'dailyqp15@gmail.com', '2026-11-20 17:36:04.000000', '2026-11-16 09:30:20.000000', 'YAPE', 'EMAIL', '901988230', NULL, NULL, NULL, NULL, 'APROBADO', 'roidertapia2000@gmail.com', NULL, '2026-11-16 09:30:20.000000', NULL, NULL, NULL, 1000.00, 1000.00, NULL, NULL, 'si', 0, 12, 0, 5.00, 5.00, 144, 4, 4, 0.00, NULL, NULL, NULL, NULL),
 (203, 'kenyair386@gmail.com', 'kenyair386@gmail.com', '2026-11-16 09:46:14.000000', '2026-11-16 09:46:14.000000', 'YAPE', 'FISICO', '961392929', NULL, NULL, NULL, NULL, 'SOLICITADO', NULL, NULL, '2026-11-16 09:46:14.000000', NULL, NULL, NULL, NULL, 1000.00, NULL, NULL, NULL, 0, 12, 0, NULL, 9.00, 145, 4, 4, NULL, NULL, NULL, NULL, NULL),
 (204, 'bkatiuska1990@gmail.com', 'bkatiuska1990@gmail.com', '2026-11-16 10:49:59.000000', '2026-11-16 10:49:59.000000', 'NACION', 'EMAIL', '01855000455052210742', NULL, NULL, NULL, NULL, 'SOLICITADO', NULL, NULL, '2026-11-16 10:49:59.000000', NULL, NULL, NULL, NULL, 2000.00, NULL, NULL, NULL, 0, 40, 0, NULL, 9.00, 146, 4, 4, NULL, NULL, NULL, NULL, NULL),
-(205, 'jhony.elamante@gmail.com', 'jhony.elamante@gmail.com', '2026-11-20 10:30:04.000000', '2026-11-20 10:30:04.000000', 'BCP', 'EMAIL', '00243517142325902367', NULL, NULL, NULL, NULL, 'APROBADO', 'JHONY MOLOCHO TRUJILLO ', '2026-11-20', '2026-11-20 00:00:00.000000', NULL, NULL, NULL, 500.00, 500.00, NULL, NULL, NULL, 0, 6, 0, 12.00, 12.00, 144, 4, 4, 0.00, b'0', NULL, 224, NULL),
-(206, 'roidertapia2000@gmail.com', 'roidertapia2000@gmail.com', '2026-11-20 17:33:51.000000', '2026-11-20 17:33:51.000000', 'BCP', 'EMAIL', '00243517142325902367', NULL, NULL, NULL, NULL, 'APROBADO', 'Roider Maluquiz Tapia', '2026-11-20', '2026-11-20 00:00:00.000000', NULL, NULL, NULL, 500.00, 500.00, NULL, NULL, NULL, 0, 6, 0, 12.00, 12.00, 144, 4, 4, NULL, b'0', NULL, 209, NULL),
-(207, 'mdolicg@gmail.com', 'mdolicg@gmail.com', '2026-11-20 17:51:04.000000', '2026-11-20 17:51:04.000000', 'BCP', 'EMAIL', '00243517142325902367', NULL, NULL, NULL, NULL, 'APROBADO', 'Miguel A. Dolic Grandez', '2026-11-21', '2026-11-21 00:00:00.000000', NULL, NULL, NULL, 500.00, 500.00, NULL, NULL, NULL, 0, 6, 0, 12.00, 12.00, 144, 4, 4, NULL, b'0', NULL, 117, NULL),
-(208, 'mdolicg@gmail.com', 'mdolicg@gmail.com', '2026-11-21 08:32:30.000000', '2026-11-21 08:32:30.000000', 'INTERBANK', 'EMAIL', '00243517142325902367', NULL, NULL, NULL, NULL, 'APROBADO', 'Miguel A. Dolic Grandez', '2026-11-21', '2026-11-21 00:00:00.000000', NULL, NULL, NULL, 500.00, 500.00, NULL, NULL, NULL, 0, 6, 0, 12.00, 12.00, 144, 4, 4, 0.00, b'0', NULL, 117, NULL);
+(205, 'mdolicg@gmail.com', 'jhony.elamante@gmail.com', '2026-11-21 08:59:38.000000', '2026-11-20 10:30:04.000000', 'BCP', 'EMAIL', '00243517142325902367', 121.61, NULL, 500.00, NULL, 'ACTIVO', 'JHONY MOLOCHO TRUJILLO ', '2026-11-21', '2026-11-21 00:00:00.000000', '2027-05-21 00:00:00.000000', 229.69, NULL, 500.00, 500.00, 729.69, NULL, NULL, 0, 6, 0, 12.00, 12.00, 144, 4, 4, 0.00, b'0', NULL, 224, NULL),
+(211, 'riquimaxrt@gmail.com', 'riquimaxrt@gmail.com', '2026-11-23 11:08:54.000000', '2026-11-23 11:08:54.000000', 'BBVA', 'EMAIL', '01181400026225138713', NULL, NULL, NULL, NULL, 'SOLICITADO', NULL, NULL, '2026-11-23 11:08:54.000000', NULL, NULL, NULL, NULL, 3000.00, NULL, NULL, NULL, 0, 12, 0, NULL, 5.00, 148, 4, 11, NULL, NULL, NULL, NULL, NULL),
+(212, 'jhony.elamante@gmail.com', 'jhony.elamante@gmail.com', '2026-11-25 18:10:30.000000', '2026-11-25 18:10:30.000000', 'YAPE', 'EMAIL', '', 280.68, NULL, 674.15, NULL, 'ACTIVO', 'JHONY MOLOCHO TRUJILLO ', '2026-11-25', '2026-11-25 00:00:00.000000', '2027-02-25 00:00:00.000000', 167.89, NULL, 674.15, 674.15, 842.04, NULL, NULL, 0, 3, 0, 12.00, 12.00, 51, 4, 4, 0.00, b'0', NULL, 224, NULL);
 
 -- --------------------------------------------------------
 
@@ -669,7 +670,8 @@ INSERT INTO `cuentas_bancarias` (`id`, `actualizado_por`, `creado_por`, `fecha_a
 (8, 'dolicmiki96@gmail.com', 'dolicmiki96@gmail.com', '2026-06-06 12:15:17.000000', '2026-06-06 12:15:17.000000', 'YAPE', NULL, 'ACTIVA', '934634772', 70),
 (9, 'rociosantimar@gmail.com', 'rociosantimar@gmail.com', '2026-10-27 16:11:13.000000', '2026-10-27 16:11:13.000000', 'YAPE', NULL, 'ACTIVA', '923532833', 57),
 (10, 'rociosantimar@gmail.com', 'rociosantimar@gmail.com', '2026-10-27 16:11:13.000000', '2026-10-27 16:11:13.000000', 'YAPE', NULL, 'ACTIVA', '930779034', 57),
-(11, 'dailyqp15@gmail.com', 'dailyqp15@gmail.com', '2026-11-16 09:32:42.000000', '2026-11-16 09:32:42.000000', 'YAPE', NULL, 'ACTIVA', '901988230', 144);
+(11, 'dailyqp15@gmail.com', 'dailyqp15@gmail.com', '2026-11-16 09:32:42.000000', '2026-11-16 09:32:42.000000', 'YAPE', NULL, 'ACTIVA', '901988230', 144),
+(12, 'riquimaxrt@gmail.com', 'riquimaxrt@gmail.com', '2026-11-23 14:05:07.000000', '2026-11-23 14:05:07.000000', 'BBVA', NULL, 'ACTIVA', '01181400026225138713', 148);
 
 -- --------------------------------------------------------
 
@@ -729,7 +731,7 @@ INSERT INTO `cuentas_virtuales` (`id`, `actualizado_por`, `creado_por`, `fecha_a
 (51, 'aquijesluis93@gmail.com', 'aquijesluis93@gmail.com', '2026-06-08 17:30:51.000000', '2026-06-05 17:26:35.000000', 'ACTIVA', 'PEN', 'INF-48-9173', 4000.00, 0.00, 48),
 (52, 'aquijesluis93@gmail.com', 'aquijesluis93@gmail.com', '2026-06-05 17:31:51.000000', '2026-06-05 17:31:51.000000', 'ACTIVA', 'PEN', 'INF-49-5080', 300.00, 0.00, 49),
 (53, 'angelicaurquiayshuiza@gmail.com', 'angelicaurquiayshuiza@gmail.com', '2026-06-05 18:06:56.000000', '2026-06-05 17:35:06.000000', 'ACTIVA', 'PEN', 'INF-50-5164', 1100.00, 0.00, 50),
-(54, 'jhony.elamante@gmail.com', 'aquijesluis93@gmail.com', '2026-08-07 12:04:07.000000', '2026-06-05 17:37:23.000000', 'ACTIVA', 'PEN', 'INF-51-4820', 2900.00, 0.00, 51),
+(54, 'jhony.elamante@gmail.com', 'aquijesluis93@gmail.com', '2026-11-25 18:10:30.000000', '2026-06-05 17:37:23.000000', 'ACTIVA', 'PEN', 'INF-51-4820', 3574.15, 0.00, 51),
 (55, 'aquijesluis93@gmail.com', 'aquijesluis93@gmail.com', '2026-06-05 17:42:53.000000', '2026-06-05 17:42:53.000000', 'ACTIVA', 'PEN', 'INF-52-5163', 300.00, 0.00, 52),
 (56, 'aquijesluis93@gmail.com', 'aquijesluis93@gmail.com', '2026-06-05 17:55:51.000000', '2026-06-05 17:55:51.000000', 'ACTIVA', 'PEN', 'INF-53-8829', 1300.00, 0.00, 53),
 (57, 'jhony.elamante@gmail.com', 'aquijesluis93@gmail.com', '2026-06-30 09:19:18.000000', '2026-06-05 18:10:29.000000', 'ACTIVA', 'PEN', 'INF-54-8940', 4100.00, 0.00, 54),
@@ -811,9 +813,11 @@ INSERT INTO `cuentas_virtuales` (`id`, `actualizado_por`, `creado_por`, `fecha_a
 (138, 'sandragonzaga32@gmail.com', 'sandragonzaga32@gmail.com', '2026-10-15 15:56:17.000000', '2026-10-15 15:56:17.000000', 'ACTIVA', 'PEN', 'INF-141-4380', 0.00, 0.00, 141),
 (139, 'seheg95757@iconcubic.com', 'seheg95757@iconcubic.com', '2026-10-16 10:54:02.000000', '2026-10-16 10:54:02.000000', 'ACTIVA', 'PEN', 'INF-142-9891', 0.00, 0.00, 142),
 (140, 'shandheyyy@gmail.com', 'shandheyyy@gmail.com', '2026-10-27 08:48:14.000000', '2026-10-27 08:48:14.000000', 'ACTIVA', 'PEN', 'INF-143-2825', 0.00, 0.00, 143),
-(141, 'dailyqp15@gmail.com', 'dailyqp15@gmail.com', '2026-11-16 09:22:32.000000', '2026-11-16 09:22:32.000000', 'ACTIVA', 'PEN', 'INF-144-9619', 0.00, 0.00, 144),
+(141, 'mdolicg@gmail.com', 'dailyqp15@gmail.com', '2026-11-21 08:59:38.000000', '2026-11-16 09:22:32.000000', 'ACTIVA', 'PEN', 'INF-144-9619', 500.00, 0.00, 144),
 (142, 'kenyair386@gmail.com', 'kenyair386@gmail.com', '2026-11-16 09:41:38.000000', '2026-11-16 09:41:38.000000', 'ACTIVA', 'PEN', 'INF-145-8232', 0.00, 0.00, 145),
-(143, 'bkatiuska1990@gmail.com', 'bkatiuska1990@gmail.com', '2026-11-16 10:26:36.000000', '2026-11-16 10:26:36.000000', 'ACTIVA', 'PEN', 'INF-146-5948', 0.00, 0.00, 146);
+(143, 'bkatiuska1990@gmail.com', 'bkatiuska1990@gmail.com', '2026-11-16 10:26:36.000000', '2026-11-16 10:26:36.000000', 'ACTIVA', 'PEN', 'INF-146-5948', 0.00, 0.00, 146),
+(144, 'riquimaxrt@gmail.com', 'riquimaxrt@gmail.com', '2026-11-23 11:02:26.000000', '2026-11-23 11:02:26.000000', 'ACTIVA', 'PEN', 'INF-148-8498', 0.00, 0.00, 148),
+(145, 'onlinestorepc@gmail.com', 'onlinestorepc@gmail.com', '2026-11-25 08:58:29.000000', '2026-11-25 08:58:29.000000', 'ACTIVA', 'PEN', 'INF-149-2349', 0.00, 0.00, 149);
 
 -- --------------------------------------------------------
 
@@ -914,7 +918,7 @@ INSERT INTO `cuotas` (`id`, `capital`, `comision`, `dias_atraso`, `es_gracia`, `
 (256, 276.70, 0.00, 0, b'0', 'MORA', NULL, '2026-08-20', 276.44, 0.00, NULL, NULL, 10, NULL, 250.11, 3178.79, 0.00, 803.25, 28, NULL, NULL, NULL, NULL, NULL, NULL),
 (257, 298.84, 0.00, 0, b'0', 'MORA', NULL, '2026-09-20', 254.30, 0.00, NULL, NULL, 11, NULL, 250.11, 2879.95, 0.00, 803.25, 28, NULL, NULL, NULL, NULL, NULL, NULL),
 (258, 322.74, 0.00, 0, b'0', 'MORA', NULL, '2026-10-20', 230.40, 0.00, NULL, NULL, 12, NULL, 250.11, 2557.21, 0.00, 803.25, 28, NULL, NULL, NULL, NULL, NULL, NULL),
-(259, 348.56, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-20', 204.58, 0.00, NULL, NULL, 13, NULL, 0.00, 2208.65, 0.00, 553.14, 28, NULL, NULL, NULL, NULL, NULL, NULL),
+(259, 348.56, 0.00, 0, b'0', 'MORA', NULL, '2026-11-20', 204.58, 0.00, NULL, NULL, 13, NULL, 250.11, 2208.65, 0.00, 803.25, 28, NULL, NULL, NULL, NULL, NULL, NULL),
 (260, 376.45, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-20', 176.69, 0.00, NULL, NULL, 14, NULL, 0.00, 1832.20, 0.00, 553.14, 28, NULL, NULL, NULL, NULL, NULL, NULL),
 (261, 406.56, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-01-20', 146.58, 0.00, NULL, NULL, 15, NULL, 0.00, 1425.64, 0.00, 553.14, 28, NULL, NULL, NULL, NULL, NULL, NULL),
 (262, 439.09, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-02-20', 114.05, 0.00, NULL, NULL, 16, NULL, 0.00, 986.55, 0.00, 553.14, 28, NULL, NULL, NULL, NULL, NULL, NULL),
@@ -1052,7 +1056,7 @@ INSERT INTO `cuotas` (`id`, `capital`, `comision`, `dias_atraso`, `es_gracia`, `
 (398, 45.27, 0.00, 0, b'0', 'PAGADO', '2026-08-19', '2026-08-19', 72.14, 0.00, 'YAPE', '11146446', 3, NULL, 0.00, 676.17, 0.00, 117.41, 56, NULL, NULL, '/uploads/user-00968958/comprobantes/1787066708097_WhatsApp_Image_2026-08-18_at_10_21_18_AM.jpeg', 117.41, NULL, 0.00),
 (399, 49.79, 0.00, 0, b'0', 'PAGADO', '2026-09-19', '2026-09-19', 67.62, 0.00, 'YAPE', '07289291', 4, NULL, 0.00, 626.38, 0.00, 117.41, 56, NULL, NULL, '/uploads/user-00968958/comprobantes/1789829248513_WhatsApp_Image_2026-09-19_at_9_45_25_AM.jpeg', 117.41, NULL, 0.00),
 (400, 54.77, 0.00, 0, b'0', 'PAGADO', '2026-10-19', '2026-10-19', 62.64, 0.00, 'YAPE', '24262859', 5, NULL, 0.00, 571.61, 0.00, 117.41, 56, NULL, NULL, '/uploads/user-00968958/comprobantes/1792536070601_WhatsApp_Image_2026-10-20_at_4_56_24_PM.jpeg', 117.41, NULL, 0.00),
-(401, 60.25, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-19', 57.16, 0.00, NULL, NULL, 6, NULL, 0.00, 511.36, 0.00, 117.41, 56, NULL, NULL, NULL, NULL, NULL, NULL),
+(401, 60.25, 0.00, 0, b'0', 'MORA', NULL, '2026-11-19', 57.16, 0.00, NULL, NULL, 6, NULL, 34.30, 511.36, 0.00, 151.71, 56, NULL, NULL, NULL, NULL, NULL, NULL),
 (402, 66.27, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-19', 51.14, 0.00, NULL, NULL, 7, NULL, 0.00, 445.09, 0.00, 117.41, 56, NULL, NULL, NULL, NULL, NULL, NULL),
 (403, 72.90, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-01-19', 44.51, 0.00, NULL, NULL, 8, NULL, 0.00, 372.19, 0.00, 117.41, 56, NULL, NULL, NULL, NULL, NULL, NULL),
 (404, 80.19, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-02-19', 37.22, 0.00, NULL, NULL, 9, NULL, 0.00, 292.00, 0.00, 117.41, 56, NULL, NULL, NULL, NULL, NULL, NULL),
@@ -2343,7 +2347,7 @@ INSERT INTO `cuotas` (`id`, `capital`, `comision`, `dias_atraso`, `es_gracia`, `
 (23794, 74.35, 0.00, 0, b'0', 'PAGADO_PARCIAL', '2026-10-15', '2026-08-15', 133.65, 0.00, 'EFECTIVO', 'EFECTIVO-397653', 3, NULL, 73.99, 1160.05, 0.00, 281.99, 185, NULL, NULL, NULL, 98.00, 0.00, 0.00),
 (23795, 82.42, 0.00, 0, b'0', 'MORA', NULL, '2026-09-15', 125.58, 0.00, NULL, NULL, 4, NULL, 73.99, 1077.63, 0.00, 281.99, 185, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (23796, 91.37, 0.00, 0, b'0', 'MORA', NULL, '2026-10-15', 116.63, 0.00, NULL, NULL, 5, NULL, 73.99, 986.26, 0.00, 281.99, 185, NULL, NULL, NULL, NULL, 0.00, 0.00),
-(23797, 101.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-15', 107.00, 0.00, NULL, NULL, 6, NULL, 0.00, 884.98, 0.00, 208.00, 185, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(23797, 101.00, 0.00, 0, b'0', 'MORA', NULL, '2026-11-15', 107.00, 0.00, NULL, NULL, 6, NULL, 73.99, 884.98, 0.00, 281.99, 185, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (23798, 112.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-15', 96.00, 0.00, NULL, NULL, 7, NULL, 0.00, 772.71, 0.00, 208.00, 185, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (23799, 124.45, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-01-15', 83.55, 0.00, NULL, NULL, 8, NULL, 0.00, 648.26, 0.00, 208.00, 185, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (23800, 137.50, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-02-15', 70.50, 0.00, NULL, NULL, 9, NULL, 0.00, 510.31, 0.00, 208.00, 185, NULL, NULL, NULL, NULL, 0.00, 0.00),
@@ -2374,7 +2378,7 @@ INSERT INTO `cuotas` (`id`, `capital`, `comision`, `dias_atraso`, `es_gracia`, `
 (23873, 2.46, 0.00, 1, b'0', 'MORA', NULL, '2026-08-22', 116.44, 0.00, NULL, NULL, 4, NULL, 77.76, 1291.31, 0.00, 242.70, 158, NULL, NULL, NULL, NULL, 46.04, 0.00),
 (23874, 2.68, 0.00, 4, b'0', 'MORA', NULL, '2026-09-22', 116.22, 0.00, NULL, NULL, 5, NULL, 77.76, 1288.63, 0.00, 242.70, 158, NULL, NULL, NULL, NULL, 46.04, 0.00),
 (23875, 2.92, 0.00, 4, b'0', 'MORA', NULL, '2026-10-22', 115.98, 0.00, NULL, NULL, 6, NULL, 77.76, 1285.71, 0.00, 242.70, 158, NULL, NULL, NULL, NULL, 46.04, 0.00),
-(23876, 3.19, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-22', 115.71, 0.00, NULL, NULL, 7, NULL, 0.00, 1282.52, 0.00, 164.94, 158, NULL, NULL, NULL, NULL, 46.04, 0.00),
+(23876, 3.19, 0.00, 4, b'0', 'MORA', NULL, '2026-11-22', 115.71, 0.00, NULL, NULL, 7, NULL, 77.76, 1282.52, 0.00, 242.70, 158, NULL, NULL, NULL, NULL, 46.04, 0.00),
 (23877, 3.47, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-22', 115.43, 0.00, NULL, NULL, 8, NULL, 0.00, 1279.05, 0.00, 164.94, 158, NULL, NULL, NULL, NULL, 46.04, 0.00),
 (23878, 3.79, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-01-22', 115.11, 0.00, NULL, NULL, 9, NULL, 0.00, 1275.26, 0.00, 164.94, 158, NULL, NULL, NULL, NULL, 46.04, 0.00),
 (23879, 4.13, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-02-22', 114.77, 0.00, NULL, NULL, 10, NULL, 0.00, 1271.13, 0.00, 164.94, 158, NULL, NULL, NULL, NULL, 46.04, 0.00),
@@ -2441,7 +2445,7 @@ INSERT INTO `cuotas` (`id`, `capital`, `comision`, `dias_atraso`, `es_gracia`, `
 (23940, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-09-03', 45.00, 0.00, NULL, NULL, 26, NULL, 18.00, 300.00, 0.00, 63.00, 141, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (23941, 159.50, 0.00, 0, b'0', 'PAGADO', '2026-09-07', '2026-09-07', 108.00, 0.00, 'YAPE', '35309127', 1, NULL, 0.00, 1040.50, 0.00, 267.50, 188, NULL, NULL, '/uploads/user-76868795/comprobantes/1788873828954_WhatsApp_Image_2026-09-07_at_10_51_52_PM.jpeg', 267.50, 0.00, 0.00),
 (23942, 173.85, 0.00, 0, b'0', 'PAGADO', '2026-10-07', '2026-10-07', 93.65, 0.00, 'YAPE', '01633805', 2, NULL, 0.00, 866.65, 0.00, 267.50, 188, NULL, NULL, '/uploads/user-76868795/comprobantes/1791379131031_WhatsApp_Image_2026-10-07_at_7_16_43_AM.jpeg', 267.50, 0.00, 0.00),
-(23943, 189.50, 0.00, 4, b'0', 'MORA', NULL, '2026-11-07', 78.00, 0.00, NULL, NULL, 3, NULL, 52.00, 677.15, 0.00, 319.50, 188, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(23943, 189.50, 0.00, 0, b'0', 'PAGADO', '2026-11-07', '2026-11-07', 78.00, 0.00, 'YAPE', '23534692', 3, NULL, 0.00, 677.15, 0.00, 267.50, 188, NULL, NULL, '/uploads/user-76868795/comprobantes/1795643535733_WhatsApp_Image_2026-11-25_at_4_49_05_PM.jpeg', 319.50, 0.00, 0.00),
 (23944, 206.56, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-07', 60.94, 0.00, NULL, NULL, 4, NULL, 0.00, 470.59, 0.00, 267.50, 188, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (23945, 225.15, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-01-07', 42.35, 0.00, NULL, NULL, 5, NULL, 0.00, 245.44, 0.00, 267.50, 188, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (23946, 245.44, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-02-07', 22.09, 0.00, NULL, NULL, 6, NULL, 0.00, 0.00, 0.00, 267.53, 188, NULL, NULL, NULL, NULL, 0.00, 0.00),
@@ -2450,7 +2454,7 @@ INSERT INTO `cuotas` (`id`, `capital`, `comision`, `dias_atraso`, `es_gracia`, `
 (23969, 17.68, 0.00, 0, b'0', 'PAGADO', '2025-12-14', '2025-12-14', 39.83, 0.00, 'EFECTIVO', 'EFECTIVO-886651', 2, NULL, 6.29, 266.81, 0.00, 75.83, 189, NULL, NULL, NULL, 78.54, 12.03, 0.00),
 (23970, 20.16, 0.00, 218, b'0', 'MORA', '2026-01-14', '2026-01-14', 37.35, 0.00, 'EFECTIVO', 'EFECTIVO-052393', 3, NULL, 5.23, 246.65, 0.00, 74.77, 189, NULL, NULL, NULL, 22.00, 12.03, 0.00),
 (23971, 22.98, 0.00, 0, b'0', 'MORA', NULL, '2026-02-14', 34.53, 0.00, NULL, NULL, 4, NULL, 5.23, 223.67, 0.00, 74.77, 189, NULL, NULL, NULL, NULL, 12.03, 0.00),
-(23972, 44.00, 0.00, 0, b'0', 'MORA', NULL, '2026-03-14', 7.00, 0.00, NULL, NULL, 5, NULL, 5.23, 197.47, 0.00, 68.26, 189, NULL, NULL, NULL, NULL, 12.03, 0.00),
+(23972, 44.00, 0.00, 0, b'0', 'MORA', NULL, '2026-03-14', 12.30, 0.00, NULL, NULL, 5, NULL, 5.23, 197.47, 0.00, 73.56, 189, NULL, NULL, NULL, NULL, 12.03, 0.00),
 (23973, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-04-14', 12.30, 0.00, NULL, NULL, 6, NULL, 5.23, 167.61, 0.00, 29.56, 189, NULL, NULL, NULL, NULL, 12.03, 0.00),
 (23974, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-05-14', 12.30, 0.00, NULL, NULL, 7, NULL, 5.23, 133.57, 0.00, 29.56, 189, NULL, NULL, NULL, NULL, 12.03, 0.00),
 (23975, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-06-14', 12.30, 0.00, NULL, NULL, 8, NULL, 5.23, 94.76, 0.00, 29.56, 189, NULL, NULL, NULL, NULL, 12.03, 0.00),
@@ -2468,7 +2472,7 @@ INSERT INTO `cuotas` (`id`, `capital`, `comision`, `dias_atraso`, `es_gracia`, `
 (23987, 1.57, 0.00, 0, b'0', 'PAGADO', '2027-05-22', '2027-05-22', 81.21, 0.00, 'YAPE', '20936647', 9, NULL, 0.00, 900.74, 0.00, 99.74, 190, NULL, NULL, '/uploads/user-00823013/comprobantes/1793054381090_WhatsApp_Image_2026-10-26_at_5_36_23_PM.jpeg', 99.74, 16.96, 0.00),
 (23988, 1.71, 0.00, 0, b'0', 'PAGADO', '2027-06-22', '2027-06-22', 81.07, 0.00, 'YAPE', '5158eg6', 10, NULL, 0.00, 899.03, 0.00, 99.74, 190, NULL, NULL, '/uploads/user-00823013/comprobantes/1793798853795_WhatsApp_Image_2026-11-03_at_7_46_32_PM.jpeg', 99.74, 16.96, 0.00),
 (23989, 1.87, 0.00, 0, b'0', 'PAGADO', '2027-07-22', '2027-07-22', 80.91, 0.00, 'YAPE', '28796745', 11, NULL, 0.00, 897.16, 0.00, 99.74, 190, NULL, NULL, '/uploads/user-00823013/comprobantes/1794525118755_WhatsApp_Image_2026-11-12_at_6_06_03_PM.jpeg', 99.74, 16.96, 0.00),
-(23990, 2.04, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-08-22', 80.74, 0.00, NULL, NULL, 12, NULL, 0.00, 895.12, 0.00, 99.74, 190, NULL, NULL, NULL, NULL, 16.96, 0.00),
+(23990, 2.04, 0.00, 0, b'0', 'PAGADO', '2027-08-22', '2027-08-22', 80.74, 0.00, 'YAPE', '45862532901', 12, NULL, 0.00, 895.12, 0.00, 99.74, 190, NULL, NULL, '/uploads/user-00823013/comprobantes/1795442058503_WhatsApp_Image_2026-11-23_at_8_52_36_AM.jpeg', 99.74, 16.96, 0.00),
 (23991, 2.22, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-09-22', 80.56, 0.00, NULL, NULL, 13, NULL, 0.00, 892.90, 0.00, 99.74, 190, NULL, NULL, NULL, NULL, 16.96, 0.00),
 (23992, 2.42, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-10-22', 80.36, 0.00, NULL, NULL, 14, NULL, 0.00, 890.48, 0.00, 99.74, 190, NULL, NULL, NULL, NULL, 16.96, 0.00),
 (23993, 2.64, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-11-22', 80.14, 0.00, NULL, NULL, 15, NULL, 0.00, 887.84, 0.00, 99.74, 190, NULL, NULL, NULL, NULL, 16.96, 0.00),
@@ -2492,9 +2496,9 @@ INSERT INTO `cuotas` (`id`, `capital`, `comision`, `dias_atraso`, `es_gracia`, `
 (24011, 12.44, 0.00, 0, b'0', 'PENDIENTE', NULL, '2029-05-22', 70.34, 0.00, NULL, NULL, 33, NULL, 0.00, 769.17, 0.00, 99.74, 190, NULL, NULL, NULL, NULL, 16.96, 0.00),
 (24012, 13.55, 0.00, 0, b'0', 'PENDIENTE', NULL, '2029-06-22', 69.23, 0.00, NULL, NULL, 34, NULL, 0.00, 755.62, 0.00, 99.74, 190, NULL, NULL, NULL, NULL, 16.96, 0.00),
 (24013, 14.77, 0.00, 0, b'0', 'PENDIENTE', NULL, '2029-07-22', 68.01, 0.00, NULL, NULL, 35, NULL, 0.00, 740.85, 0.00, 99.74, 190, NULL, NULL, NULL, NULL, 16.96, 0.00),
-(24014, 16.10, 0.00, 0, b'0', 'PENDIENTE', NULL, '2029-08-22', 66.68, 0.00, NULL, NULL, 36, NULL, 0.00, 724.75, 0.00, 99.74, 190, NULL, NULL, NULL, NULL, 16.96, 0.00),
-(24015, 17.55, 0.00, 0, b'0', 'PENDIENTE', NULL, '2029-09-22', 65.23, 0.00, NULL, NULL, 37, NULL, 0.00, 707.20, 0.00, 99.74, 190, NULL, NULL, NULL, NULL, 16.96, 0.00);
+(24014, 16.10, 0.00, 0, b'0', 'PENDIENTE', NULL, '2029-08-22', 66.68, 0.00, NULL, NULL, 36, NULL, 0.00, 724.75, 0.00, 99.74, 190, NULL, NULL, NULL, NULL, 16.96, 0.00);
 INSERT INTO `cuotas` (`id`, `capital`, `comision`, `dias_atraso`, `es_gracia`, `estado_cuota`, `fecha_pago`, `fecha_vencimiento`, `interes`, `interes_mora`, `metodo_pago`, `numero_comprobante`, `numero_cuota`, `observacion`, `penalidad`, `saldo_restante`, `seguro`, `total_cuota`, `credito_id`, `cuota_siguiente_id`, `comentario_rechazo`, `imagen_comprobante`, `monto_pagado_cliente`, `cargo_refinanciamiento`, `monto_en_revision`) VALUES
+(24015, 17.55, 0.00, 0, b'0', 'PENDIENTE', NULL, '2029-09-22', 65.23, 0.00, NULL, NULL, 37, NULL, 0.00, 707.20, 0.00, 99.74, 190, NULL, NULL, NULL, NULL, 16.96, 0.00),
 (24016, 19.13, 0.00, 0, b'0', 'PENDIENTE', NULL, '2029-10-22', 63.65, 0.00, NULL, NULL, 38, NULL, 0.00, 688.07, 0.00, 99.74, 190, NULL, NULL, NULL, NULL, 16.96, 0.00),
 (24017, 20.85, 0.00, 0, b'0', 'PENDIENTE', NULL, '2029-11-22', 61.93, 0.00, NULL, NULL, 39, NULL, 0.00, 667.22, 0.00, 99.74, 190, NULL, NULL, NULL, NULL, 16.96, 0.00),
 (24018, 22.73, 0.00, 0, b'0', 'PENDIENTE', NULL, '2029-12-22', 60.05, 0.00, NULL, NULL, 40, NULL, 0.00, 644.49, 0.00, 99.74, 190, NULL, NULL, NULL, NULL, 16.96, 0.00),
@@ -2585,19 +2589,19 @@ INSERT INTO `cuotas` (`id`, `capital`, `comision`, `dias_atraso`, `es_gracia`, `
 (24115, 500.00, 0.00, 0, b'0', 'MORA', NULL, '2026-09-28', 72.45, 0.00, NULL, NULL, 22, NULL, 11.04, 100.00, 0.00, 583.49, 139, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24116, 0.00, 0.00, 0, b'0', 'PAGADO', '2026-10-24', '2026-10-24', 30.00, 0.00, 'YAPE', '72434355', 22, NULL, 0.00, 200.00, 0.00, 30.00, 145, NULL, NULL, '/uploads/user-75958326/comprobantes/1793137894763_WhatsApp_Image_2026-10-27_at_4_47_28_PM.jpeg', 30.00, 0.00, 0.00),
 (24117, 0.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-10-21', 120.00, 0.00, NULL, NULL, 20, NULL, 0.00, 920.00, 0.00, 120.00, 114, NULL, NULL, NULL, NULL, 0.00, 0.00),
-(24118, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-10-21', 45.00, 0.00, NULL, NULL, 29, NULL, 36.00, 300.00, 0.00, 81.00, 135, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24118, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-10-21', 45.00, 0.00, NULL, NULL, 29, NULL, 18.00, 300.00, 0.00, 63.00, 135, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24119, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-10-27', 60.00, 0.00, NULL, NULL, 12, NULL, 30.00, 510.00, 0.00, 90.00, 74, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24120, 0.00, 0.00, 13, b'0', 'MORA', NULL, '2026-10-01', 58.23, 0.00, NULL, NULL, 10, NULL, 43.46, 656.34, 0.00, 101.69, 197, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24125, 0.00, 0.00, 0, b'0', 'PAGADO', '2026-11-21', '2026-11-21', 100.00, 0.00, 'YAPE', '22069546', 23, NULL, 0.00, 1000.00, 0.00, 100.00, 138, NULL, NULL, '/uploads/user-70421079/comprobantes/1795212160259_WhatsApp_Image_2026-11-20_at_4_55_10_PM.jpeg', 100.00, 0.00, 0.00),
 (24126, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-10-16', 22.31, 0.00, NULL, NULL, 4, NULL, 11.15, 185.88, 0.00, 33.46, 152, NULL, NULL, NULL, NULL, 0.00, 0.00),
-(24127, 200.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-24', 30.00, 0.00, NULL, NULL, 23, NULL, 0.00, 200.00, 0.00, 230.00, 145, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24127, 0.00, 0.00, 0, b'0', 'PAGADO', '2026-11-24', '2026-11-24', 30.00, 0.00, 'YAPE', '48057871', 23, NULL, 0.00, 200.00, 0.00, 30.00, 145, NULL, NULL, '/uploads/user-75958326/comprobantes/1795446576356_WhatsApp_Image_2026-11-23_at_10_01_20_AM.jpeg', 30.00, 0.00, 0.00),
 (24128, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-10-05', 45.00, 0.00, NULL, NULL, 32, NULL, 18.00, 300.00, 0.00, 63.00, 132, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24129, 300.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-05', 45.00, 0.00, NULL, NULL, 33, NULL, 0.00, 300.00, 0.00, 345.00, 132, NULL, NULL, NULL, NULL, 0.00, 0.00),
-(24130, 3000.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-19', 300.00, 0.00, NULL, NULL, 32, NULL, 0.00, 3000.00, 0.00, 3300.00, 134, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24130, 3000.00, 0.00, 0, b'0', 'MORA', NULL, '2026-11-19', 300.00, 0.00, NULL, NULL, 32, NULL, 180.00, 3000.00, 0.00, 3480.00, 134, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24131, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-10-29', 75.00, 0.00, NULL, NULL, 31, NULL, 30.00, 500.00, 0.00, 105.00, 133, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24132, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-10-01', 120.00, 0.00, NULL, NULL, 29, NULL, 48.00, 800.00, 0.00, 168.00, 136, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24133, 800.00, 0.00, 0, b'0', 'MORA', NULL, '2026-11-01', 120.00, 0.00, NULL, NULL, 30, NULL, 48.00, 800.00, 0.00, 968.00, 136, NULL, NULL, NULL, NULL, 0.00, 0.00),
-(24134, 300.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-21', 45.00, 0.00, NULL, NULL, 30, NULL, 0.00, 300.00, 0.00, 345.00, 135, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24134, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-11-21', 45.00, 0.00, NULL, NULL, 30, NULL, 18.00, 300.00, 0.00, 63.00, 135, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24135, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-10-01', 100.00, 0.00, NULL, NULL, 27, NULL, 30.00, 1000.00, 0.00, 130.00, 140, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24136, 1000.00, 0.00, 0, b'0', 'MORA', NULL, '2026-11-01', 100.00, 0.00, NULL, NULL, 28, NULL, 120.00, 1000.00, 0.00, 1220.00, 140, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24137, 300.00, 0.00, 0, b'0', 'MORA', NULL, '2026-11-03', 45.00, 0.00, NULL, NULL, 28, NULL, 18.00, 300.00, 0.00, 363.00, 141, NULL, NULL, NULL, NULL, 0.00, 0.00),
@@ -2612,7 +2616,7 @@ INSERT INTO `cuotas` (`id`, `capital`, `comision`, `dias_atraso`, `es_gracia`, `
 (24146, 0.00, 0.00, 65, b'0', 'MORA', NULL, '2026-08-23', 45.00, 0.00, NULL, NULL, 15, NULL, 18.00, 300.00, 0.00, 63.00, 193, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24147, 0.00, 0.00, 34, b'0', 'MORA', NULL, '2026-09-23', 45.00, 0.00, NULL, NULL, 16, NULL, 18.00, 300.00, 0.00, 63.00, 193, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24148, 0.00, 0.00, 4, b'0', 'MORA', NULL, '2026-10-23', 45.00, 0.00, NULL, NULL, 17, NULL, 18.00, 300.00, 0.00, 63.00, 193, NULL, NULL, NULL, NULL, 0.00, 0.00),
-(24149, 0.00, 0.00, 13, b'0', 'MORA', NULL, '2026-10-14', 12.20, 0.00, NULL, NULL, 12, NULL, 5.23, 87.14, 0.00, 17.43, 189, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24149, 0.00, 0.00, 13, b'0', 'MORA', NULL, '2026-10-14', 12.30, 0.00, NULL, NULL, 12, NULL, 5.23, 87.14, 0.00, 17.53, 189, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24150, 0.00, 0.00, 4, b'0', 'MORA', NULL, '2026-11-01', 58.23, 0.00, NULL, NULL, 11, NULL, 43.46, 656.34, 0.00, 101.69, 197, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24151, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-10-14', 96.00, 0.00, NULL, NULL, 7, NULL, 48.00, 800.00, 0.00, 144.00, 130, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24152, 0.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-14', 96.00, 0.00, NULL, NULL, 8, NULL, 0.00, 800.00, 0.00, 96.00, 130, NULL, NULL, NULL, NULL, 0.00, 0.00),
@@ -2634,19 +2638,35 @@ INSERT INTO `cuotas` (`id`, `capital`, `comision`, `dias_atraso`, `es_gracia`, `
 (24168, 264.59, 0.00, 0, b'0', 'PENDIENTE', NULL, '2028-02-29', 78.05, 0.00, NULL, NULL, 16, NULL, 0.00, 602.63, 0.00, 342.64, 201, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24169, 288.40, 0.00, 0, b'0', 'PENDIENTE', NULL, '2028-03-29', 54.24, 0.00, NULL, NULL, 17, NULL, 0.00, 314.23, 0.00, 342.64, 201, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24170, 314.23, 0.00, 0, b'0', 'PENDIENTE', NULL, '2028-04-29', 28.28, 0.00, NULL, NULL, 18, NULL, 0.00, 0.00, 0.00, 342.51, 201, NULL, NULL, NULL, NULL, 0.00, 0.00),
-(24171, 1300.00, 0.00, 10, b'0', 'MORA', NULL, '2026-10-23', 200.00, 0.00, NULL, NULL, 7, NULL, 78.00, 1300.00, 0.00, 1578.00, 150, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24171, 0.00, 0.00, 10, b'0', 'MORA', NULL, '2026-10-23', 200.00, 0.00, NULL, NULL, 7, NULL, 78.00, 1300.00, 0.00, 278.00, 150, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24172, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-10-13', 35.37, 0.00, NULL, NULL, 11, NULL, 33.90, 393.00, 0.00, 69.27, 102, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24173, 0.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-13', 35.37, 0.00, NULL, NULL, 12, NULL, 0.00, 393.00, 0.00, 35.37, 102, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24174, 0.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-15', 252.69, 0.00, NULL, NULL, 24, NULL, 0.00, 2526.93, 0.00, 252.69, 144, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24175, 0.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-28', 48.38, 0.00, NULL, NULL, 27, NULL, 0.00, 322.52, 0.00, 48.38, 96, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24176, 0.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-15', 252.69, 0.00, NULL, NULL, 25, NULL, 0.00, 2526.93, 0.00, 252.69, 144, NULL, NULL, NULL, NULL, 0.00, 0.00),
-(24177, 0.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-21', 120.00, 0.00, NULL, NULL, 21, NULL, 0.00, 800.00, 0.00, 120.00, 114, NULL, NULL, NULL, NULL, 0.00, 0.00),
-(24178, 300.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-21', 45.00, 0.00, NULL, NULL, 15, NULL, 0.00, 300.00, 0.00, 345.00, 64, NULL, NULL, NULL, NULL, 0.00, 0.00),
-(24179, 0.00, 0.00, 4, b'0', 'MORA', NULL, '2026-11-14', 12.20, 0.00, NULL, NULL, 13, NULL, 5.23, 87.14, 0.00, 17.43, 189, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24177, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-11-21', 120.00, 0.00, NULL, NULL, 21, NULL, 48.00, 800.00, 0.00, 168.00, 114, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24178, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-11-21', 45.00, 0.00, NULL, NULL, 15, NULL, 18.00, 300.00, 0.00, 63.00, 64, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24179, 0.00, 0.00, 4, b'0', 'MORA', NULL, '2026-11-14', 12.30, 0.00, NULL, NULL, 13, NULL, 5.23, 87.14, 0.00, 17.53, 189, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24180, 0.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-27', 60.00, 0.00, NULL, NULL, 13, NULL, 0.00, 500.00, 0.00, 60.00, 74, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24181, 0.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-27', 60.00, 0.00, NULL, NULL, 14, NULL, 0.00, 500.00, 0.00, 60.00, 74, NULL, NULL, NULL, NULL, 0.00, 0.00),
 (24182, 500.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-11-29', 75.00, 0.00, NULL, NULL, 32, NULL, 0.00, 500.00, 0.00, 575.00, 133, NULL, NULL, NULL, NULL, 0.00, 0.00),
-(24183, 1000.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-21', 100.00, 0.00, NULL, NULL, 24, NULL, 0.00, 1000.00, 0.00, 1100.00, 138, NULL, NULL, NULL, NULL, 0.00, 0.00);
+(24183, 1000.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-21', 100.00, 0.00, NULL, NULL, 24, NULL, 0.00, 1000.00, 0.00, 1100.00, 138, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24184, 61.61, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-21', 60.00, 0.00, NULL, NULL, 1, NULL, 0.00, 438.39, 0.00, 121.61, 205, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24185, 69.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-01-21', 52.61, 0.00, NULL, NULL, 2, NULL, 0.00, 369.39, 0.00, 121.61, 205, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24186, 77.28, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-02-21', 44.33, 0.00, NULL, NULL, 3, NULL, 0.00, 292.11, 0.00, 121.61, 205, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24187, 86.56, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-03-21', 35.05, 0.00, NULL, NULL, 4, NULL, 0.00, 205.55, 0.00, 121.61, 205, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24188, 96.94, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-04-21', 24.67, 0.00, NULL, NULL, 5, NULL, 0.00, 108.61, 0.00, 121.61, 205, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24189, 108.61, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-05-21', 13.03, 0.00, NULL, NULL, 6, NULL, 0.00, 0.00, 0.00, 121.64, 205, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24190, 200.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-24', 30.00, 0.00, NULL, NULL, 24, NULL, 0.00, 200.00, 0.00, 230.00, 145, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24191, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-11-16', 22.31, 0.00, NULL, NULL, 5, NULL, 11.15, 108.19, 0.00, 33.46, 152, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24192, 0.00, 0.00, 0, b'0', 'MORA', NULL, '2026-11-05', 18.10, 0.00, NULL, NULL, 15, NULL, 12.54, 181.00, 0.00, 30.64, 46, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24193, 300.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-21', 45.00, 0.00, NULL, NULL, 31, NULL, 0.00, 300.00, 0.00, 345.00, 135, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24194, 300.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-21', 45.00, 0.00, NULL, NULL, 16, NULL, 0.00, 300.00, 0.00, 345.00, 64, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24195, 0.00, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-21', 120.00, 0.00, NULL, NULL, 22, NULL, 0.00, 800.00, 0.00, 120.00, 114, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24196, 199.78, 0.00, 0, b'0', 'PENDIENTE', NULL, '2026-12-25', 80.90, 0.00, NULL, NULL, 1, NULL, 0.00, 474.37, 0.00, 280.68, 212, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24197, 223.76, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-01-25', 56.92, 0.00, NULL, NULL, 2, NULL, 0.00, 250.61, 0.00, 280.68, 212, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24198, 250.61, 0.00, 0, b'0', 'PENDIENTE', NULL, '2027-02-25', 30.07, 0.00, NULL, NULL, 3, NULL, 0.00, 0.00, 0.00, 280.68, 212, NULL, NULL, NULL, NULL, 0.00, 0.00),
+(24199, 1300.00, 0.00, 3, b'0', 'MORA', NULL, '2026-11-23', 200.00, 0.00, NULL, NULL, 8, NULL, 0.00, 1300.00, 0.00, 1500.00, 150, NULL, NULL, NULL, NULL, 0.00, 0.00);
 
 -- --------------------------------------------------------
 
@@ -2670,7 +2690,8 @@ CREATE TABLE `dispositivos_confiables` (
 
 INSERT INTO `dispositivos_confiables` (`id`, `fecha_creacion`, `fecha_expiracion`, `ip_registro`, `token_dispositivo`, `user_agent`, `usuario_id`) VALUES
 (24, '2026-10-27 16:09:37.000000', '2026-11-26 16:09:37.000000', '38.250.151.154', '80cbdd37-7b23-468b-aabe-266fe0aaaad2', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36', 117),
-(25, '2026-10-27 16:10:33.000000', '2026-11-26 16:10:33.000000', '190.236.24.67', 'ef84e9ce-53ae-4adb-a1d4-21e4dda3a808', 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36', 167);
+(25, '2026-10-27 16:10:33.000000', '2026-11-26 16:10:33.000000', '190.236.24.67', 'ef84e9ce-53ae-4adb-a1d4-21e4dda3a808', 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36', 167),
+(26, '2026-11-23 13:58:06.000000', '2026-12-23 13:58:06.000000', '132.184.128.161', '9b930ce6-66fe-457c-be55-942e2c1f14c5', 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36', 262);
 
 -- --------------------------------------------------------
 
@@ -3958,7 +3979,12 @@ INSERT INTO `movimientos` (`id`, `aplicado_capital`, `aplicado_comision`, `aplic
 (1112, 204.51, 0.00, 333.49, 0.00, 'Pago cuota #7 via EFECTIVO', '2026-11-19 11:49:24.000000', 'EFECTIVO', 538.00, 'EFECTIVO-927332', 'PAGO_CUOTA', 28, 253, 0.00),
 (1113, 0.00, 0.00, 45.00, 0.00, 'Pago cuota #1 via EFECTIVO', '2026-11-20 10:19:35.000000', 'EFECTIVO', 45.00, 'EFECTIVO-935910', 'PAGO_CUOTA', 140, 913, 0.00),
 (1114, 0.00, 0.00, 100.00, 0.00, 'Pago cuota #23 via YAPE', '2026-11-20 17:02:40.000000', 'YAPE', 100.00, '22069546', 'PAGO_CUOTA', 138, 24125, 0.00),
-(1115, 64.05, 0.00, 77.54, 0.00, 'Pago cuota #4 via EFECTIVO', '2026-11-20 17:05:27.000000', 'EFECTIVO', 141.59, 'EFECTIVO-287424', 'PAGO_CUOTA', 181, 23717, 0.00);
+(1115, 64.05, 0.00, 77.54, 0.00, 'Pago cuota #4 via EFECTIVO', '2026-11-20 17:05:27.000000', 'EFECTIVO', 141.59, 'EFECTIVO-287424', 'PAGO_CUOTA', 181, 23717, 0.00),
+(1116, NULL, NULL, NULL, NULL, 'Desembolso a Billetera Virtual del Cliente.', '2026-11-21 08:59:38.000000', NULL, 500.00, NULL, 'DESEMBOLSO', 205, NULL, NULL),
+(1117, 2.04, 0.00, 80.74, 0.00, 'Pago cuota #12 via YAPE', '2026-11-23 08:54:18.000000', 'YAPE', 99.74, '45862532901', 'PAGO_CUOTA', 190, 23990, 0.00),
+(1118, 0.00, 0.00, 30.00, 0.00, 'Pago cuota #23 via YAPE', '2026-11-23 10:09:36.000000', 'YAPE', 30.00, '48057871', 'PAGO_CUOTA', 145, 24127, 0.00),
+(1119, 189.50, 0.00, 78.00, 52.00, 'Pago cuota #3 via YAPE', '2026-11-25 16:52:16.000000', 'YAPE', 319.50, '23534692', 'PAGO_CUOTA', 188, 23943, 0.00),
+(1120, NULL, NULL, NULL, NULL, 'Desembolso a Billetera Virtual del Cliente.', '2026-11-25 18:10:30.000000', NULL, 674.15, NULL, 'DESEMBOLSO', 212, NULL, NULL);
 
 -- --------------------------------------------------------
 
@@ -4502,11 +4528,14 @@ INSERT INTO `refresh_tokens` (`id`, `fecha_creacion`, `fecha_expiracion`, `ip_or
 (3688, '2026-10-16 17:20:47.000000', '2026-10-23 17:20:47.000000', '132.184.128.72', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW5kcmFnb256YWdhMzJAZ21haWwuY29tIiwiaWF0IjoxNzkyMTg5MjQ3LCJleHAiOjE3OTI3OTQwNDd9.EW2l4SP2LupFYKG6J4r7AD1XNnHXEN2L13yYnT4KLXo', 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36', 255, '2026-10-16 17:20:47.000000', 'Lima, Peru'),
 (3985, '2026-10-27 11:40:20.000000', '2026-11-03 11:40:20.000000', '38.250.151.131', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzaGFuZGhleXl5QGdtYWlsLmNvbSIsImlhdCI6MTc5MzExOTIyMCwiZXhwIjoxNzkzNzI0MDIwfQ.S14naDcMk-TUDIcvuq2Dr2x_x_VUaKxlYogWUarXTEc', 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36', 257, '2026-10-27 11:40:20.000000', 'Moyobamba, Peru'),
 (4003, '2026-10-27 16:10:38.000000', '2026-11-03 16:10:38.000000', '190.236.24.67', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyb2Npb3NhbnRpbWFyQGdtYWlsLmNvbSIsImlhdCI6MTc5MzEzNTQzMywiZXhwIjoxNzkzNzQwMjMzfQ.wiND_izkUwZeniFpK0VuEVyNXbrHg7Uac2AVxw8HxdA', 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36', 167, '2026-10-27 16:10:38.000000', 'El Porvenir, Peru'),
-(4602, '2026-11-18 08:08:31.000000', '2026-11-25 08:08:31.000000', '177.73.254.131', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkYWlseXFwMTVAZ21haWwuY29tIiwiaWF0IjoxNzk1MDA3MzExLCJleHAiOjE3OTU2MTIxMTF9.RtAznd-ap6az9jY-1oGi6JfIwCZgI-cGIH0wG4eKVo4', 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36', 258, '2026-11-18 08:08:31.000000', 'Tarapoto, Peru'),
-(4689, '2026-11-20 17:44:57.000000', '2026-11-27 17:44:57.000000', '179.6.225.109', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqaG9ueS5lbGFtYW50ZUBnbWFpbC5jb20iLCJpYXQiOjE3OTUyMTQ2OTcsImV4cCI6MTc5NTgxOTQ5N30.ULZaDusu41eU5v5B-VZoCrPRCM5kswYNEjyXpjOKxOA', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 224, '2026-11-20 17:44:57.000000', 'Moyobamba, Peru'),
-(4695, '2026-11-20 18:38:47.000000', '2026-11-27 18:38:47.000000', '179.6.225.109', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhbmdlbGljYXVycXVpYXlzaHVpemFAZ21haWwuY29tIiwiaWF0IjoxNzk1MjE3OTI3LCJleHAiOjE3OTU4MjI3Mjd9.rZ88awkc7EcwIQwaNwy-BIJBX1AIIRS8wswZpQkCaSU', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 95, '2026-11-20 18:54:47.000000', 'Moyobamba, Peru'),
-(4697, '2026-11-21 08:17:52.000000', '2026-11-28 08:17:52.000000', '179.6.225.109', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyb2lkZXJ0YXBpYTIwMDBAZ21haWwuY29tIiwiaWF0IjoxNzk1MjY3MDcyLCJleHAiOjE3OTU4NzE4NzJ9.paO8Mz4Zks7IFL1f2xEhFlsZls-PLW2MI-I9VrlYMzM', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 209, '2026-11-21 08:32:53.000000', 'Moyobamba, Peru'),
-(4699, '2026-11-21 08:32:30.000000', '2026-11-28 08:32:30.000000', '38.250.151.128', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtZG9saWNnQGdtYWlsLmNvbSIsImlhdCI6MTc5NTI2Nzk1MCwiZXhwIjoxNzk1ODcyNzUwfQ.oCHVUmsapcpOOwK81Ob7Kgp-BFTryrxxyzaZDkx_hq8', 'Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36', 117, '2026-11-21 08:32:30.000000', 'Moyobamba, Peru');
+(4702, '2026-11-21 08:47:57.000000', '2026-11-28 08:47:57.000000', '179.6.225.109', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyb2lkZXJ0YXBpYTIwMDBAZ21haWwuY29tIiwiaWF0IjoxNzk1MjY4ODc3LCJleHAiOjE3OTU4NzM2Nzd9.Zw6cTnM2UbyeoImf1vADhyI-jIHxpa-4XQhMSR3vuLk', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 209, '2026-11-21 08:47:57.000000', 'Moyobamba, Peru'),
+(4761, '2026-11-24 06:57:46.000000', '2026-12-01 06:57:46.000000', '132.184.129.219', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyaXF1aW1heHJ0QGdtYWlsLmNvbSIsImlhdCI6MTc5NTUyMTQ2NiwiZXhwIjoxNzk2MTI2MjY2fQ.ayWynXWGN-HgpWYR37UaJyigCo9b5MKxq2k5M7ziG-8', 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36', 262, '2026-11-24 06:57:46.000000', 'Lima, Peru'),
+(4762, '2026-11-24 06:57:54.000000', '2026-12-01 06:57:54.000000', '132.184.129.219', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyaXF1aW1heHJ0QGdtYWlsLmNvbSIsImlhdCI6MTc5NTUyMTQ3NCwiZXhwIjoxNzk2MTI2Mjc0fQ.8ljvdx1pqk7WRXF6JBqk9lG_waoL9KZKbwP-dk7a8XU', 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Mobile Safari/537.36', 262, '2026-11-24 06:57:54.000000', 'Lima, Peru'),
+(4850, '2026-11-26 11:38:40.000000', '2026-12-03 11:38:40.000000', '179.6.225.109', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqaG9ueS5lbGFtYW50ZUBnbWFpbC5jb20iLCJpYXQiOjE3OTU3MTExMjAsImV4cCI6MTc5NjMxNTkyMH0.SgXU4LNEzQYuq0dRqTXYU93LmGFe90qrgpvYpAnZOk4', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 224, '2026-11-26 11:38:40.000000', 'Moyobamba, Peru'),
+(4852, '2026-11-26 12:04:29.000000', '2026-12-03 12:04:29.000000', '179.6.225.109', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhbmdlbGljYXVycXVpYXlzaHVpemFAZ21haWwuY29tIiwiaWF0IjoxNzk1NzEyNjY5LCJleHAiOjE3OTYzMTc0Njl9.GW1_mV_CpWLePCnPALilJlHaYuxRZdSY3zQm015K3cE', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 95, '2026-11-26 12:20:28.000000', 'Moyobamba, Peru'),
+(4853, '2026-11-26 12:14:55.000000', '2026-12-03 12:14:55.000000', '179.6.225.109', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqaG9ueS5lbGFtYW50ZUBnbWFpbC5jb20iLCJpYXQiOjE3OTU3MTMyOTUsImV4cCI6MTc5NjMxODA5NX0.cQiwsTLJxpJ8ttYlBDvnya0BzHw08Ah0EVqXN6I6ruc', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 224, '2026-11-26 12:14:55.000000', 'Moyobamba, Peru'),
+(4854, '2026-11-26 12:20:48.000000', '2026-12-03 12:20:48.000000', '179.6.225.109', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyb2lkZXJ0YXBpYTIwMDBAZ21haWwuY29tIiwiaWF0IjoxNzk1NzEzNjQ4LCJleHAiOjE3OTYzMTg0NDh9.KdYUlFKiQD1kxxA0EO6zgWGj7_3oq7y1q3ZgKrB1mwg', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36', 209, '2026-11-26 12:20:48.000000', 'Moyobamba, Peru'),
+(4855, '2026-11-26 12:24:06.000000', '2026-12-03 12:24:06.000000', '179.6.225.109', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtZG9saWNnQGdtYWlsLmNvbSIsImlhdCI6MTc5NTcxMzg0NiwiZXhwIjoxNzk2MzE4NjQ2fQ.djK-jveNdk8FgPJxi-YKB5sr6yXB6CMKsEqfc__9DLQ', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 117, '2026-11-26 12:24:06.000000', 'Moyobamba, Peru');
 
 -- --------------------------------------------------------
 
@@ -4550,7 +4579,8 @@ INSERT INTO `registro_ataques` (`id`, `contrasena_intentada`, `email_intentado`,
 (20, 'elizabet1998', 'paolatarrillo00@gmail.com', '2026-11-17 09:59:00.000000', '190.108.85.154', 'Lima, Peru'),
 (21, '75995818', 'paolatarrillo00@gmail.com', '2026-11-17 10:07:55.000000', '190.108.85.154', 'Lima, Peru'),
 (22, '75995818', 'paolatarrillo00@gmail.com', '2026-11-17 10:08:05.000000', '190.108.85.154', 'Lima, Peru'),
-(23, 'Lamejor1', 'yenny.cham.1204@gmail.com', '2026-11-20 12:20:59.000000', '138.59.66.10', 'Lima, Peru');
+(23, 'Lamejor1', 'yenny.cham.1204@gmail.com', '2026-11-20 12:20:59.000000', '138.59.66.10', 'Lima, Peru'),
+(24, '75776105', 'mdolicg@gmail.com', '2026-11-23 23:16:54.000000', '38.250.151.154', 'Moyobamba, Peru');
 
 -- --------------------------------------------------------
 
@@ -4873,7 +4903,9 @@ INSERT INTO `transacciones_virtuales` (`id`, `concepto`, `fecha`, `monto`, `refe
 (179, 'DESEMBOLSO_CREDITO', '2026-09-14 11:14:16.000000', 1500.00, 'Desembolso Crédito #194', 3400.00, 'INGRESO', 50),
 (180, 'DESEMBOLSO_CREDITO', '2026-09-16 09:22:05.000000', 300.00, 'Desembolso Crédito #195', 300.00, 'INGRESO', 134),
 (181, 'DESEMBOLSO_CREDITO', '2026-09-16 16:05:45.000000', 300.00, 'Desembolso Crédito #196', 300.00, 'INGRESO', 135),
-(182, 'DESEMBOLSO_CREDITO', '2026-10-29 12:16:07.000000', 3000.00, 'Desembolso Crédito #201', 6500.00, 'INGRESO', 60);
+(182, 'DESEMBOLSO_CREDITO', '2026-10-29 12:16:07.000000', 3000.00, 'Desembolso Crédito #201', 6500.00, 'INGRESO', 60),
+(183, 'DESEMBOLSO_CREDITO', '2026-11-21 08:59:38.000000', 500.00, 'Desembolso Crédito #205', 500.00, 'INGRESO', 141),
+(184, 'DESEMBOLSO_CREDITO', '2026-11-25 18:10:30.000000', 674.15, 'Desembolso Crédito #212', 3574.15, 'INGRESO', 54);
 
 -- --------------------------------------------------------
 
@@ -4906,7 +4938,7 @@ INSERT INTO `usuarios` (`id`, `codigo_expira_en`, `codigo_verificacion`, `contra
 (114, NULL, NULL, '$2a$10$WQxvkQ7ysHV4KPyfLPAigezOVhUQu8sfaz.kyxqOl0x93BBQR7xhC', '75776104@infinitycapital.com', b'1', 'Miguel Angel  Dolic Grandez', 6, NULL, 0, NULL, NULL, NULL),
 (115, NULL, NULL, '$2a$10$vdt.1n.lNvOUlXTjR9HhN.nL1ROk2T2TdoIlr3fj7b/36iIjQZ1z2', '76123123@infinitycapital.com', b'1', 'juan dolic Grandez', 6, NULL, 0, NULL, NULL, NULL),
 (116, NULL, NULL, '$2a$10$CtqUifLAuHWp3tBCpVrXIejdPO021KVPTGJ1gIIeGDXxLkVDSpJBC', '43243243@infinitycapital.com', b'1', 'gilmer  dolic  grandez', 6, NULL, 0, NULL, NULL, NULL),
-(117, NULL, NULL, '$2a$10$QHgRKCAv4Lm3/1VWvdqR9.YYTJ1GQqGKKghkTRWPTvxqI7SKE7.ZK', 'mdolicg@gmail.com', b'1', 'Miguel A. Dolic Grandez', 4, NULL, 0, NULL, NULL, '38.250.151.154'),
+(117, NULL, NULL, '$2a$10$QHgRKCAv4Lm3/1VWvdqR9.YYTJ1GQqGKKghkTRWPTvxqI7SKE7.ZK', 'mdolicg@gmail.com', b'1', 'Miguel A. Dolic Grandez', 4, NULL, 1, NULL, NULL, '38.250.151.154'),
 (118, NULL, NULL, '$2a$10$G97c74ixmq8u2W3HBOn7g.sG0YrJ5nOULJDYlOJX2jPnSJ4Y3lElq', 'nixon25herrera@gmail.com', b'1', 'Nixon Herrera Fernández', 4, NULL, 0, NULL, NULL, '158.69.196.143'),
 (120, NULL, NULL, '$2a$10$yB6XabbopC74vk2D2nenTugTQmQLhycWPM.riCm/SNb38ctaWatau', '78432423@infinitycapital.com', b'1', 'maira cardenaz vasquez', 6, NULL, 0, NULL, NULL, NULL),
 (121, '2026-05-28 21:03:08.000000', NULL, '$2a$10$by40p5g7a7KXdFhTxYB8buf6sBGEzclO2dle2diFFjUq0RvSZ6sUK', 'careta1582@ifcoat.com', b'1', 'JUAN PABLO II PEREZ  SILVA', 6, NULL, 0, '115552', '2026-05-28 21:37:55.000000', NULL),
@@ -4980,7 +5012,7 @@ INSERT INTO `usuarios` (`id`, `codigo_expira_en`, `codigo_verificacion`, `contra
 (206, NULL, NULL, '$2a$10$R8EPSuCcfb0KJeJ3cYQ4bOto87CS59z9zMLxay90Y4cj6.bZZm/pa', 'emiralluy@gmail.com', b'1', 'EMIR ENTSAKUA ALLUY', 6, NULL, 0, NULL, NULL, NULL),
 (207, NULL, NULL, '$2a$10$VFvLdKDgneQ8g3YK/subu.UDO/M91ArpGsxLpoE0fBSZr5eqrLEcK', 'juliahuarangadiaz235@gmail.com', b'1', 'JULIA HERMELINDA HUARANGA DIAZ', 6, NULL, 0, NULL, NULL, NULL),
 (208, '2026-06-08 18:06:49.000000', NULL, '$2a$10$jWrkP1xN///SSk1t/EZHQOgaHeMroNtxOs580dZNPN.517.BwkiuG', 'rmaluquistapia@gmail.com', b'1', 'ROIDER TRUPM  MALUQUIZ  TAP', 6, NULL, 2, NULL, NULL, '179.6.225.93'),
-(209, NULL, NULL, '$2a$10$jWrkP1xN///SSk1t/EZHQOgaHeMroNtxOs580dZNPN.517.BwkiuG', 'roidertapia2000@gmail.com', b'1', 'Roider Maluquiz Tapia', 4, NULL, 0, NULL, NULL, '179.6.225.195'),
+(209, NULL, NULL, '$2a$10$jWrkP1xN///SSk1t/EZHQOgaHeMroNtxOs580dZNPN.517.BwkiuG', 'roidertapia2000@gmail.com', b'1', 'Roider Maluquiz Tapia', 4, NULL, 0, NULL, NULL, '179.6.225.109'),
 (210, NULL, NULL, '$2a$10$gUVZvwVT8BOiVLDnAVvhx.HQQ0GaCgnJ97QpjPsZXpiBOWKnqI2je', 'perezmozombitealex@gmail.com', b'1', 'ALEX NORBIL  PÉREZ MOZOMBITE ', 6, NULL, 0, NULL, NULL, NULL),
 (211, NULL, NULL, '$2a$10$Xb75FYB6AcPCl/w8yin6xOHfo7gb5mkpgEaqR7BtBLhdYY2vRh0Nm', 'vladi.24.22.14@gmail.com', b'1', 'EDWIN VLADIMIR  CARRASCO  DEL ROSARIO', 6, NULL, 0, NULL, NULL, NULL),
 (212, NULL, NULL, '$2a$10$.gfBGe0chiW6bV7YaswSNOzl5VzzwSXos/dS3GsvgFYkmNtUiDgym', 'ethelths925@gmail.com', b'1', 'ETHEL SARITHS  CHAVEZ ALAVA ', 6, NULL, 0, NULL, NULL, NULL),
@@ -4995,7 +5027,7 @@ INSERT INTO `usuarios` (`id`, `codigo_expira_en`, `codigo_verificacion`, `contra
 (221, NULL, NULL, '$2a$10$Q6Hq4g5wg4ALCJ1pC08g9.DlUAPp83wvlqKBvAb1J5aix0J2.mlNW', 'vilelaticllakatherinenicoll@gmail.com', b'1', 'KATHERINE NICOLL   VILELA TICLLA', 6, NULL, 0, NULL, NULL, NULL),
 (222, '2026-06-16 11:12:17.000000', '551004', '$2a$10$V6nL1KiziRR1abO7Vl8N1uSt2.sMFs.5rHbiRLutlldtHxXXsgDjS', 'celiacaropiñarreta@gmail.com', b'0', 'Celia Caro  Prñarreta', 6, NULL, 0, NULL, NULL, NULL),
 (223, NULL, NULL, '$2a$10$Zf7w16TQxpGsz6LbBXdgMuWriN7TvYZgkKFUuAoxgWOouaaVPFq72', 'diazbustamanteesteban6@gmail.com', b'1', 'ESTEBAN DIAZ BUSTAMANTE', 6, NULL, 0, NULL, NULL, NULL),
-(224, NULL, NULL, '$2a$10$5Vnho.Ot44Wbykiq8HurUuCJ5gumHDylxUVc/9gfGvAZz4rihbBhy', 'jhony.elamante@gmail.com', b'1', 'JHONY MOLOCHO TRUJILLO ', 5, NULL, 0, NULL, NULL, '179.6.225.195'),
+(224, NULL, NULL, '$2a$10$5Vnho.Ot44Wbykiq8HurUuCJ5gumHDylxUVc/9gfGvAZz4rihbBhy', 'jhony.elamante@gmail.com', b'1', 'JHONY MOLOCHO TRUJILLO ', 5, NULL, 0, NULL, NULL, '179.6.225.109'),
 (225, NULL, NULL, '$2a$10$R5YDb/v0I83RfPHgof/HseqOSq/PKLPcJLscdrPj5zVzcFQhQ7fS6', 'midolicg@alumno.unsm.edu.pe', b'0', 'Maria Lopez', 5, NULL, 1, NULL, NULL, '179.6.225.93'),
 (227, '2026-06-29 17:09:11.000000', NULL, '$2a$10$RLD00MCB6RlqsrY74C1Z.e2eSba23u8XDZX0OjwSwn7bhV1XHZOQO', 'aspajopozo@yahoo.com', b'1', 'Luis Fernando Aspajo Pozo', 6, NULL, 0, NULL, NULL, NULL),
 (228, NULL, NULL, '$2a$10$03ju3eLEXhpD4IVhWjkozufPA7c9PU9QBuIpXjss10gHNRr4dqZLS', 'zoilafatama54@gmail.com', b'1', 'ZOILA LUCECITA FATAMA PACAYA', 6, NULL, 0, NULL, NULL, NULL),
@@ -5031,7 +5063,9 @@ INSERT INTO `usuarios` (`id`, `codigo_expira_en`, `codigo_verificacion`, `contra
 (258, '2026-11-16 09:36:49.000000', NULL, '$2a$10$oN83px9wpd/TodAGLQJaAuMlLQ18Yer3mNUj6qK48MDS8feBg0U6q', 'dailypenaherrera@gmail.com', b'1', 'Daily  Quispe Peñaherrera ', 6, NULL, 0, NULL, NULL, '177.73.254.131'),
 (259, '2026-11-16 09:56:12.000000', NULL, '$2a$10$LXxbPpK08am3CZ1TXCRnhemQmfmqPGbqQE6Q42nQ32P0tzCL3qnFO', 'kenyair386@gmail.com', b'1', 'Kenya marlith  Irigoin Sanchez', 6, NULL, 0, NULL, NULL, NULL),
 (260, '2026-11-16 10:40:48.000000', NULL, '$2a$10$Cfeq5EO4QK.lUwNiwIHY9uiTIEIv/MSN1kG2WxRs7ju0tnH/MmqqC', 'bkatiuska1990@gmail.com', b'1', 'Betsey katiuska  Saurino Arias ', 6, NULL, 0, NULL, NULL, NULL),
-(261, '2026-11-17 10:18:58.000000', '260339', '$2a$10$6Q91aSi9zep1quMWcUBSbuFzc92OdRfi7071G39S9L5YGyIAG0LsW', 'paolatarrillo00@gmail.com', b'0', 'Paola Elizeth Tarrillo Vásquez', 6, NULL, 2, NULL, NULL, NULL);
+(261, '2026-11-17 10:18:58.000000', '260339', '$2a$10$6Q91aSi9zep1quMWcUBSbuFzc92OdRfi7071G39S9L5YGyIAG0LsW', 'paolatarrillo00@gmail.com', b'0', 'Paola Elizeth Tarrillo Vásquez', 6, NULL, 2, NULL, NULL, NULL),
+(262, '2026-11-23 11:16:39.000000', NULL, '$2a$10$AxYxHdK1QlY4DHx1UWsgeu9dzPewQ3754RokQGv6exBl9yEWGussO', 'riquimaxrt@gmail.com', b'1', 'Riqui Max  Rodríguez  Torres', 6, NULL, 0, NULL, NULL, '132.184.128.161'),
+(263, '2026-11-25 09:12:30.000000', NULL, '$2a$10$MuSXD.KyUIWk2AslbwQYn.HVShCbpcJnqrbO..VMfa4Oywg12Z80S', 'onlinestorepc@gmail.com', b'1', 'Mark Anthony Marina Fernandez', 6, NULL, 0, NULL, NULL, NULL);
 
 --
 -- Índices para tablas volcadas
@@ -5277,7 +5311,7 @@ ALTER TABLE `activos`
 -- AUTO_INCREMENT de la tabla `clientes`
 --
 ALTER TABLE `clientes`
-  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=148;
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=150;
 
 --
 -- AUTO_INCREMENT de la tabla `codigos_verificacion_temporal`
@@ -5301,37 +5335,37 @@ ALTER TABLE `conyuges`
 -- AUTO_INCREMENT de la tabla `credenciales_webauthn`
 --
 ALTER TABLE `credenciales_webauthn`
-  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
 -- AUTO_INCREMENT de la tabla `creditos`
 --
 ALTER TABLE `creditos`
-  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=209;
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=213;
 
 --
 -- AUTO_INCREMENT de la tabla `cuentas_bancarias`
 --
 ALTER TABLE `cuentas_bancarias`
-  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=13;
 
 --
 -- AUTO_INCREMENT de la tabla `cuentas_virtuales`
 --
 ALTER TABLE `cuentas_virtuales`
-  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=144;
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=146;
 
 --
 -- AUTO_INCREMENT de la tabla `cuotas`
 --
 ALTER TABLE `cuotas`
-  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=24184;
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=24200;
 
 --
 -- AUTO_INCREMENT de la tabla `dispositivos_confiables`
 --
 ALTER TABLE `dispositivos_confiables`
-  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=26;
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=27;
 
 --
 -- AUTO_INCREMENT de la tabla `garantes`
@@ -5379,7 +5413,7 @@ ALTER TABLE `monedas`
 -- AUTO_INCREMENT de la tabla `movimientos`
 --
 ALTER TABLE `movimientos`
-  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1116;
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1121;
 
 --
 -- AUTO_INCREMENT de la tabla `pasivos`
@@ -5403,13 +5437,13 @@ ALTER TABLE `rangos_interes`
 -- AUTO_INCREMENT de la tabla `refresh_tokens`
 --
 ALTER TABLE `refresh_tokens`
-  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4700;
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4856;
 
 --
 -- AUTO_INCREMENT de la tabla `registro_ataques`
 --
 ALTER TABLE `registro_ataques`
-  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=24;
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=25;
 
 --
 -- AUTO_INCREMENT de la tabla `requisitos`
@@ -5445,13 +5479,13 @@ ALTER TABLE `trabajadores`
 -- AUTO_INCREMENT de la tabla `transacciones_virtuales`
 --
 ALTER TABLE `transacciones_virtuales`
-  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=183;
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=185;
 
 --
 -- AUTO_INCREMENT de la tabla `usuarios`
 --
 ALTER TABLE `usuarios`
-  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=262;
+  MODIFY `id` bigint(20) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=264;
 
 --
 -- Restricciones para tablas volcadas
