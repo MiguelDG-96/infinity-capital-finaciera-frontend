@@ -384,6 +384,15 @@ export class EstadoCuentaPdfService {
     const totalMora     = cuotas.reduce((s, c) => s + Math.max(0, (c.totalCuota || 0) - (c.capital || 0) - (c.interes || 0)), 0);
     const totalGeneral  = cuotas.reduce((s, c) => s + (c.totalCuota || 0), 0);
 
+    const ensureSpace = (neededHeight: number) => {
+      if (y + neededHeight > pageH - 16) {
+        doc.addPage();
+        y = 20;
+      }
+    };
+
+    ensureSpace(10);
+
     doc.setFontSize(7.5);
     doc.setFont('helvetica', 'bold');
     doc.setTextColor(...DARK);
@@ -400,6 +409,7 @@ export class EstadoCuentaPdfService {
 
     // DEUDA VENCIDA (Solo si hay)
     if (deudaVencida > 0) {
+      ensureSpace(12);
       doc.setFillColor(254, 242, 242);
       doc.rect(margin, y, W - margin * 2, 9, 'F');
       doc.setDrawColor(...RED);
@@ -414,6 +424,7 @@ export class EstadoCuentaPdfService {
     }
 
     // DEUDA TOTAL PENDIENTE
+    ensureSpace(12);
     doc.setFillColor(254, 242, 242);
     doc.rect(margin, y, W - margin * 2, 9, 'F');
     doc.setDrawColor(...RED);
