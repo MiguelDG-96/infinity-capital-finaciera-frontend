@@ -1,4 +1,5 @@
-import { ApplicationConfig, provideBrowserGlobalErrorListeners, importProvidersFrom, LOCALE_ID } from '@angular/core';
+import { ApplicationConfig, provideBrowserGlobalErrorListeners, importProvidersFrom, LOCALE_ID, isDevMode } from '@angular/core';
+import { provideServiceWorker } from '@angular/service-worker';
 import { provideHttpClient, withInterceptors } from '@angular/common/http';
 import { provideRouter, withInMemoryScrolling } from '@angular/router';
 import { registerLocaleData } from '@angular/common';
@@ -92,6 +93,10 @@ export const appConfig: ApplicationConfig = {
         UserCircle, MailCheck, Camera, Image,ArrowUpDown,ArrowUp,ArrowDown,Ban, BookOpen, CalendarCheck, FileX2, FileCheck2, Fingerprint, ShieldPlus, Share2, CheckSquare, MailWarning, MailQuestion, LoaderCircle, CircleDashed, PartyPopper,Headset, Store, Handshake, Gavel, QrCode,
         ClipboardList, Target, Contact, FileBadge2, BarChart2, FileSpreadsheet, PhoneCall, Map, CalendarX,FileChartColumn,ChartNoAxesCombined,Inbox, DollarSign,
       })
-    )
+    ),
+    provideServiceWorker('ngsw-worker.js', {
+      enabled: !isDevMode(),
+      registrationStrategy: 'registerWhenStable:30000'
+    })
   ]
 };
