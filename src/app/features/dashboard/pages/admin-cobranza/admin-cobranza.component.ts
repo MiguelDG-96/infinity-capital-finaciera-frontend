@@ -1,5 +1,6 @@
 import { Component, inject, OnInit, signal, computed } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { RouterLink } from '@angular/router';
 import { LucideAngularModule } from 'lucide-angular';
 import { NotificationService, PendienteCobranzaItem } from '../../../../core/services/notification.service';
 import { CreditoService } from '../../../../core/services/credito.service';
@@ -10,7 +11,7 @@ import { delay, firstValueFrom } from 'rxjs';
 @Component({
   selector: 'app-admin-cobranza',
   standalone: true,
-  imports: [CommonModule, LucideAngularModule],
+  imports: [CommonModule, RouterLink, LucideAngularModule],
   templateUrl: './admin-cobranza.component.html',
 })
 export class AdminCobranzaComponent implements OnInit {

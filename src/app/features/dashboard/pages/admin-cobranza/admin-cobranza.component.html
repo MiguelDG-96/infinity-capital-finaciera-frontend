@@ -12,7 +12,11 @@
       </p>
     </div>
     
-    <div class="flex gap-2">
+    <div class="flex gap-2 flex-wrap">
+      <a routerLink="/dashboard/admin/mapa-cobranza" class="btn btn-primary gap-2">
+        <lucide-icon name="map-pin" size="18"></lucide-icon>
+        Mapa de Cobranza
+      </a>
       <button class="btn btn-outline btn-primary" (click)="recargar()">
         <lucide-icon name="refresh-cw" size="18"></lucide-icon>
         Actualizar Datos

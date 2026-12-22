@@ -49,6 +49,13 @@ export interface Cliente {
 
   conyuge?: Conyuge;
   estado: string; // ACTIVO, MOROSO, BLOQUEADO
+
+  // Geolocalización capturada en campo (GPS)
+  latitud?: number;
+  longitud?: number;
+  direccionGps?: string;
+  ubicacionCapturadaPor?: string;
+  fechaUbicacionGps?: string;
 }
 
 export interface Conyuge {

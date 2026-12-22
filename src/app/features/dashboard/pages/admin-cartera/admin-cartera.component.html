@@ -6,7 +6,11 @@
             <h1 class="text-2xl font-bold text-base-content uppercase tracking-tight">Cartera de Créditos</h1>
             <p class="text-sm opacity-50 font-medium">Gestión administrativa de préstamos y desembolsos.</p>
         </div>
-        <div class="flex items-center gap-3 self-end md:self-center">
+        <div class="flex items-center gap-3 self-end md:self-center flex-wrap">
+            <a routerLink="/dashboard/admin/mapa-cobranza" class="btn btn-outline btn-sm gap-2 whitespace-nowrap">
+                <lucide-icon name="map-pin" class="w-4 h-4"></lucide-icon>
+                Mapa Cobranza
+            </a>
             <button (click)="cargarCartera()" class="btn btn-ghost btn-sm gap-2 whitespace-nowrap" [disabled]="cargando">
                 <span *ngIf="cargando" class="loading loading-spinner loading-xs"></span>
                 Actualizar

@@ -40,4 +40,14 @@ export class ClienteService {
   actualizarPerfilPropio(data: { nombreCompleto?: string; email?: string }): Observable<Cliente> {
     return this.http.patch<Cliente>(`${this.apiUrl}/perfil`, data);
   }
+
+  actualizarUbicacion(
+    clienteId: number,
+    payload: { latitud: number; longitud: number; direccionGps?: string; referencia?: string }
+  ): Observable<{ mensaje: string; cliente: Cliente }> {
+    return this.http.put<{ mensaje: string; cliente: Cliente }>(
+      `${this.apiUrl}/${clienteId}/ubicacion`,
+      payload
+    );
+  }
 }

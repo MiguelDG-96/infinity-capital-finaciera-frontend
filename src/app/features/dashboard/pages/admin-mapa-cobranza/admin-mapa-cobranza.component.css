@@ -1,0 +1,9 @@
+:host {
+  display: block;
+}
+
+.custom-pin-wrapper,
+.capture-pin {
+  background: transparent;
+  border: none;
+}

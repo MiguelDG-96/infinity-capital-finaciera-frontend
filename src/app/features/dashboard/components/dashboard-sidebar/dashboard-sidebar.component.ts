@@ -55,6 +55,9 @@ export class DashboardSidebarComponent implements OnInit {
     'cobranza': '/dashboard/admin/cobranza',
     'admin/cobranza': '/dashboard/admin/cobranza',
     '/dashboard/admin/cobranza': '/dashboard/admin/cobranza',
+    'mapa-cobranza': '/dashboard/admin/mapa-cobranza',
+    'admin/mapa-cobranza': '/dashboard/admin/mapa-cobranza',
+    '/dashboard/admin/mapa-cobranza': '/dashboard/admin/mapa-cobranza',
     'calendario': '/dashboard/admin/calendario',
     'admin/calendario': '/dashboard/admin/calendario',
     '/dashboard/admin/calendario': '/dashboard/admin/calendario',
@@ -92,6 +95,8 @@ export class DashboardSidebarComponent implements OnInit {
               route = '/dashboard/admin/cartera';
             } else if (lowerRuta.includes('ayuda') || lowerNombre.includes('manual')) {
               route = '/dashboard/admin/ayuda';
+            } else if (lowerRuta.includes('mapa') || lowerNombre.includes('mapa')) {
+              route = '/dashboard/admin/mapa-cobranza';
             } else if (lowerRuta.includes('cobranza') || lowerNombre.includes('cobranza')) {
               route = '/dashboard/admin/cobranza';
             } else if (lowerRuta.includes('calendario') || lowerNombre.includes('calendario')) {
@@ -107,6 +112,17 @@ export class DashboardSidebarComponent implements OnInit {
           };
         });
         
+
+        if (this.userData()?.rol === 'ROLE_ADMIN' || this.userData()?.rol === 'ROLE_TRABAJADOR') {
+          if (!items.some(i => i.route === '/dashboard/admin/mapa-cobranza')) {
+            items.push({
+              label: 'Mapa de Cobranza',
+              icon: 'map-pin',
+              route: '/dashboard/admin/mapa-cobranza',
+              isReady: true
+            });
+          }
+        }
 
         if (this.userData()?.rol === 'ROLE_ADMIN') {
           // Calendario y otras opciones fijas (solo si no vinieron ya de la BD)

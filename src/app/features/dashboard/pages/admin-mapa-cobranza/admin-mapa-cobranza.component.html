@@ -1,0 +1,260 @@
+<div class="p-4 lg:p-6 space-y-4 max-w-[1600px] mx-auto animate-fade-in">
+  <!-- Header -->
+  <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-3">
+    <div>
+      <h1 class="text-2xl font-bold flex items-center gap-2 text-base-content">
+        <lucide-icon name="map-pin" size="26" class="text-primary"></lucide-icon>
+        Mapa de Cobranza en Campo
+      </h1>
+      <p class="text-xs opacity-60 mt-0.5">
+        Visualiza la ubicación exacta de los clientes y captura coordenadas GPS en sitio.
+      </p>
+    </div>
+
+    <div class="flex items-center gap-2 flex-wrap">
+      <div class="badge badge-error text-white gap-1 py-3 px-3 font-bold">
+        Mora / Atraso: {{ totalEnMoraOAtraso }}
+      </div>
+      <div class="badge badge-success text-white gap-1 py-3 px-3 font-bold">
+        Con GPS: {{ totalConGps }}
+      </div>
+      <div class="badge badge-ghost gap-1 py-3 px-3 font-bold">
+        Sin GPS: {{ totalSinGps }}
+      </div>
+      <button class="btn btn-outline btn-sm gap-2" (click)="cargarDatos()" [disabled]="cargando">
+        <lucide-icon name="refresh-cw" size="15"></lucide-icon>
+        Actualizar
+      </button>
+    </div>
+  </div>
+
+  @if (error) {
+    <div class="alert alert-error text-sm">
+      <lucide-icon name="alert-circle" size="18"></lucide-icon>
+      <span>{{ error }}</span>
+    </div>
+  }
+
+  <!-- Layout principal: Lista lateral + Mapa -->
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+    <!-- Panel izquierdo: Buscador, filtros y lista de clientes -->
+    <div class="lg:col-span-4 bg-base-100 rounded-2xl border border-base-content/10 shadow-sm flex flex-col h-[520px] lg:h-[680px]">
+      <div class="p-3 border-b border-base-content/10 space-y-2.5">
+        <label class="input input-bordered input-sm flex items-center gap-2 w-full rounded-xl">
+          <lucide-icon name="search" size="15" class="opacity-50"></lucide-icon>
+          <input
+            type="text"
+            class="grow"
+            placeholder="Buscar cliente, DNI o dirección..."
+            [(ngModel)]="searchTerm"
+            (ngModelChange)="onSearchChange()"
+          />
+        </label>
+
+        <div class="flex flex-wrap gap-1.5">
+          <button
+            class="btn btn-xs rounded-lg"
+            [class.btn-primary]="filtro === 'todos'"
+            [class.btn-ghost]="filtro !== 'todos'"
+            (click)="onFiltroChange('todos')"
+          >
+            Todos ({{ clientes.length }})
+          </button>
+          <button
+            class="btn btn-xs rounded-lg"
+            [class.btn-error]="filtro === 'atraso'"
+            [class.text-white]="filtro === 'atraso'"
+            [class.btn-ghost]="filtro !== 'atraso'"
+            (click)="onFiltroChange('atraso')"
+          >
+            Mora/Atraso ({{ totalEnMoraOAtraso }})
+          </button>
+          <button
+            class="btn btn-xs rounded-lg"
+            [class.btn-success]="filtro === 'con_gps'"
+            [class.text-white]="filtro === 'con_gps'"
+            [class.btn-ghost]="filtro !== 'con_gps'"
+            (click)="onFiltroChange('con_gps')"
+          >
+            Con GPS ({{ totalConGps }})
+          </button>
+          <button
+            class="btn btn-xs rounded-lg"
+            [class.btn-warning]="filtro === 'sin_gps'"
+            [class.text-white]="filtro === 'sin_gps'"
+            [class.btn-ghost]="filtro !== 'sin_gps'"
+            (click)="onFiltroChange('sin_gps')"
+          >
+            Sin GPS ({{ totalSinGps }})
+          </button>
+        </div>
+      </div>
+
+      <div class="flex-1 overflow-y-auto p-2 space-y-2">
+        @if (cargando) {
+          <div class="flex items-center justify-center h-40 opacity-50 gap-2 text-sm">
+            <span class="loading loading-spinner loading-sm"></span>
+            Cargando clientes...
+          </div>
+        } @else if (clientesFiltrados.length === 0) {
+          <div class="text-center py-10 text-sm opacity-50">
+            No hay clientes que coincidan con el filtro.
+          </div>
+        } @else {
+          @for (c of clientesFiltrados; track c.clienteId) {
+            <div
+              class="p-3 rounded-xl border border-base-content/10 hover:border-primary/40 bg-base-200/30 transition-all cursor-pointer space-y-1.5"
+              (click)="enfocarCliente(c)"
+            >
+              <div class="flex items-start justify-between gap-2">
+                <div class="min-w-0">
+                  <p class="font-bold text-xs truncate">{{ c.nombre }}</p>
+                  <p class="text-[11px] opacity-60">{{ c.documento }}</p>
+                </div>
+                <span
+                  class="badge badge-xs font-bold text-white shrink-0"
+                  [class.badge-error]="c.estadoPeor === 'MORA'"
+                  [class.badge-warning]="c.estadoPeor === 'ATRASADO'"
+                  [class.badge-success]="c.estadoPeor === 'ACTIVO'"
+                >
+                  {{ c.estadoPeor }}
+                </span>
+              </div>
+
+              <div class="text-[11px] opacity-75 truncate">
+                @if (c.direccionGps) {
+                  <span class="text-success font-semibold">GPS: {{ c.direccionGps }}</span>
+                } @else {
+                  <span>{{ c.domicilio || 'Sin dirección registrada' }}</span>
+                }
+              </div>
+
+              <div class="flex items-center justify-between pt-1">
+                <span class="text-xs font-extrabold text-primary">
+                  {{ c.simboloMoneda }} {{ c.deudaTotal | number:'1.2-2' }}
+                </span>
+                <button
+                  type="button"
+                  class="btn btn-xs rounded-lg gap-1"
+                  [class.btn-warning]="!tieneGps(c)"
+                  [class.text-white]="!tieneGps(c)"
+                  [class.btn-ghost]="tieneGps(c)"
+                  (click)="$event.stopPropagation(); abrirCapturaGps(c)"
+                >
+                  <lucide-icon name="map-pin" size="12"></lucide-icon>
+                  {{ tieneGps(c) ? 'Actualizar GPS' : 'Capturar GPS' }}
+                </button>
+              </div>
+            </div>
+          }
+        }
+      </div>
+    </div>
+
+    <!-- Panel derecho: Mapa Leaflet -->
+    <div class="lg:col-span-8 bg-base-100 rounded-2xl border border-base-content/10 shadow-sm overflow-hidden relative h-[480px] lg:h-[680px]">
+      <div #mapContainer class="w-full h-full z-0"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal de Captura / Ajuste de GPS -->
+@if (showGpsModal && clienteEditando) {
+  <div class="modal modal-open z-50">
+    <div class="modal-box max-w-xl rounded-2xl p-5 space-y-4">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <h3 class="font-bold text-lg flex items-center gap-2">
+            <lucide-icon name="map-pin" size="20" class="text-primary"></lucide-icon>
+            Ubicación GPS del Cliente
+          </h3>
+          <p class="text-xs opacity-70">{{ clienteEditando.nombre }} ({{ clienteEditando.documento }})</p>
+        </div>
+        <button class="btn btn-ghost btn-sm btn-circle" (click)="cerrarGpsModal()">
+          <lucide-icon name="x" size="18"></lucide-icon>
+        </button>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <button
+          type="button"
+          class="btn btn-primary btn-sm gap-2"
+          (click)="capturarMiGps()"
+          [disabled]="obteniendoGps"
+        >
+          @if (obteniendoGps) {
+            <span class="loading loading-spinner loading-xs"></span>
+            Obteniendo GPS...
+          } @else {
+            <lucide-icon name="map-pin" size="15"></lucide-icon>
+            Capturar mi ubicación actual
+          }
+        </button>
+
+        @if (gpsLat !== null && gpsLng !== null) {
+          <span class="text-xs font-mono bg-base-200 px-2.5 py-1.5 rounded-lg">
+            {{ gpsLat }}, {{ gpsLng }}
+            @if (gpsPrecision) {
+              <span class="opacity-60">(±{{ gpsPrecision }} m)</span>
+            }
+          </span>
+        }
+      </div>
+
+      @if (gpsError) {
+        <div class="alert alert-warning text-xs py-2">
+          <lucide-icon name="alert-triangle" size="15"></lucide-icon>
+          <span>{{ gpsError }}</span>
+        </div>
+      }
+
+      <div class="rounded-xl overflow-hidden border border-base-content/15 h-56 relative">
+        <div #captureMapContainer class="w-full h-full"></div>
+      </div>
+      <p class="text-[11px] opacity-60">
+        Tip: Puedes arrastrar el punto rojo o hacer clic en el mapa para ajustar la casa exacta.
+      </p>
+
+      <div class="space-y-3">
+        <div class="form-control">
+          <label class="label py-1">
+            <span class="label-text text-xs font-bold">Nombre de la dirección exacta</span>
+          </label>
+          <input
+            type="text"
+            class="input input-bordered input-sm w-full rounded-xl"
+            [(ngModel)]="gpsDireccion"
+            placeholder="Ej: Jr. Miguel Grau 528, Moyobamba"
+          />
+        </div>
+
+        <div class="form-control">
+          <label class="label py-1">
+            <span class="label-text text-xs font-bold">Referencia (opcional)</span>
+          </label>
+          <input
+            type="text"
+            class="input input-bordered input-sm w-full rounded-xl"
+            [(ngModel)]="gpsReferencia"
+            placeholder="Ej: Casa de 2 pisos portón verde frente al parque"
+          />
+        </div>
+      </div>
+
+      <div class="modal-action pt-2">
+        <button type="button" class="btn btn-ghost btn-sm" (click)="cerrarGpsModal()">Cancelar</button>
+        <button
+          type="button"
+          class="btn btn-success text-white btn-sm gap-2"
+          (click)="guardarUbicacionGps()"
+          [disabled]="gpsLat === null || gpsLng === null || guardandoGps"
+        >
+          @if (guardandoGps) {
+            <span class="loading loading-spinner loading-xs"></span>
+          }
+          Guardar Ubicación
+        </button>
+      </div>
+    </div>
+  </div>
+}
