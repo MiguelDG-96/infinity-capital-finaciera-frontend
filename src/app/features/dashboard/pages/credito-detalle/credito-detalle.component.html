@@ -797,7 +797,7 @@
                         <div class="flex-1 min-w-0">
                           <p class="text-xs font-bold truncate">{{ garante.nombreCompleto }}</p>
                           <p class="text-[9px] opacity-50">
-                            {{ garante.relacion }} • {{ garante.telefono }}
+                            {{ garante.relacion || 'Garante' }} • DNI: {{ garante.numeroDocumento || '-' }} • {{ garante.telefono }}
                           </p>
                         </div>
                       </div>

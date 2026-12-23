@@ -37,7 +37,12 @@ export class GaranteModalComponent {
     this.procesando.set(true);
     this.error.set(null);
 
-    const garante: Garante = this.garanteForm.value as Garante;
+    const formVal = this.garanteForm.value;
+    const garante: Garante = {
+      ...(formVal as Garante),
+      dni: formVal.numeroDocumento || '',
+      relacionConCliente: formVal.relacion || ''
+    };
 
     this.creditoService.agregarGarante(this.creditoId, garante).subscribe({
       next: () => {
@@ -46,7 +51,7 @@ export class GaranteModalComponent {
       },
       error: (err) => {
         this.procesando.set(false);
-        this.error.set(err.error?.mensaje || 'Error al guardar el garante');
+        this.error.set(err.error?.error || err.error?.mensaje || 'Error al guardar el garante');
       }
     });
   }

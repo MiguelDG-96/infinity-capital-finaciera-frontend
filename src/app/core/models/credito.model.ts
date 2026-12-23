@@ -189,8 +189,10 @@ export interface Garante {
   nombreCompleto: string;
   tipoDocumento: string;
   numeroDocumento: string;
+  dni?: string;
   direccion: string;
   telefono: string;
   relacion?: string;
+  relacionConCliente?: string;
 }
 

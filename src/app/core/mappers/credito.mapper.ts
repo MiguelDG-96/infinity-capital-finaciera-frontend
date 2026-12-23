@@ -209,7 +209,11 @@ export class CreditoMapper {
           usuario: dto.cliente.usuario,
       estado: (dto.cliente as any).estado || 'ACTIVO',
       } as any : undefined,
-      garantes: dto.garantes || [],
+      garantes: (dto.garantes || []).map((g: any) => ({
+        ...g,
+        numeroDocumento: g.numeroDocumento || g.dni || '',
+        relacion: g.relacion || g.relacionConCliente || 'Garante'
+      })),
       diasAtraso: 0,
       calificacionCrediticia: 'NORMAL' as any
     };
