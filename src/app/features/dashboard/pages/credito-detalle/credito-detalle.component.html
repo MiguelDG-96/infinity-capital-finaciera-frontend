@@ -785,10 +785,10 @@
               } @else {
                 <div class="space-y-3">
                   @for (garante of credito()?.garantes; track garante.id) {
-                    <div class="p-3 bg-base-200/30 rounded-2xl border border-base-content/5">
+                    <div class="p-3.5 bg-base-200/30 rounded-2xl border border-base-content/5 space-y-2">
                       <div class="flex items-center gap-3">
-                        <div class="avatar placeholder">
-                          <div class="bg-primary/10 text-primary rounded-full w-8">
+                        <div class="avatar placeholder shrink-0">
+                          <div class="bg-primary/10 text-primary rounded-full w-9">
                             <span class="text-xs font-bold">{{
                               garante.nombreCompleto.substring(0, 1)
                             }}</span>
@@ -796,9 +796,29 @@
                         </div>
                         <div class="flex-1 min-w-0">
                           <p class="text-xs font-bold truncate">{{ garante.nombreCompleto }}</p>
-                          <p class="text-[9px] opacity-50">
-                            {{ garante.relacion || 'Garante' }} • DNI: {{ garante.numeroDocumento || '-' }} • {{ garante.telefono }}
-                          </p>
+                          <span class="badge badge-xs badge-primary/10 text-primary font-semibold border-none mt-0.5">
+                            {{ garante.relacion || 'Garante' }}
+                          </span>
+                        </div>
+                      </div>
+                      <div class="grid grid-cols-1 gap-1 pt-1.5 border-t border-base-content/5 text-[11px]">
+                        <div class="flex justify-between gap-2">
+                          <span class="opacity-60">DNI / Doc.:</span>
+                          <span class="font-semibold">{{ garante.numeroDocumento || '—' }}</span>
+                        </div>
+                        <div class="flex justify-between gap-2">
+                          <span class="opacity-60">Teléfono:</span>
+                          @if (garante.telefono) {
+                            <a [href]="'tel:' + garante.telefono" class="font-semibold text-primary hover:underline">
+                              {{ garante.telefono }}
+                            </a>
+                          } @else {
+                            <span class="font-semibold">—</span>
+                          }
+                        </div>
+                        <div class="flex justify-between gap-2">
+                          <span class="opacity-60 shrink-0">Dirección:</span>
+                          <span class="font-semibold text-right">{{ garante.direccion || '—' }}</span>
                         </div>
                       </div>
                     </div>
