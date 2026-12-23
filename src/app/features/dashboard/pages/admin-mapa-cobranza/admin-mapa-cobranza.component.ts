@@ -7,6 +7,7 @@ import * as L from 'leaflet';
 import { CreditoService } from '../../../../core/services/credito.service';
 import { ClienteService } from '../../../../core/services/cliente.service';
 import { Credito } from '../../../../core/models/credito.model';
+import { environment } from '../../../../../environments/environment';
 
 export interface ClienteMapa {
   clienteId: number;
@@ -20,6 +21,7 @@ export interface ClienteMapa {
   direccionGps?: string;
   ubicacionCapturadaPor?: string;
   fechaUbicacionGps?: string;
+  fotosUbicacion: string[];
   estadoPeor: 'MORA' | 'ATRASADO' | 'ACTIVO';
   diasAtrasoMax: number;
   deudaTotal: number;
@@ -67,6 +69,10 @@ export class AdminMapaCobranzaComponent implements OnInit, AfterViewInit, OnDest
   obteniendoGps = false;
   guardandoGps = false;
   gpsError = '';
+  fotosExistentes: string[] = [];
+  fotosNuevas: { file: File; previewUrl: string }[] = [];
+  fotosHuboCambios = false;
+  readonly MAX_FOTOS = 5;
   private captureMap: L.Map | null = null;
   private captureMarker: L.Marker | null = null;
   private captureCircle: L.Circle | null = null;
@@ -184,6 +190,7 @@ export class AdminMapaCobranzaComponent implements OnInit, AfterViewInit, OnDest
           direccionGps: cli?.direccionGps || '',
           ubicacionCapturadaPor: cli?.ubicacionCapturadaPor || '',
           fechaUbicacionGps: cli?.fechaUbicacionGps || '',
+          fotosUbicacion: this.parseFotosUbicacion(cli?.fotosUbicacion),
           estadoPeor: estadoCredito,
           diasAtrasoMax: c.diasAtraso || 0,
           deudaTotal: c.debeActualidad || 0,
@@ -288,6 +295,14 @@ export class AdminMapaCobranzaComponent implements OnInit, AfterViewInit, OnDest
     const cleanPhone = (c.celular || '').replace(/\D/g, '');
     const waLink = cleanPhone ? `https://wa.me/51${cleanPhone}` : '';
     const mapsLink = `https://www.google.com/maps/dir/?api=1&destination=${c.latitud},${c.longitud}`;
+    const fotosHtml = c.fotosUbicacion.length > 0
+      ? `<div style="display:flex;gap:4px;flex-wrap:wrap;margin-top:6px;">
+          ${c.fotosUbicacion.map(f => {
+            const url = this.escapeHtml(this.getArchivoUrl(f));
+            return `<a href="${url}" target="_blank" rel="noopener" title="Ver foto del domicilio"><img src="${url}" style="width:44px;height:44px;object-fit:cover;border-radius:6px;border:1px solid #cbd5e1;" /></a>`;
+          }).join('')}
+        </div>`
+      : '';
 
     div.innerHTML = `
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
@@ -304,6 +319,7 @@ export class AdminMapaCobranzaComponent implements OnInit, AfterViewInit, OnDest
         ${c.direccionGps ? `<div style="margin-top:3px;color:#0f766e;font-weight:600;">📍 ${this.escapeHtml(c.direccionGps)}</div>` : ''}
         ${c.domicilio ? `<div style="margin-top:2px;color:#475569;">🏠 ${this.escapeHtml(c.domicilio)}</div>` : ''}
         ${c.referencia ? `<div style="margin-top:2px;color:#64748b;">Ref: ${this.escapeHtml(c.referencia)}</div>` : ''}
+        ${fotosHtml}
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:6px;padding-top:2px;">
         <a href="${mapsLink}" target="_blank" rel="noopener"
@@ -344,6 +360,9 @@ export class AdminMapaCobranzaComponent implements OnInit, AfterViewInit, OnDest
     this.gpsDireccion = c.direccionGps || c.domicilio || '';
     this.gpsReferencia = c.referencia || '';
     this.gpsError = '';
+    this.limpiarFotosNuevas();
+    this.fotosExistentes = [...(c.fotosUbicacion || [])];
+    this.fotosHuboCambios = false;
     this.showGpsModal = true;
     this.cdr.detectChanges();
 
@@ -358,6 +377,9 @@ export class AdminMapaCobranzaComponent implements OnInit, AfterViewInit, OnDest
   cerrarGpsModal(): void {
     this.showGpsModal = false;
     this.clienteEditando = null;
+    this.limpiarFotosNuevas();
+    this.fotosExistentes = [];
+    this.fotosHuboCambios = false;
     this.destroyCaptureMap();
   }
 
@@ -489,25 +511,46 @@ export class AdminMapaCobranzaComponent implements OnInit, AfterViewInit, OnDest
 
     this.guardandoGps = true;
     this.gpsError = '';
+    const clienteId = this.clienteEditando.clienteId;
+    const latGuardada = this.gpsLat;
+    const lngGuardada = this.gpsLng;
+    const dirGuardada = this.gpsDireccion;
+    const refGuardada = this.gpsReferencia;
 
-    this.clienteService.actualizarUbicacion(this.clienteEditando.clienteId, {
-      latitud: this.gpsLat,
-      longitud: this.gpsLng,
-      direccionGps: this.gpsDireccion,
-      referencia: this.gpsReferencia
+    this.clienteService.actualizarUbicacion(clienteId, {
+      latitud: latGuardada,
+      longitud: lngGuardada,
+      direccionGps: dirGuardada,
+      referencia: refGuardada
     }).subscribe({
       next: () => {
-        const target = this.clientes.find(x => x.clienteId === this.clienteEditando!.clienteId);
+        const target = this.clientes.find(x => x.clienteId === clienteId);
         if (target) {
-          target.latitud = this.gpsLat!;
-          target.longitud = this.gpsLng!;
-          target.direccionGps = this.gpsDireccion;
-          if (this.gpsReferencia.trim()) target.referencia = this.gpsReferencia.trim();
+          target.latitud = latGuardada;
+          target.longitud = lngGuardada;
+          target.direccionGps = dirGuardada;
+          if (refGuardada.trim()) target.referencia = refGuardada.trim();
         }
-        this.guardandoGps = false;
-        this.cerrarGpsModal();
-        this.renderMarkers();
-        this.cdr.detectChanges();
+
+        if (this.fotosNuevas.length > 0 || this.fotosHuboCambios) {
+          const archivos = this.fotosNuevas.map(f => f.file);
+          this.clienteService.subirFotosUbicacion(clienteId, archivos, this.fotosExistentes).subscribe({
+            next: (res) => {
+              if (target) {
+                target.fotosUbicacion = res.fotos || [];
+              }
+              this.finalizarGuardadoGps();
+            },
+            error: (err) => {
+              this.guardandoGps = false;
+              this.gpsError = err.error?.error || err.error?.message || 'Se guardó el GPS, pero hubo un error al subir las fotos.';
+              this.cdr.detectChanges();
+            }
+          });
+          return;
+        }
+
+        this.finalizarGuardadoGps();
       },
       error: (err) => {
         this.guardandoGps = false;
@@ -515,6 +558,88 @@ export class AdminMapaCobranzaComponent implements OnInit, AfterViewInit, OnDest
         this.cdr.detectChanges();
       }
     });
+  }
+
+  private finalizarGuardadoGps(): void {
+    this.guardandoGps = false;
+    this.cerrarGpsModal();
+    this.renderMarkers();
+    this.cdr.detectChanges();
+  }
+
+  get totalFotosModal(): number {
+    return this.fotosExistentes.length + this.fotosNuevas.length;
+  }
+
+  onFotosSelected(event: Event): void {
+    const input = event.target as HTMLInputElement;
+    if (!input.files || input.files.length === 0) return;
+
+    this.gpsError = '';
+    const disponibles = this.MAX_FOTOS - this.totalFotosModal;
+    if (disponibles <= 0) {
+      this.gpsError = `Solo se permiten máximo ${this.MAX_FOTOS} fotos por domicilio.`;
+      input.value = '';
+      return;
+    }
+
+    const seleccionados = Array.from(input.files);
+    if (seleccionados.length > disponibles) {
+      this.gpsError = `Solo puedes agregar ${disponibles} foto(s) más (máximo ${this.MAX_FOTOS} en total).`;
+    }
+
+    for (const file of seleccionados.slice(0, disponibles)) {
+      if (!file.type.startsWith('image/')) {
+        this.gpsError = 'Solo se permiten archivos de imagen (JPG, PNG, WEBP).';
+        continue;
+      }
+      this.fotosNuevas.push({
+        file,
+        previewUrl: URL.createObjectURL(file)
+      });
+    }
+
+    input.value = '';
+    this.cdr.detectChanges();
+  }
+
+  eliminarFotoExistente(index: number): void {
+    this.fotosExistentes.splice(index, 1);
+    this.fotosHuboCambios = true;
+    this.cdr.detectChanges();
+  }
+
+  eliminarFotoNueva(index: number): void {
+    const removed = this.fotosNuevas.splice(index, 1)[0];
+    if (removed) {
+      URL.revokeObjectURL(removed.previewUrl);
+    }
+    this.cdr.detectChanges();
+  }
+
+  private limpiarFotosNuevas(): void {
+    for (const item of this.fotosNuevas) {
+      URL.revokeObjectURL(item.previewUrl);
+    }
+    this.fotosNuevas = [];
+  }
+
+  getArchivoUrl(path: string): string {
+    if (!path) return '';
+    if (path.startsWith('http://') || path.startsWith('https://')) return path;
+    const base = environment.apiUrl.replace(/\/$/, '');
+    const normalized = path.startsWith('/') ? path : `/${path}`;
+    return `${base}/archivos${normalized}`;
+  }
+
+  private parseFotosUbicacion(raw?: string): string[] {
+    if (!raw) return [];
+    try {
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string') : [];
+    } catch {
+      return [];
+    }
   }
 
   private escapeHtml(text: string): string {

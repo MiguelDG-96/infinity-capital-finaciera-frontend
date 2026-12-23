@@ -50,4 +50,22 @@ export class ClienteService {
       payload
     );
   }
+
+  subirFotosUbicacion(
+    clienteId: number,
+    fotos: File[],
+    fotosConservadas?: string[]
+  ): Observable<{ mensaje: string; fotos: string[] }> {
+    const formData = new FormData();
+    for (const foto of fotos) {
+      formData.append('fotos', foto);
+    }
+    if (fotosConservadas !== undefined) {
+      formData.append('fotosConservadas', JSON.stringify(fotosConservadas));
+    }
+    return this.http.post<{ mensaje: string; fotos: string[] }>(
+      `${this.apiUrl}/${clienteId}/ubicacion/fotos`,
+      formData
+    );
+  }
 }

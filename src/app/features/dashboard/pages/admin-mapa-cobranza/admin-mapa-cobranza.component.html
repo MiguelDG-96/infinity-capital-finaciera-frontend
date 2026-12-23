@@ -239,6 +239,63 @@
             placeholder="Ej: Casa de 2 pisos portón verde frente al parque"
           />
         </div>
+
+        <!-- Fotos del domicilio (máx. 5) -->
+        <div class="form-control">
+          <div class="flex items-center justify-between py-1">
+            <span class="label-text text-xs font-bold">
+              Fotos del domicilio ({{ totalFotosModal }}/{{ MAX_FOTOS }})
+            </span>
+            @if (totalFotosModal < MAX_FOTOS) {
+              <label class="btn btn-outline btn-xs rounded-lg cursor-pointer gap-1">
+                <lucide-icon name="camera" class="w-3.5 h-3.5"></lucide-icon>
+                Agregar fotos
+                <input
+                  type="file"
+                  accept="image/*"
+                  multiple
+                  class="hidden"
+                  (change)="onFotosSelected($event)"
+                />
+              </label>
+            }
+          </div>
+
+          @if (fotosExistentes.length > 0 || fotosNuevas.length > 0) {
+            <div class="grid grid-cols-5 gap-2 mt-1">
+              @for (foto of fotosExistentes; track $index) {
+                <div class="relative group aspect-square rounded-lg overflow-hidden border border-base-300 bg-base-200">
+                  <a [href]="getArchivoUrl(foto)" target="_blank" rel="noopener" class="block w-full h-full">
+                    <img [src]="getArchivoUrl(foto)" alt="Foto domicilio" class="w-full h-full object-cover" />
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn-circle btn-error btn-xs absolute top-1 right-1 opacity-90"
+                    (click)="eliminarFotoExistente($index)"
+                    title="Quitar foto"
+                  >
+                    ✕
+                  </button>
+                </div>
+              }
+              @for (item of fotosNuevas; track $index) {
+                <div class="relative group aspect-square rounded-lg overflow-hidden border border-primary/50 bg-base-200">
+                  <img [src]="item.previewUrl" alt="Vista previa" class="w-full h-full object-cover" />
+                  <button
+                    type="button"
+                    class="btn btn-circle btn-error btn-xs absolute top-1 right-1 opacity-90"
+                    (click)="eliminarFotoNueva($index)"
+                    title="Quitar foto"
+                  >
+                    ✕
+                  </button>
+                </div>
+              }
+            </div>
+          } @else {
+            <p class="text-[11px] opacity-60">Opcional: adjunta hasta 5 fotos de la fachada o referencia del domicilio.</p>
+          }
+        </div>
       </div>
 
       <div class="modal-action pt-2">

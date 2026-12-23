@@ -56,6 +56,7 @@ export interface Cliente {
   direccionGps?: string;
   ubicacionCapturadaPor?: string;
   fechaUbicacionGps?: string;
+  fotosUbicacion?: string;
 }
 
 export interface Conyuge {
