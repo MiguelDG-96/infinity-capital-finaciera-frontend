@@ -668,4 +668,24 @@ export class ClientePerfilModalComponent implements OnChanges {
     if (val == null || val === 0) return '--';
     return `S/ ${val.toLocaleString('es-PE', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
   }
+
+  getFotosDomicilio(): string[] {
+    const raw = this.clienteView?.fotosUbicacion;
+    if (!raw) return [];
+    if (Array.isArray(raw)) return raw;
+    try {
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string') : [];
+    } catch {
+      return [];
+    }
+  }
+
+  getArchivoUrl(path: string): string {
+    if (!path) return '';
+    if (path.startsWith('http://') || path.startsWith('https://')) return path;
+    const base = environment.apiUrl.replace(/\/$/, '');
+    const normalized = path.startsWith('/') ? path : `/${path}`;
+    return `${base}/archivos${normalized}`;
+  }
 }

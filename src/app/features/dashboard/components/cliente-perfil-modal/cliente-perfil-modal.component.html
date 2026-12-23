@@ -744,6 +744,56 @@
                         <p class="text-[10px] font-bold uppercase tracking-widest mb-1 text-primary">Referencia</p>
                         <p class="font-black text-sm">{{ clienteView.referencia || '--' }}</p>
                       </div>
+
+                      @if (clienteView.latitud != null && clienteView.longitud != null) {
+                        <div class="sm:col-span-2 pt-2 border-t border-base-content/10">
+                          <p class="text-[10px] font-bold uppercase tracking-widest mb-1 text-primary">Ubicación GPS en Campo</p>
+                          <div class="flex flex-wrap items-center gap-3">
+                            <span class="text-xs font-mono opacity-80">
+                              {{ clienteView.latitud }}, {{ clienteView.longitud }}
+                            </span>
+                            <a
+                              [href]="'https://www.google.com/maps?q=' + clienteView.latitud + ',' + clienteView.longitud"
+                              target="_blank"
+                              rel="noopener"
+                              class="btn btn-xs btn-outline btn-primary rounded-lg gap-1"
+                            >
+                              <lucide-icon name="map-pin" class="w-3 h-3"></lucide-icon>
+                              Ver en Google Maps
+                            </a>
+                          </div>
+                          @if (clienteView.direccionGps) {
+                            <p class="text-xs opacity-70 mt-1">{{ clienteView.direccionGps }}</p>
+                          }
+                        </div>
+                      }
+
+                      <div class="sm:col-span-2 pt-2 border-t border-base-content/10">
+                        <p class="text-[10px] font-bold uppercase tracking-widest mb-2 text-primary">
+                          Fotos del Domicilio ({{ getFotosDomicilio().length }}/5)
+                        </p>
+                        @if (getFotosDomicilio().length > 0) {
+                          <div class="grid grid-cols-3 sm:grid-cols-5 gap-2">
+                            @for (foto of getFotosDomicilio(); track $index) {
+                              <a
+                                [href]="getArchivoUrl(foto)"
+                                target="_blank"
+                                rel="noopener"
+                                title="Ver foto en tamaño completo"
+                                class="block aspect-square rounded-xl overflow-hidden border border-base-content/15 hover:border-primary transition-all shadow-sm"
+                              >
+                                <img
+                                  [src]="getArchivoUrl(foto)"
+                                  alt="Foto del domicilio"
+                                  class="w-full h-full object-cover hover:scale-105 transition-transform"
+                                />
+                              </a>
+                            }
+                          </div>
+                        } @else {
+                          <p class="text-xs opacity-50 italic">No hay fotos de domicilio registradas.</p>
+                        }
+                      </div>
                     </div>
                   }
 

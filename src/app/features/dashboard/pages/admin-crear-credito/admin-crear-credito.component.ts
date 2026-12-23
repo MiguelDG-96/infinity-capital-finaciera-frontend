@@ -1,5 +1,5 @@
 // src/app/features/dashboard/pages/admin-crear-credito/admin-crear-credito.component.ts
-import { Component, OnInit, ChangeDetectorRef, inject } from '@angular/core';
+import { Component, OnInit, OnDestroy, ChangeDetectorRef, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Router, RouterModule } from '@angular/router';
@@ -10,6 +10,7 @@ import { AuthService } from '../../../../core/services/auth.service';
 import { NotificationService } from '../../../../core/services/notification.service';
 import { FinancieroHelper, CuotaSimulada } from '../../../../core/utils/financiero.helper';
 import { CronogramaSimulacionPdfService } from '../../../../core/services/cronograma-simulacion-pdf.service';
+import { environment } from '../../../../../environments/environment';
 
 @Component({
   selector: 'app-admin-crear-credito',
@@ -20,7 +21,7 @@ import { CronogramaSimulacionPdfService } from '../../../../core/services/cronog
     input[type="text"] { text-transform: uppercase; }
   `]
 })
-export class AdminCrearCreditoComponent implements OnInit {
+export class AdminCrearCreditoComponent implements OnInit, OnDestroy {
   private notificationService = inject(NotificationService);
   private simulacionPdfService = inject(CronogramaSimulacionPdfService);
   formulario!: FormGroup;
@@ -43,6 +44,12 @@ export class AdminCrearCreditoComponent implements OnInit {
 
   clienteAdvertencia = '';
   clienteAdvertenciaTipo: 'warning' | 'error' = 'warning';
+
+  // Fotos opcionales del domicilio (máx. 5)
+  fotosDomicilioExistentes: string[] = [];
+  fotosDomicilioNuevas: { file: File; previewUrl: string }[] = [];
+  fotosDomicilioHuboCambios = false;
+  readonly MAX_FOTOS_DOMICILIO = 5;
   
   private get DRAFT_KEY(): string {
     const user = this.authService.currentUserData();
@@ -109,6 +116,9 @@ export class AdminCrearCreditoComponent implements OnInit {
         motivoDescuentoTasa: ''
       });
       localStorage.removeItem(this.DRAFT_KEY);
+      this.fotosDomicilioExistentes = [];
+      this.limpiarFotosDomicilioNuevas();
+      this.fotosDomicilioHuboCambios = false;
     }
   }
 
@@ -269,6 +279,8 @@ export class AdminCrearCreditoComponent implements OnInit {
           });
           
           this.mostrarExitoTemporal('Cliente recurrente encontrado. Datos autocompletados.');
+          this.fotosDomicilioExistentes = this.parseFotosUbicacion(cliente.fotosUbicacion);
+          this.fotosDomicilioHuboCambios = false;
 
           // Verificar si tiene créditos activos o atrasados
           if (cliente.estado === 'MOROSO') {
@@ -494,12 +506,30 @@ export class AdminCrearCreditoComponent implements OnInit {
 
     this.creditoService.crearCreditoDirecto(req).subscribe({
       next: (res) => {
-        this.cargando = false;
-        this.exito = true;
-        this.mensajeExito = res.mensaje || 'Crédito creado correctamente';
-        this.notificationService.recargar();
-        localStorage.removeItem(this.DRAFT_KEY);
-        setTimeout(() => this.router.navigate(['/dashboard/admin/cartera']), 2000);
+        const tieneCambiosFotos = this.fotosDomicilioNuevas.length > 0 || this.fotosDomicilioHuboCambios;
+        if (tieneCambiosFotos && req.numeroDocumento) {
+          const archivos = this.fotosDomicilioNuevas.map(f => f.file);
+          this.clienteService.buscarPorDocumento(req.numeroDocumento).subscribe({
+            next: (cliente) => {
+              if (cliente?.id) {
+                this.clienteService.subirFotosUbicacion(cliente.id, archivos, this.fotosDomicilioExistentes).subscribe({
+                  next: () => this.finalizarCreacionCredito(res.mensaje || 'Crédito creado y fotos del domicilio guardadas'),
+                  error: () => this.finalizarCreacionCredito(
+                    (res.mensaje || 'Crédito creado correctamente') + ' (no se pudieron subir las fotos del domicilio)'
+                  )
+                });
+              } else {
+                this.finalizarCreacionCredito(res.mensaje || 'Crédito creado correctamente');
+              }
+            },
+            error: () => this.finalizarCreacionCredito(
+              (res.mensaje || 'Crédito creado correctamente') + ' (no se pudieron asociar las fotos del domicilio)'
+            )
+          });
+          return;
+        }
+
+        this.finalizarCreacionCredito(res.mensaje || 'Crédito creado correctamente');
       },
       error: (err) => {
         this.cargando = false;
@@ -512,6 +542,94 @@ export class AdminCrearCreditoComponent implements OnInit {
         }
       }
     });
+  }
+
+  private finalizarCreacionCredito(mensaje: string) {
+    this.cargando = false;
+    this.exito = true;
+    this.mensajeExito = mensaje;
+    this.notificationService.recargar();
+    localStorage.removeItem(this.DRAFT_KEY);
+    this.limpiarFotosDomicilioNuevas();
+    setTimeout(() => this.router.navigate(['/dashboard/admin/cartera']), 2000);
+  }
+
+  ngOnDestroy(): void {
+    this.limpiarFotosDomicilioNuevas();
+  }
+
+  get totalFotosDomicilio(): number {
+    return this.fotosDomicilioExistentes.length + this.fotosDomicilioNuevas.length;
+  }
+
+  onFotosDomicilioSelected(event: Event): void {
+    const input = event.target as HTMLInputElement;
+    if (!input.files || input.files.length === 0) return;
+
+    const disponibles = this.MAX_FOTOS_DOMICILIO - this.totalFotosDomicilio;
+    if (disponibles <= 0) {
+      this.mostrarError(`Solo se permiten máximo ${this.MAX_FOTOS_DOMICILIO} fotos del domicilio.`);
+      input.value = '';
+      return;
+    }
+
+    const seleccionados = Array.from(input.files);
+    if (seleccionados.length > disponibles) {
+      this.mostrarError(`Solo puedes agregar ${disponibles} foto(s) más (máximo ${this.MAX_FOTOS_DOMICILIO} en total).`);
+    }
+
+    for (const file of seleccionados.slice(0, disponibles)) {
+      if (!file.type.startsWith('image/')) {
+        this.mostrarError('Solo se permiten archivos de imagen (JPG, PNG, WEBP).');
+        continue;
+      }
+      this.fotosDomicilioNuevas.push({
+        file,
+        previewUrl: URL.createObjectURL(file)
+      });
+    }
+
+    input.value = '';
+    this.cdr.detectChanges();
+  }
+
+  eliminarFotoDomicilioExistente(index: number): void {
+    this.fotosDomicilioExistentes.splice(index, 1);
+    this.fotosDomicilioHuboCambios = true;
+    this.cdr.detectChanges();
+  }
+
+  eliminarFotoDomicilioNueva(index: number): void {
+    const removed = this.fotosDomicilioNuevas.splice(index, 1)[0];
+    if (removed) {
+      URL.revokeObjectURL(removed.previewUrl);
+    }
+    this.cdr.detectChanges();
+  }
+
+  private limpiarFotosDomicilioNuevas(): void {
+    for (const item of this.fotosDomicilioNuevas) {
+      URL.revokeObjectURL(item.previewUrl);
+    }
+    this.fotosDomicilioNuevas = [];
+  }
+
+  getArchivoUrl(path: string): string {
+    if (!path) return '';
+    if (path.startsWith('http://') || path.startsWith('https://')) return path;
+    const base = environment.apiUrl.replace(/\/$/, '');
+    const normalized = path.startsWith('/') ? path : `/${path}`;
+    return `${base}/archivos${normalized}`;
+  }
+
+  private parseFotosUbicacion(raw?: string): string[] {
+    if (!raw) return [];
+    try {
+      const parsed = JSON.parse(raw);
+      return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string') : [];
+    } catch {
+      return [];
+    }
   }
 
   private mostrarError(mensaje: string) {

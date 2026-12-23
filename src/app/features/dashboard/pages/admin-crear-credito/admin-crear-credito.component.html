@@ -252,6 +252,62 @@
           <input type="text" formControlName="referencia" class="input input-bordered bg-base-200/30 w-full" placeholder="Opcional" />
         </div>
 
+        <!-- Fotos opcionales del domicilio (máx. 5) -->
+        <div class="form-control md:col-span-3 w-full pt-2 border-t border-base-content/10">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <div>
+              <span class="label-text font-bold">Fotos del Domicilio (Opcional - máx. {{ MAX_FOTOS_DOMICILIO }})</span>
+              <p class="text-xs opacity-60">Se guardarán en la carpeta Domicilio del cliente ({{ totalFotosDomicilio }}/{{ MAX_FOTOS_DOMICILIO }}).</p>
+            </div>
+            @if (totalFotosDomicilio < MAX_FOTOS_DOMICILIO) {
+              <label class="btn btn-outline btn-sm rounded-xl cursor-pointer gap-2">
+                <lucide-icon name="camera" class="w-4 h-4"></lucide-icon>
+                Adjuntar Fotos
+                <input
+                  type="file"
+                  accept="image/*"
+                  multiple
+                  class="hidden"
+                  (change)="onFotosDomicilioSelected($event)"
+                />
+              </label>
+            }
+          </div>
+
+          @if (fotosDomicilioExistentes.length > 0 || fotosDomicilioNuevas.length > 0) {
+            <div class="grid grid-cols-3 sm:grid-cols-5 gap-3 mt-1">
+              @for (foto of fotosDomicilioExistentes; track $index) {
+                <div class="relative group aspect-square rounded-xl overflow-hidden border border-base-content/15 bg-base-200">
+                  <a [href]="getArchivoUrl(foto)" target="_blank" rel="noopener" class="block w-full h-full">
+                    <img [src]="getArchivoUrl(foto)" alt="Foto domicilio" class="w-full h-full object-cover" />
+                  </a>
+                  <button
+                    type="button"
+                    class="btn btn-circle btn-error btn-xs absolute top-1.5 right-1.5 opacity-90"
+                    (click)="eliminarFotoDomicilioExistente($index)"
+                    title="Quitar foto"
+                  >
+                    ✕
+                  </button>
+                </div>
+              }
+              @for (item of fotosDomicilioNuevas; track $index) {
+                <div class="relative group aspect-square rounded-xl overflow-hidden border-2 border-primary/40 bg-base-200">
+                  <img [src]="item.previewUrl" alt="Vista previa" class="w-full h-full object-cover" />
+                  <button
+                    type="button"
+                    class="btn btn-circle btn-error btn-xs absolute top-1.5 right-1.5 opacity-90"
+                    (click)="eliminarFotoDomicilioNueva($index)"
+                    title="Quitar foto"
+                  >
+                    ✕
+                  </button>
+                </div>
+              }
+            </div>
+          }
+        </div>
+
       </div>
     </div>
 
